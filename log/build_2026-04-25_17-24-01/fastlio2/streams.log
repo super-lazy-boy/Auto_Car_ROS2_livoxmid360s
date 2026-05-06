@@ -1,0 +1,420 @@
+[0.008s] Invoking command in '/home/zaq/code/Auto_Car/ws_livox/build/fastlio2': AMENT_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake /home/zaq/code/Auto_Car/ws_livox/src/fastlio2 -DROS_EDITION=ROS2 -DDISTRO_ROS=humble -DCMAKE_INSTALL_PREFIX=/home/zaq/code/Auto_Car/ws_livox/install/fastlio2
+[0.054s] -- The C compiler identification is GNU 11.4.0
+[0.097s] -- The CXX compiler identification is GNU 11.4.0
+[0.102s] -- Detecting C compiler ABI info
+[0.159s] -- Detecting C compiler ABI info - done
+[0.164s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.164s] -- Detecting C compile features
+[0.164s] -- Detecting C compile features - done
+[0.167s] -- Detecting CXX compiler ABI info
+[0.231s] -- Detecting CXX compiler ABI info - done
+[0.236s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.236s] -- Detecting CXX compile features
+[0.236s] -- Detecting CXX compile features - done
+[0.239s] -- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.798s] -- Found Python3: /home/zaq/anaconda3/bin/python3 (found version "3.10.9") found components: Interpreter 
+[0.872s] -- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)
+[0.907s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.912s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.921s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.930s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.945s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.989s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.992s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.068s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[1.095s] -- Found FastRTPS: /opt/ros/humble/include  
+[1.135s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.143s] -- Looking for pthread.h
+[1.204s] -- Looking for pthread.h - found
+[1.204s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.264s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.264s] -- Found Threads: TRUE  
+[1.303s] -- Found tf2: 0.25.19 (/opt/ros/humble/share/tf2/cmake)
+[1.323s] -- Found tf2_ros: 0.25.19 (/opt/ros/humble/share/tf2_ros/cmake)
+[1.390s] -- Found nav_msgs: 4.9.1 (/opt/ros/humble/share/nav_msgs/cmake)
+[1.401s] -- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+[1.412s] -- Found livox_ros_driver2: 1.0.0 (/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake)
+[1.449s] -- Checking for module 'eigen3'
+[1.464s] --   Found eigen3, version 3.4.0
+[1.496s] -- Found Eigen: /usr/include/eigen3 (Required is at least version "3.1") 
+[1.496s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[1.531s] -- Checking for module 'flann'
+[1.543s] --   Found flann, version 1.9.1
+[1.587s] -- Found FLANN: /usr/lib/x86_64-linux-gnu/libflann_cpp.so  
+[1.587s] -- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)
+[2.376s] -- Checking for module 'libusb-1.0'
+[2.390s] --   Found libusb-1.0, version 1.0.25
+[2.428s] -- Found libusb: /usr/lib/x86_64-linux-gnu/libusb-1.0.so  
+[2.428s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[2.496s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[2.629s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[2.634s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[2.640s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[2.758s] -- Found Qhull version 8.0.2
+[2.878s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[2.994s] -- Found PCL_COMMON: /usr/lib/x86_64-linux-gnu/libpcl_common.so  
+[2.994s] -- Found PCL_KDTREE: /usr/lib/x86_64-linux-gnu/libpcl_kdtree.so  
+[2.995s] -- Found PCL_OCTREE: /usr/lib/x86_64-linux-gnu/libpcl_octree.so  
+[2.995s] -- Found PCL_SEARCH: /usr/lib/x86_64-linux-gnu/libpcl_search.so  
+[2.996s] -- Found PCL_SAMPLE_CONSENSUS: /usr/lib/x86_64-linux-gnu/libpcl_sample_consensus.so  
+[2.997s] -- Found PCL_FILTERS: /usr/lib/x86_64-linux-gnu/libpcl_filters.so  
+[2.997s] -- Found PCL_2D: /usr/include/pcl-1.12  
+[2.997s] -- Found PCL_GEOMETRY: /usr/include/pcl-1.12  
+[2.998s] -- Found PCL_IO: /usr/lib/x86_64-linux-gnu/libpcl_io.so  
+[2.998s] -- Found PCL_FEATURES: /usr/lib/x86_64-linux-gnu/libpcl_features.so  
+[2.999s] -- Found PCL_ML: /usr/lib/x86_64-linux-gnu/libpcl_ml.so  
+[3.000s] -- Found PCL_SEGMENTATION: /usr/lib/x86_64-linux-gnu/libpcl_segmentation.so  
+[3.001s] -- Found PCL_VISUALIZATION: /usr/lib/x86_64-linux-gnu/libpcl_visualization.so  
+[3.001s] -- Found PCL_SURFACE: /usr/lib/x86_64-linux-gnu/libpcl_surface.so  
+[3.002s] -- Found PCL_REGISTRATION: /usr/lib/x86_64-linux-gnu/libpcl_registration.so  
+[3.003s] -- Found PCL_KEYPOINTS: /usr/lib/x86_64-linux-gnu/libpcl_keypoints.so  
+[3.003s] -- Found PCL_TRACKING: /usr/lib/x86_64-linux-gnu/libpcl_tracking.so  
+[3.004s] -- Found PCL_RECOGNITION: /usr/lib/x86_64-linux-gnu/libpcl_recognition.so  
+[3.005s] -- Found PCL_STEREO: /usr/lib/x86_64-linux-gnu/libpcl_stereo.so  
+[3.005s] -- Found PCL_APPS: /usr/lib/x86_64-linux-gnu/libpcl_apps.so  
+[3.006s] -- Found PCL_IN_HAND_SCANNER: /usr/include/pcl-1.12  
+[3.006s] -- Found PCL_MODELER: /usr/include/pcl-1.12  
+[3.006s] -- Found PCL_POINT_CLOUD_EDITOR: /usr/include/pcl-1.12  
+[3.007s] -- Found PCL_OUTOFCORE: /usr/lib/x86_64-linux-gnu/libpcl_outofcore.so  
+[3.008s] -- Found PCL_PEOPLE: /usr/lib/x86_64-linux-gnu/libpcl_people.so  
+[3.288s] [33mCMake Warning (dev) at CMakeLists.txt:35 (find_package):
+[3.288s]   Policy CMP0074 is not set: find_package uses <PackageName>_ROOT variables.
+[3.288s]   Run "cmake --help-policy CMP0074" for policy details.  Use the cmake_policy
+[3.288s]   command to set the policy and suppress this warning.
+[3.288s] 
+[3.288s]   CMake variable PCL_ROOT is set to:
+[3.288s] 
+[3.288s]     /usr
+[3.288s] 
+[3.288s]   For compatibility, CMake is ignoring the variable.
+[3.289s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[3.289s] [0m
+[3.326s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[3.414s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[3.414s] -- Configured cppcheck include dirs: 
+[3.414s] -- Configured cppcheck exclude dirs and/or files: 
+[3.415s] -- Added test 'flake8' to check Python code syntax and style conventions
+[3.416s] -- Added test 'lint_cmake' to check CMake code style
+[3.417s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[3.420s] -- Added test 'uncrustify' to check C / C++ code style
+[3.420s] -- Configured uncrustify additional arguments: 
+[3.421s] -- Added test 'xmllint' to check XML markup files
+[3.422s] -- Configuring done
+[3.458s] [33mCMake Warning at CMakeLists.txt:52 (add_executable):
+[3.458s]   Cannot generate a safe runtime search path for target lio_node because
+[3.458s]   files in some directories may conflict with libraries in implicit
+[3.458s]   directories:
+[3.458s] 
+[3.458s]     runtime library [libpython3.10.so.1.0] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[3.458s]       /home/zaq/anaconda3/lib
+[3.458s]     runtime library [libpng16.so.16] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[3.458s]       /home/zaq/anaconda3/lib
+[3.458s]     runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[3.458s]       /home/zaq/anaconda3/lib
+[3.458s]     runtime library [libfreetype.so.6] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[3.458s]       /home/zaq/anaconda3/lib
+[3.458s]     runtime library [libQt5OpenGL.so.5] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[3.458s]       /home/zaq/anaconda3/lib
+[3.458s]     runtime library [libQt5Widgets.so.5] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[3.458s]       /home/zaq/anaconda3/lib
+[3.458s]     runtime library [libQt5Gui.so.5] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[3.458s]       /home/zaq/anaconda3/lib
+[3.458s]     runtime library [libQt5Core.so.5] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[3.458s]       /home/zaq/anaconda3/lib
+[3.458s]     runtime library [libtbb.so.12] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[3.458s]       /home/zaq/anaconda3/lib
+[3.459s] 
+[3.459s]   Some of these libraries may not be found correctly.
+[3.459s] 
+[3.459s] [0m
+[3.459s] -- Generating done
+[3.460s] [33mCMake Warning:
+[3.460s]   Manually-specified variables were not used by the project:
+[3.460s] 
+[3.460s]     DISTRO_ROS
+[3.460s]     ROS_EDITION
+[3.460s] 
+[3.460s] [0m
+[3.468s] -- Build files have been written to: /home/zaq/code/Auto_Car/ws_livox/build/fastlio2
+[3.490s] Invoked command in '/home/zaq/code/Auto_Car/ws_livox/build/fastlio2' returned '0': AMENT_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake /home/zaq/code/Auto_Car/ws_livox/src/fastlio2 -DROS_EDITION=ROS2 -DDISTRO_ROS=humble -DCMAKE_INSTALL_PREFIX=/home/zaq/code/Auto_Car/ws_livox/install/fastlio2
+[3.492s] Invoking command in '/home/zaq/code/Auto_Car/ws_livox/build/fastlio2': AMENT_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/zaq/code/Auto_Car/ws_livox/build/fastlio2 -- -j16 -l16
+[3.547s] [ 55%] [32mBuilding CXX object CMakeFiles/lio_node.dir/src/map_builder/ieskf.cpp.o[0m
+[3.547s] [ 55%] [32mBuilding CXX object CMakeFiles/lio_node.dir/src/map_builder/lidar_processor.cpp.o[0m
+[3.547s] [ 55%] [32mBuilding CXX object CMakeFiles/lio_node.dir/src/map_builder/imu_processor.cpp.o[0m
+[3.547s] [ 55%] [32mBuilding CXX object CMakeFiles/lio_node.dir/src/map_builder/commons.cpp.o[0m
+[3.547s] [ 66%] [32mBuilding CXX object CMakeFiles/lio_node.dir/src/map_builder/ikd_Tree.cpp.o[0m
+[3.547s] [ 66%] [32mBuilding CXX object CMakeFiles/lio_node.dir/src/lio_node.cpp.o[0m
+[3.551s] [ 77%] [32mBuilding CXX object CMakeFiles/lio_node.dir/src/map_builder/map_builder.cpp.o[0m
+[3.552s] [ 88%] [32mBuilding CXX object CMakeFiles/lio_node.dir/src/utils.cpp.o[0m
+[6.232s] /home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp: In instantiation of ‘[01m[Kvoid KD_TREE<PointType>::multi_thread_rebuild() [with PointType = pcl::PointXYZ][m[K’:
+[6.232s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:1730:16:[m[K   required from here
+[6.232s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:329:17:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kvalid_old[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[6.232s]   329 |             int [01;35m[Kvalid_old[m[K = old_root_node->TreeSize - old_root_node->invalid_point_num;
+[6.232s]       |                 [01;35m[K^~~~~~~~~[m[K
+[6.232s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:330:17:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kvalid_new[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[6.232s]   330 |             int [01;35m[Kvalid_new[m[K = new_root_node->TreeSize - new_root_node->invalid_point_num;
+[6.232s]       |                 [01;35m[K^~~~~~~~~[m[K
+[6.232s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:231:33:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Knew_node_ptr[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[6.233s]   231 |     KD_TREE_NODE *father_ptr, **[01;35m[Knew_node_ptr[m[K;
+[6.233s]       |                                 [01;35m[K^~~~~~~~~~~~[m[K
+[6.233s] /home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp: In instantiation of ‘[01m[Kvoid KD_TREE<PointType>::Rebuild(KD_TREE<PointType>::KD_TREE_NODE**) [with PointType = pcl::PointXYZ][m[K’:
+[6.233s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:1730:16:[m[K   required from here
+[6.233s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:751:13:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Ksize_rec[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[6.233s]   751 |         int [01;35m[Ksize_rec[m[K = (*root)->TreeSize;
+[6.233s]       |             [01;35m[K^~~~~~~~[m[K
+[6.233s] /home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp: In instantiation of ‘[01m[Kint KD_TREE<PointType>::Delete_by_range(KD_TREE<PointType>::KD_TREE_NODE**, BoxPointType, bool, bool) [with PointType = pcl::PointXYZ][m[K’:
+[6.233s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:1730:16:[m[K   required from here
+[6.233s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:802:21:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[KTimeout[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[6.233s]   802 |     struct timespec [01;35m[KTimeout[m[K;
+[6.233s]       |                     [01;35m[K^~~~~~~[m[K
+[6.233s] /home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp: In instantiation of ‘[01m[Kvoid KD_TREE<PointType>::Delete_by_point(KD_TREE<PointType>::KD_TREE_NODE**, PointType, bool) [with PointType = pcl::PointXYZ][m[K’:
+[6.233s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:1730:16:[m[K   required from here
+[6.233s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:867:21:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[KTimeout[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[6.233s]   867 |     struct timespec [01;35m[KTimeout[m[K;
+[6.233s]       |                     [01;35m[K^~~~~~~[m[K
+[6.233s] /home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp: In instantiation of ‘[01m[Kvoid KD_TREE<PointType>::Add_by_point(KD_TREE<PointType>::KD_TREE_NODE**, PointType, bool, int) [with PointType = pcl::PointXYZ][m[K’:
+[6.233s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:1730:16:[m[K   required from here
+[6.233s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:1006:21:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[KTimeout[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[6.233s]  1006 |     struct timespec [01;35m[KTimeout[m[K;
+[6.233s]       |                     [01;35m[K^~~~~~~[m[K
+[6.233s] /home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp: In instantiation of ‘[01m[Kvoid KD_TREE<PointType>::Add_by_range(KD_TREE<PointType>::KD_TREE_NODE**, BoxPointType, bool) [with PointType = pcl::PointXYZ][m[K’:
+[6.233s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:1730:16:[m[K   required from here
+[6.233s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:946:21:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[KTimeout[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[6.234s]   946 |     struct timespec [01;35m[KTimeout[m[K;
+[6.234s]       |                     [01;35m[K^~~~~~~[m[K
+[6.234s] /home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp: In instantiation of ‘[01m[Kvoid KD_TREE<PointType>::Search(KD_TREE<PointType>::KD_TREE_NODE*, int, PointType, KD_TREE<PointType>::MANUAL_HEAP&, float) [with PointType = pcl::PointXYZ][m[K’:
+[6.234s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:1730:16:[m[K   required from here
+[6.234s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:1097:63:[m[K [01;35m[Kwarning: [m[Ksuggest parentheses around ‘[01m[K&&[m[K’ within ‘[01m[K||[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wparentheses-Wparentheses]8;;[m[K]
+[6.234s]  1097 |     if (q.size() < k_nearest || [01;35m[Kdist_left_node < q.top().dist && dist_right_node < q.top().dist[m[K)
+[6.234s]       |                                 [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[6.234s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:1094:9:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kcur_search_counter[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[6.234s]  1094 |     int [01;35m[Kcur_search_counter[m[K;
+[6.234s]       |         [01;35m[K^~~~~~~~~~~~~~~~~~[m[K
+[6.244s] /home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp: In instantiation of ‘[01m[Kint KD_TREE<PointType>::Add_Points(KD_TREE<PointType>::PointVector&, bool) [with PointType = pcl::PointXYZ; KD_TREE<PointType>::PointVector = std::vector<pcl::PointXYZ, Eigen::aligned_allocator<pcl::PointXYZ> >][m[K’:
+[6.244s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:1730:16:[m[K   required from here
+[6.244s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:485:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<pcl::PointXYZ, Eigen::aligned_allocator<pcl::PointXYZ> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[6.244s]   485 |     for (int i = 0; [01;35m[Ki < PointToAdd.size()[m[K; i++)
+[6.244s]       |                     [01;35m[K~~^~~~~~~~~~~~~~~~~~~[m[K
+[6.245s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:502:39:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<pcl::PointXYZ, Eigen::aligned_allocator<pcl::PointXYZ> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[6.245s]   502 |             for (int index = 0; [01;35m[Kindex < Downsample_Storage.size()[m[K; index++)
+[6.245s]       |                                 [01;35m[K~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[6.245s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:478:9:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[KNewPointSize[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[6.245s]   478 |     int [01;35m[KNewPointSize[m[K = PointToAdd.size();
+[6.245s]       |         [01;35m[K^~~~~~~~~~~~[m[K
+[6.245s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:479:9:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Ktree_size[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[6.245s]   479 |     int [01;35m[Ktree_size[m[K = size();
+[6.245s]       |         [01;35m[K^~~~~~~~~[m[K
+[6.246s] /home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp: In instantiation of ‘[01m[Kvoid KD_TREE<PointType>::Add_Point_Boxes(std::vector<BoxPointType>&) [with PointType = pcl::PointXYZ][m[K’:
+[6.246s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:1730:16:[m[K   required from here
+[6.246s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:576:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<BoxPointType>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[6.246s]   576 |     for (int i = 0; [01;35m[Ki < BoxPoints.size()[m[K; i++)
+[6.246s]       |                     [01;35m[K~~^~~~~~~~~~~~~~~~~~[m[K
+[6.247s] /home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp: In instantiation of ‘[01m[Kvoid KD_TREE<PointType>::Delete_Points(KD_TREE<PointType>::PointVector&) [with PointType = pcl::PointXYZ; KD_TREE<PointType>::PointVector = std::vector<pcl::PointXYZ, Eigen::aligned_allocator<pcl::PointXYZ> >][m[K’:
+[6.247s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:1730:16:[m[K   required from here
+[6.247s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:604:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<pcl::PointXYZ, Eigen::aligned_allocator<pcl::PointXYZ> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[6.247s]   604 |     for (int i = 0; [01;35m[Ki < PointToDel.size()[m[K; i++)
+[6.247s]       |                     [01;35m[K~~^~~~~~~~~~~~~~~~~~~[m[K
+[6.247s] /home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp: In instantiation of ‘[01m[Kint KD_TREE<PointType>::Delete_Point_Boxes(std::vector<BoxPointType>&) [with PointType = pcl::PointXYZ][m[K’:
+[6.247s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:1730:16:[m[K   required from here
+[6.247s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:633:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<BoxPointType>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[6.247s]   633 |     for (int i = 0; [01;35m[Ki < BoxPoints.size()[m[K; i++)
+[6.247s]       |                     [01;35m[K~~^~~~~~~~~~~~~~~~~~[m[K
+[6.247s] /home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp: In instantiation of ‘[01m[Kvoid KD_TREE<PointType>::acquire_removed_points(KD_TREE<PointType>::PointVector&) [with PointType = pcl::PointXYZ; KD_TREE<PointType>::PointVector = std::vector<pcl::PointXYZ, Eigen::aligned_allocator<pcl::PointXYZ> >][m[K’:
+[6.247s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:1730:16:[m[K   required from here
+[6.247s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:662:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<pcl::PointXYZ, Eigen::aligned_allocator<pcl::PointXYZ> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[6.247s]   662 |     for (int i = 0; [01;35m[Ki < Points_deleted.size()[m[K; i++)
+[6.247s]       |                     [01;35m[K~~^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[6.250s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:666:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<pcl::PointXYZ, Eigen::aligned_allocator<pcl::PointXYZ> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[6.250s]   666 |     for (int i = 0; [01;35m[Ki < Multithread_Points_deleted.size()[m[K; i++)
+[6.250s]       |                     [01;35m[K~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[6.251s] /home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp: In instantiation of ‘[01m[Kvoid KD_TREE<PointType>::multi_thread_rebuild() [with PointType = pcl::PointXYZI][m[K’:
+[6.252s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:1731:16:[m[K   required from here
+[6.252s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:329:17:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kvalid_old[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[6.252s]   329 |             int [01;35m[Kvalid_old[m[K = old_root_node->TreeSize - old_root_node->invalid_point_num;
+[6.252s]       |                 [01;35m[K^~~~~~~~~[m[K
+[6.252s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:330:17:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kvalid_new[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[6.252s]   330 |             int [01;35m[Kvalid_new[m[K = new_root_node->TreeSize - new_root_node->invalid_point_num;
+[6.253s]       |                 [01;35m[K^~~~~~~~~[m[K
+[6.253s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:231:33:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Knew_node_ptr[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[6.253s]   231 |     KD_TREE_NODE *father_ptr, **[01;35m[Knew_node_ptr[m[K;
+[6.253s]       |                                 [01;35m[K^~~~~~~~~~~~[m[K
+[6.257s] /home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp: In instantiation of ‘[01m[Kvoid KD_TREE<PointType>::Rebuild(KD_TREE<PointType>::KD_TREE_NODE**) [with PointType = pcl::PointXYZI][m[K’:
+[6.257s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:1731:16:[m[K   required from here
+[6.257s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:751:13:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Ksize_rec[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[6.257s]   751 |         int [01;35m[Ksize_rec[m[K = (*root)->TreeSize;
+[6.257s]       |             [01;35m[K^~~~~~~~[m[K
+[6.257s] /home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp: In instantiation of ‘[01m[Kint KD_TREE<PointType>::Delete_by_range(KD_TREE<PointType>::KD_TREE_NODE**, BoxPointType, bool, bool) [with PointType = pcl::PointXYZI][m[K’:
+[6.258s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:1731:16:[m[K   required from here
+[6.258s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:802:21:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[KTimeout[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[6.258s]   802 |     struct timespec [01;35m[KTimeout[m[K;
+[6.259s]       |                     [01;35m[K^~~~~~~[m[K
+[6.259s] /home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp: In instantiation of ‘[01m[Kvoid KD_TREE<PointType>::Delete_by_point(KD_TREE<PointType>::KD_TREE_NODE**, PointType, bool) [with PointType = pcl::PointXYZI][m[K’:
+[6.259s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:1731:16:[m[K   required from here
+[6.259s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:867:21:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[KTimeout[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[6.259s]   867 |     struct timespec [01;35m[KTimeout[m[K;
+[6.260s]       |                     [01;35m[K^~~~~~~[m[K
+[6.260s] /home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp: In instantiation of ‘[01m[Kvoid KD_TREE<PointType>::Add_by_point(KD_TREE<PointType>::KD_TREE_NODE**, PointType, bool, int) [with PointType = pcl::PointXYZI][m[K’:
+[6.260s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:1731:16:[m[K   required from here
+[6.260s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:1006:21:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[KTimeout[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[6.261s]  1006 |     struct timespec [01;35m[KTimeout[m[K;
+[6.261s]       |                     [01;35m[K^~~~~~~[m[K
+[6.262s] /home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp: In instantiation of ‘[01m[Kvoid KD_TREE<PointType>::Add_by_range(KD_TREE<PointType>::KD_TREE_NODE**, BoxPointType, bool) [with PointType = pcl::PointXYZI][m[K’:
+[6.262s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:1731:16:[m[K   required from here
+[6.262s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:946:21:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[KTimeout[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[6.262s]   946 |     struct timespec [01;35m[KTimeout[m[K;
+[6.262s]       |                     [01;35m[K^~~~~~~[m[K
+[6.264s] /home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp: In instantiation of ‘[01m[Kvoid KD_TREE<PointType>::Search(KD_TREE<PointType>::KD_TREE_NODE*, int, PointType, KD_TREE<PointType>::MANUAL_HEAP&, float) [with PointType = pcl::PointXYZI][m[K’:
+[6.264s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:1731:16:[m[K   required from here
+[6.264s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:1097:63:[m[K [01;35m[Kwarning: [m[Ksuggest parentheses around ‘[01m[K&&[m[K’ within ‘[01m[K||[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wparentheses-Wparentheses]8;;[m[K]
+[6.264s]  1097 |     if (q.size() < k_nearest || [01;35m[Kdist_left_node < q.top().dist && dist_right_node < q.top().dist[m[K)
+[6.264s]       |                                 [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[6.264s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:1094:9:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kcur_search_counter[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[6.264s]  1094 |     int [01;35m[Kcur_search_counter[m[K;
+[6.264s]       |         [01;35m[K^~~~~~~~~~~~~~~~~~[m[K
+[6.272s] /home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp: In instantiation of ‘[01m[Kint KD_TREE<PointType>::Add_Points(KD_TREE<PointType>::PointVector&, bool) [with PointType = pcl::PointXYZI; KD_TREE<PointType>::PointVector = std::vector<pcl::PointXYZI, Eigen::aligned_allocator<pcl::PointXYZI> >][m[K’:
+[6.272s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:1731:16:[m[K   required from here
+[6.272s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:485:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<pcl::PointXYZI, Eigen::aligned_allocator<pcl::PointXYZI> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[6.272s]   485 |     for (int i = 0; [01;35m[Ki < PointToAdd.size()[m[K; i++)
+[6.272s]       |                     [01;35m[K~~^~~~~~~~~~~~~~~~~~~[m[K
+[6.272s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:502:39:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<pcl::PointXYZI, Eigen::aligned_allocator<pcl::PointXYZI> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[6.272s]   502 |             for (int index = 0; [01;35m[Kindex < Downsample_Storage.size()[m[K; index++)
+[6.272s]       |                                 [01;35m[K~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[6.272s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:478:9:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[KNewPointSize[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[6.272s]   478 |     int [01;35m[KNewPointSize[m[K = PointToAdd.size();
+[6.273s]       |         [01;35m[K^~~~~~~~~~~~[m[K
+[6.273s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:479:9:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Ktree_size[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[6.273s]   479 |     int [01;35m[Ktree_size[m[K = size();
+[6.273s]       |         [01;35m[K^~~~~~~~~[m[K
+[6.273s] /home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp: In instantiation of ‘[01m[Kvoid KD_TREE<PointType>::Add_Point_Boxes(std::vector<BoxPointType>&) [with PointType = pcl::PointXYZI][m[K’:
+[6.273s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:1731:16:[m[K   required from here
+[6.273s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:576:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<BoxPointType>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[6.273s]   576 |     for (int i = 0; [01;35m[Ki < BoxPoints.size()[m[K; i++)
+[6.273s]       |                     [01;35m[K~~^~~~~~~~~~~~~~~~~~[m[K
+[6.273s] /home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp: In instantiation of ‘[01m[Kvoid KD_TREE<PointType>::Delete_Points(KD_TREE<PointType>::PointVector&) [with PointType = pcl::PointXYZI; KD_TREE<PointType>::PointVector = std::vector<pcl::PointXYZI, Eigen::aligned_allocator<pcl::PointXYZI> >][m[K’:
+[6.273s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:1731:16:[m[K   required from here
+[6.273s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:604:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<pcl::PointXYZI, Eigen::aligned_allocator<pcl::PointXYZI> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[6.273s]   604 |     for (int i = 0; [01;35m[Ki < PointToDel.size()[m[K; i++)
+[6.273s]       |                     [01;35m[K~~^~~~~~~~~~~~~~~~~~~[m[K
+[6.273s] /home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp: In instantiation of ‘[01m[Kint KD_TREE<PointType>::Delete_Point_Boxes(std::vector<BoxPointType>&) [with PointType = pcl::PointXYZI][m[K’:
+[6.273s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:1731:16:[m[K   required from here
+[6.273s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:633:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<BoxPointType>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[6.273s]   633 |     for (int i = 0; [01;35m[Ki < BoxPoints.size()[m[K; i++)
+[6.273s]       |                     [01;35m[K~~^~~~~~~~~~~~~~~~~~[m[K
+[6.274s] /home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp: In instantiation of ‘[01m[Kvoid KD_TREE<PointType>::acquire_removed_points(KD_TREE<PointType>::PointVector&) [with PointType = pcl::PointXYZI; KD_TREE<PointType>::PointVector = std::vector<pcl::PointXYZI, Eigen::aligned_allocator<pcl::PointXYZI> >][m[K’:
+[6.274s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:1731:16:[m[K   required from here
+[6.274s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:662:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<pcl::PointXYZI, Eigen::aligned_allocator<pcl::PointXYZI> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[6.274s]   662 |     for (int i = 0; [01;35m[Ki < Points_deleted.size()[m[K; i++)
+[6.274s]       |                     [01;35m[K~~^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[6.274s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:666:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<pcl::PointXYZI, Eigen::aligned_allocator<pcl::PointXYZI> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[6.274s]   666 |     for (int i = 0; [01;35m[Ki < Multithread_Points_deleted.size()[m[K; i++)
+[6.274s]       |                     [01;35m[K~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[6.278s] /home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp: In instantiation of ‘[01m[Kvoid KD_TREE<PointType>::multi_thread_rebuild() [with PointType = pcl::PointXYZINormal][m[K’:
+[6.278s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:1732:16:[m[K   required from here
+[6.278s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:329:17:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kvalid_old[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[6.278s]   329 |             int [01;35m[Kvalid_old[m[K = old_root_node->TreeSize - old_root_node->invalid_point_num;
+[6.278s]       |                 [01;35m[K^~~~~~~~~[m[K
+[6.278s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:330:17:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kvalid_new[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[6.278s]   330 |             int [01;35m[Kvalid_new[m[K = new_root_node->TreeSize - new_root_node->invalid_point_num;
+[6.278s]       |                 [01;35m[K^~~~~~~~~[m[K
+[6.278s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:231:33:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Knew_node_ptr[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[6.278s]   231 |     KD_TREE_NODE *father_ptr, **[01;35m[Knew_node_ptr[m[K;
+[6.278s]       |                                 [01;35m[K^~~~~~~~~~~~[m[K
+[6.281s] /home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp: In instantiation of ‘[01m[Kvoid KD_TREE<PointType>::Rebuild(KD_TREE<PointType>::KD_TREE_NODE**) [with PointType = pcl::PointXYZINormal][m[K’:
+[6.281s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:1732:16:[m[K   required from here
+[6.281s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:751:13:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Ksize_rec[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[6.281s]   751 |         int [01;35m[Ksize_rec[m[K = (*root)->TreeSize;
+[6.281s]       |             [01;35m[K^~~~~~~~[m[K
+[6.282s] /home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp: In instantiation of ‘[01m[Kint KD_TREE<PointType>::Delete_by_range(KD_TREE<PointType>::KD_TREE_NODE**, BoxPointType, bool, bool) [with PointType = pcl::PointXYZINormal][m[K’:
+[6.283s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:1732:16:[m[K   required from here
+[6.283s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:802:21:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[KTimeout[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[6.283s]   802 |     struct timespec [01;35m[KTimeout[m[K;
+[6.283s]       |                     [01;35m[K^~~~~~~[m[K
+[6.285s] /home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp: In instantiation of ‘[01m[Kvoid KD_TREE<PointType>::Delete_by_point(KD_TREE<PointType>::KD_TREE_NODE**, PointType, bool) [with PointType = pcl::PointXYZINormal][m[K’:
+[6.285s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:1732:16:[m[K   required from here
+[6.285s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:867:21:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[KTimeout[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[6.285s]   867 |     struct timespec [01;35m[KTimeout[m[K;
+[6.285s]       |                     [01;35m[K^~~~~~~[m[K
+[6.285s] /home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp: In instantiation of ‘[01m[Kvoid KD_TREE<PointType>::Add_by_point(KD_TREE<PointType>::KD_TREE_NODE**, PointType, bool, int) [with PointType = pcl::PointXYZINormal][m[K’:
+[6.285s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:1732:16:[m[K   required from here
+[6.285s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:1006:21:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[KTimeout[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[6.285s]  1006 |     struct timespec [01;35m[KTimeout[m[K;
+[6.285s]       |                     [01;35m[K^~~~~~~[m[K
+[6.285s] /home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp: In instantiation of ‘[01m[Kvoid KD_TREE<PointType>::Add_by_range(KD_TREE<PointType>::KD_TREE_NODE**, BoxPointType, bool) [with PointType = pcl::PointXYZINormal][m[K’:
+[6.285s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:1732:16:[m[K   required from here
+[6.286s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:946:21:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[KTimeout[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[6.286s]   946 |     struct timespec [01;35m[KTimeout[m[K;
+[6.286s]       |                     [01;35m[K^~~~~~~[m[K
+[6.287s] /home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp: In instantiation of ‘[01m[Kvoid KD_TREE<PointType>::Search(KD_TREE<PointType>::KD_TREE_NODE*, int, PointType, KD_TREE<PointType>::MANUAL_HEAP&, float) [with PointType = pcl::PointXYZINormal][m[K’:
+[6.287s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:1732:16:[m[K   required from here
+[6.287s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:1097:63:[m[K [01;35m[Kwarning: [m[Ksuggest parentheses around ‘[01m[K&&[m[K’ within ‘[01m[K||[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wparentheses-Wparentheses]8;;[m[K]
+[6.287s]  1097 |     if (q.size() < k_nearest || [01;35m[Kdist_left_node < q.top().dist && dist_right_node < q.top().dist[m[K)
+[6.287s]       |                                 [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[6.287s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:1094:9:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kcur_search_counter[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[6.287s]  1094 |     int [01;35m[Kcur_search_counter[m[K;
+[6.288s]       |         [01;35m[K^~~~~~~~~~~~~~~~~~[m[K
+[6.294s] /home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp: In instantiation of ‘[01m[Kint KD_TREE<PointType>::Add_Points(KD_TREE<PointType>::PointVector&, bool) [with PointType = pcl::PointXYZINormal; KD_TREE<PointType>::PointVector = std::vector<pcl::PointXYZINormal, Eigen::aligned_allocator<pcl::PointXYZINormal> >][m[K’:
+[6.295s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:1732:16:[m[K   required from here
+[6.295s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:485:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<pcl::PointXYZINormal, Eigen::aligned_allocator<pcl::PointXYZINormal> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[6.295s]   485 |     for (int i = 0; [01;35m[Ki < PointToAdd.size()[m[K; i++)
+[6.295s]       |                     [01;35m[K~~^~~~~~~~~~~~~~~~~~~[m[K
+[6.297s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:502:39:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<pcl::PointXYZINormal, Eigen::aligned_allocator<pcl::PointXYZINormal> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[6.297s]   502 |             for (int index = 0; [01;35m[Kindex < Downsample_Storage.size()[m[K; index++)
+[6.297s]       |                                 [01;35m[K~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[6.297s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:478:9:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[KNewPointSize[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[6.297s]   478 |     int [01;35m[KNewPointSize[m[K = PointToAdd.size();
+[6.297s]       |         [01;35m[K^~~~~~~~~~~~[m[K
+[6.297s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:479:9:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Ktree_size[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[6.297s]   479 |     int [01;35m[Ktree_size[m[K = size();
+[6.297s]       |         [01;35m[K^~~~~~~~~[m[K
+[6.298s] /home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp: In instantiation of ‘[01m[Kvoid KD_TREE<PointType>::Add_Point_Boxes(std::vector<BoxPointType>&) [with PointType = pcl::PointXYZINormal][m[K’:
+[6.298s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:1732:16:[m[K   required from here
+[6.298s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:576:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<BoxPointType>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[6.298s]   576 |     for (int i = 0; [01;35m[Ki < BoxPoints.size()[m[K; i++)
+[6.298s]       |                     [01;35m[K~~^~~~~~~~~~~~~~~~~~[m[K
+[6.298s] /home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp: In instantiation of ‘[01m[Kvoid KD_TREE<PointType>::Delete_Points(KD_TREE<PointType>::PointVector&) [with PointType = pcl::PointXYZINormal; KD_TREE<PointType>::PointVector = std::vector<pcl::PointXYZINormal, Eigen::aligned_allocator<pcl::PointXYZINormal> >][m[K’:
+[6.298s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:1732:16:[m[K   required from here
+[6.298s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:604:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<pcl::PointXYZINormal, Eigen::aligned_allocator<pcl::PointXYZINormal> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[6.298s]   604 |     for (int i = 0; [01;35m[Ki < PointToDel.size()[m[K; i++)
+[6.298s]       |                     [01;35m[K~~^~~~~~~~~~~~~~~~~~~[m[K
+[6.298s] /home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp: In instantiation of ‘[01m[Kint KD_TREE<PointType>::Delete_Point_Boxes(std::vector<BoxPointType>&) [with PointType = pcl::PointXYZINormal][m[K’:
+[6.298s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:1732:16:[m[K   required from here
+[6.298s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:633:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<BoxPointType>::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[6.298s]   633 |     for (int i = 0; [01;35m[Ki < BoxPoints.size()[m[K; i++)
+[6.298s]       |                     [01;35m[K~~^~~~~~~~~~~~~~~~~~[m[K
+[6.300s] /home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp: In instantiation of ‘[01m[Kvoid KD_TREE<PointType>::acquire_removed_points(KD_TREE<PointType>::PointVector&) [with PointType = pcl::PointXYZINormal; KD_TREE<PointType>::PointVector = std::vector<pcl::PointXYZINormal, Eigen::aligned_allocator<pcl::PointXYZINormal> >][m[K’:
+[6.301s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:1732:16:[m[K   required from here
+[6.301s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:662:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<pcl::PointXYZINormal, Eigen::aligned_allocator<pcl::PointXYZINormal> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[6.301s]   662 |     for (int i = 0; [01;35m[Ki < Points_deleted.size()[m[K; i++)
+[6.301s]       |                     [01;35m[K~~^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[6.301s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/fastlio2/src/map_builder/ikd_Tree.cpp:666:23:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<pcl::PointXYZINormal, Eigen::aligned_allocator<pcl::PointXYZINormal> >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[6.301s]   666 |     for (int i = 0; [01;35m[Ki < Multithread_Points_deleted.size()[m[K; i++)
+[6.301s]       |                     [01;35m[K~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[102.011s] [100%] [32m[1mLinking CXX executable lio_node[0m
+[102.496s] [100%] Built target lio_node
+[102.507s] Invoked command in '/home/zaq/code/Auto_Car/ws_livox/build/fastlio2' returned '0': AMENT_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/zaq/code/Auto_Car/ws_livox/build/fastlio2 -- -j16 -l16
+[102.509s] Invoking command in '/home/zaq/code/Auto_Car/ws_livox/build/fastlio2': AMENT_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/zaq/code/Auto_Car/ws_livox/build/fastlio2
+[102.515s] -- Install configuration: "Release"
+[102.515s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/lib/fastlio2/lio_node
+[102.517s] -- Set runtime path of "/home/zaq/code/Auto_Car/ws_livox/install/fastlio2/lib/fastlio2/lio_node" to ""
+[102.517s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/launch
+[102.517s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/launch/lio_launch.py
+[102.517s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/rviz
+[102.518s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/rviz/fastlio2.rviz
+[102.518s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/config
+[102.518s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/config/lio.yaml
+[102.519s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/ament_index/resource_index/package_run_dependencies/fastlio2
+[102.519s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/ament_index/resource_index/parent_prefix_path/fastlio2
+[102.519s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/environment/ament_prefix_path.sh
+[102.520s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/environment/ament_prefix_path.dsv
+[102.520s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/environment/path.sh
+[102.520s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/environment/path.dsv
+[102.520s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/local_setup.bash
+[102.520s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/local_setup.sh
+[102.520s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/local_setup.zsh
+[102.520s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/local_setup.dsv
+[102.521s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/package.dsv
+[102.521s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/ament_index/resource_index/packages/fastlio2
+[102.521s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/cmake/fastlio2Config.cmake
+[102.521s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/cmake/fastlio2Config-version.cmake
+[102.521s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/package.xml
+[102.524s] Invoked command in '/home/zaq/code/Auto_Car/ws_livox/build/fastlio2' returned '0': AMENT_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/zaq/code/Auto_Car/ws_livox/build/fastlio2

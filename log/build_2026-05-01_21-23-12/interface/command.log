@@ -1,0 +1,1 @@
+Invoking command in '/home/zaq/code/Auto_Car/ws_livox/build/interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zaq/code/Auto_Car/ws_livox/build/interface -- -j16 -l16

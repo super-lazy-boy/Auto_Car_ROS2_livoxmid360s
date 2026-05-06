@@ -1,0 +1,91 @@
+[0.741s] Invoking command in '/home/zaq/code/Auto_Car/ws_livox/src/navigation2/nav2_simple_commander': AMENT_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/nav2_msgs:/home/zaq/code/Auto_Car/ws_livox/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/nav2_msgs:/home/zaq/code/Auto_Car/ws_livox/install/nav2_common:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/build/nav2_simple_commander/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/zaq/code/Auto_Car/ws_livox/install/nav2_simple_commander/lib/python3.10/site-packages:/home/zaq/code/Auto_Car/ws_livox/install/nav2_msgs/lib/python3.10/site-packages:/home/zaq/code/Auto_Car/ws_livox/install/nav2_common/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/nav2_simple_commander build --build-base /home/zaq/code/Auto_Car/ws_livox/build/nav2_simple_commander/build install --record /home/zaq/code/Auto_Car/ws_livox/build/nav2_simple_commander/install.log --single-version-externally-managed install_data
+[0.908s] running egg_info
+[0.908s] creating ../../../build/nav2_simple_commander/nav2_simple_commander.egg-info
+[0.908s] writing ../../../build/nav2_simple_commander/nav2_simple_commander.egg-info/PKG-INFO
+[0.909s] writing dependency_links to ../../../build/nav2_simple_commander/nav2_simple_commander.egg-info/dependency_links.txt
+[0.909s] writing entry points to ../../../build/nav2_simple_commander/nav2_simple_commander.egg-info/entry_points.txt
+[0.909s] writing requirements to ../../../build/nav2_simple_commander/nav2_simple_commander.egg-info/requires.txt
+[0.909s] writing top-level names to ../../../build/nav2_simple_commander/nav2_simple_commander.egg-info/top_level.txt
+[0.909s] writing manifest file '../../../build/nav2_simple_commander/nav2_simple_commander.egg-info/SOURCES.txt'
+[0.911s] reading manifest file '../../../build/nav2_simple_commander/nav2_simple_commander.egg-info/SOURCES.txt'
+[0.912s] writing manifest file '../../../build/nav2_simple_commander/nav2_simple_commander.egg-info/SOURCES.txt'
+[0.913s] running build
+[0.913s] running build_py
+[0.913s] creating /home/zaq/code/Auto_Car/ws_livox/build/nav2_simple_commander/build
+[0.913s] creating /home/zaq/code/Auto_Car/ws_livox/build/nav2_simple_commander/build/lib
+[0.913s] creating /home/zaq/code/Auto_Car/ws_livox/build/nav2_simple_commander/build/lib/nav2_simple_commander
+[0.913s] copying nav2_simple_commander/demo_inspection.py -> /home/zaq/code/Auto_Car/ws_livox/build/nav2_simple_commander/build/lib/nav2_simple_commander
+[0.913s] copying nav2_simple_commander/__init__.py -> /home/zaq/code/Auto_Car/ws_livox/build/nav2_simple_commander/build/lib/nav2_simple_commander
+[0.913s] copying nav2_simple_commander/example_assisted_teleop.py -> /home/zaq/code/Auto_Car/ws_livox/build/nav2_simple_commander/build/lib/nav2_simple_commander
+[0.913s] copying nav2_simple_commander/demo_security.py -> /home/zaq/code/Auto_Car/ws_livox/build/nav2_simple_commander/build/lib/nav2_simple_commander
+[0.914s] copying nav2_simple_commander/demo_recoveries.py -> /home/zaq/code/Auto_Car/ws_livox/build/nav2_simple_commander/build/lib/nav2_simple_commander
+[0.914s] copying nav2_simple_commander/example_nav_to_pose.py -> /home/zaq/code/Auto_Car/ws_livox/build/nav2_simple_commander/build/lib/nav2_simple_commander
+[0.914s] copying nav2_simple_commander/robot_navigator.py -> /home/zaq/code/Auto_Car/ws_livox/build/nav2_simple_commander/build/lib/nav2_simple_commander
+[0.915s] copying nav2_simple_commander/example_waypoint_follower.py -> /home/zaq/code/Auto_Car/ws_livox/build/nav2_simple_commander/build/lib/nav2_simple_commander
+[0.915s] copying nav2_simple_commander/line_iterator.py -> /home/zaq/code/Auto_Car/ws_livox/build/nav2_simple_commander/build/lib/nav2_simple_commander
+[0.915s] copying nav2_simple_commander/footprint_collision_checker.py -> /home/zaq/code/Auto_Car/ws_livox/build/nav2_simple_commander/build/lib/nav2_simple_commander
+[0.916s] copying nav2_simple_commander/demo_picking.py -> /home/zaq/code/Auto_Car/ws_livox/build/nav2_simple_commander/build/lib/nav2_simple_commander
+[0.917s] copying nav2_simple_commander/example_follow_path.py -> /home/zaq/code/Auto_Car/ws_livox/build/nav2_simple_commander/build/lib/nav2_simple_commander
+[0.917s] copying nav2_simple_commander/costmap_2d.py -> /home/zaq/code/Auto_Car/ws_livox/build/nav2_simple_commander/build/lib/nav2_simple_commander
+[0.918s] copying nav2_simple_commander/example_nav_through_poses.py -> /home/zaq/code/Auto_Car/ws_livox/build/nav2_simple_commander/build/lib/nav2_simple_commander
+[0.918s] running install
+[0.919s] running install_lib
+[0.919s] creating /home/zaq/code/Auto_Car/ws_livox/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander
+[0.919s] copying /home/zaq/code/Auto_Car/ws_livox/build/nav2_simple_commander/build/lib/nav2_simple_commander/demo_inspection.py -> /home/zaq/code/Auto_Car/ws_livox/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander
+[0.920s] copying /home/zaq/code/Auto_Car/ws_livox/build/nav2_simple_commander/build/lib/nav2_simple_commander/__init__.py -> /home/zaq/code/Auto_Car/ws_livox/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander
+[0.920s] copying /home/zaq/code/Auto_Car/ws_livox/build/nav2_simple_commander/build/lib/nav2_simple_commander/example_assisted_teleop.py -> /home/zaq/code/Auto_Car/ws_livox/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander
+[0.920s] copying /home/zaq/code/Auto_Car/ws_livox/build/nav2_simple_commander/build/lib/nav2_simple_commander/demo_security.py -> /home/zaq/code/Auto_Car/ws_livox/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander
+[0.920s] copying /home/zaq/code/Auto_Car/ws_livox/build/nav2_simple_commander/build/lib/nav2_simple_commander/demo_recoveries.py -> /home/zaq/code/Auto_Car/ws_livox/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander
+[0.920s] copying /home/zaq/code/Auto_Car/ws_livox/build/nav2_simple_commander/build/lib/nav2_simple_commander/example_nav_to_pose.py -> /home/zaq/code/Auto_Car/ws_livox/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander
+[0.920s] copying /home/zaq/code/Auto_Car/ws_livox/build/nav2_simple_commander/build/lib/nav2_simple_commander/robot_navigator.py -> /home/zaq/code/Auto_Car/ws_livox/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander
+[0.920s] copying /home/zaq/code/Auto_Car/ws_livox/build/nav2_simple_commander/build/lib/nav2_simple_commander/example_waypoint_follower.py -> /home/zaq/code/Auto_Car/ws_livox/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander
+[0.920s] copying /home/zaq/code/Auto_Car/ws_livox/build/nav2_simple_commander/build/lib/nav2_simple_commander/line_iterator.py -> /home/zaq/code/Auto_Car/ws_livox/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander
+[0.920s] copying /home/zaq/code/Auto_Car/ws_livox/build/nav2_simple_commander/build/lib/nav2_simple_commander/footprint_collision_checker.py -> /home/zaq/code/Auto_Car/ws_livox/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander
+[0.920s] copying /home/zaq/code/Auto_Car/ws_livox/build/nav2_simple_commander/build/lib/nav2_simple_commander/demo_picking.py -> /home/zaq/code/Auto_Car/ws_livox/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander
+[0.920s] copying /home/zaq/code/Auto_Car/ws_livox/build/nav2_simple_commander/build/lib/nav2_simple_commander/example_follow_path.py -> /home/zaq/code/Auto_Car/ws_livox/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander
+[0.920s] copying /home/zaq/code/Auto_Car/ws_livox/build/nav2_simple_commander/build/lib/nav2_simple_commander/costmap_2d.py -> /home/zaq/code/Auto_Car/ws_livox/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander
+[0.920s] copying /home/zaq/code/Auto_Car/ws_livox/build/nav2_simple_commander/build/lib/nav2_simple_commander/example_nav_through_poses.py -> /home/zaq/code/Auto_Car/ws_livox/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander
+[0.921s] byte-compiling /home/zaq/code/Auto_Car/ws_livox/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander/demo_inspection.py to demo_inspection.cpython-310.pyc
+[0.922s] byte-compiling /home/zaq/code/Auto_Car/ws_livox/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander/__init__.py to __init__.cpython-310.pyc
+[0.922s] byte-compiling /home/zaq/code/Auto_Car/ws_livox/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander/example_assisted_teleop.py to example_assisted_teleop.cpython-310.pyc
+[0.922s] byte-compiling /home/zaq/code/Auto_Car/ws_livox/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander/demo_security.py to demo_security.cpython-310.pyc
+[0.922s] byte-compiling /home/zaq/code/Auto_Car/ws_livox/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander/demo_recoveries.py to demo_recoveries.cpython-310.pyc
+[0.923s] byte-compiling /home/zaq/code/Auto_Car/ws_livox/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander/example_nav_to_pose.py to example_nav_to_pose.cpython-310.pyc
+[0.923s] byte-compiling /home/zaq/code/Auto_Car/ws_livox/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander/robot_navigator.py to robot_navigator.cpython-310.pyc
+[0.926s] byte-compiling /home/zaq/code/Auto_Car/ws_livox/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander/example_waypoint_follower.py to example_waypoint_follower.cpython-310.pyc
+[0.926s] byte-compiling /home/zaq/code/Auto_Car/ws_livox/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander/line_iterator.py to line_iterator.cpython-310.pyc
+[0.926s] byte-compiling /home/zaq/code/Auto_Car/ws_livox/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander/footprint_collision_checker.py to footprint_collision_checker.cpython-310.pyc
+[0.927s] byte-compiling /home/zaq/code/Auto_Car/ws_livox/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander/demo_picking.py to demo_picking.cpython-310.pyc
+[0.927s] byte-compiling /home/zaq/code/Auto_Car/ws_livox/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander/example_follow_path.py to example_follow_path.cpython-310.pyc
+[0.927s] byte-compiling /home/zaq/code/Auto_Car/ws_livox/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander/costmap_2d.py to costmap_2d.cpython-310.pyc
+[0.928s] byte-compiling /home/zaq/code/Auto_Car/ws_livox/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander/example_nav_through_poses.py to example_nav_through_poses.cpython-310.pyc
+[0.928s] running install_data
+[0.928s] creating /home/zaq/code/Auto_Car/ws_livox/install/nav2_simple_commander/share/ament_index
+[0.928s] creating /home/zaq/code/Auto_Car/ws_livox/install/nav2_simple_commander/share/ament_index/resource_index
+[0.928s] creating /home/zaq/code/Auto_Car/ws_livox/install/nav2_simple_commander/share/ament_index/resource_index/packages
+[0.928s] copying resource/nav2_simple_commander -> /home/zaq/code/Auto_Car/ws_livox/install/nav2_simple_commander/share/ament_index/resource_index/packages
+[0.929s] copying package.xml -> /home/zaq/code/Auto_Car/ws_livox/install/nav2_simple_commander/share/nav2_simple_commander
+[0.929s] copying launch/nav_to_pose_example_launch.py -> /home/zaq/code/Auto_Car/ws_livox/install/nav2_simple_commander/share/nav2_simple_commander
+[0.929s] copying launch/follow_path_example_launch.py -> /home/zaq/code/Auto_Car/ws_livox/install/nav2_simple_commander/share/nav2_simple_commander
+[0.929s] copying launch/assisted_teleop_example_launch.py -> /home/zaq/code/Auto_Car/ws_livox/install/nav2_simple_commander/share/nav2_simple_commander
+[0.930s] copying launch/nav_through_poses_example_launch.py -> /home/zaq/code/Auto_Car/ws_livox/install/nav2_simple_commander/share/nav2_simple_commander
+[0.930s] copying launch/security_demo_launch.py -> /home/zaq/code/Auto_Car/ws_livox/install/nav2_simple_commander/share/nav2_simple_commander
+[0.930s] copying launch/inspection_demo_launch.py -> /home/zaq/code/Auto_Car/ws_livox/install/nav2_simple_commander/share/nav2_simple_commander
+[0.930s] copying launch/waypoint_follower_example_launch.py -> /home/zaq/code/Auto_Car/ws_livox/install/nav2_simple_commander/share/nav2_simple_commander
+[0.931s] copying launch/warehouse.world -> /home/zaq/code/Auto_Car/ws_livox/install/nav2_simple_commander/share/nav2_simple_commander
+[0.931s] copying launch/picking_demo_launch.py -> /home/zaq/code/Auto_Car/ws_livox/install/nav2_simple_commander/share/nav2_simple_commander
+[0.931s] copying launch/recoveries_example_launch.py -> /home/zaq/code/Auto_Car/ws_livox/install/nav2_simple_commander/share/nav2_simple_commander
+[0.932s] running install_egg_info
+[0.933s] Copying ../../../build/nav2_simple_commander/nav2_simple_commander.egg-info to /home/zaq/code/Auto_Car/ws_livox/install/nav2_simple_commander/lib/python3.10/site-packages/nav2_simple_commander-1.0.0-py3.10.egg-info
+[0.934s] running install_scripts
+[0.948s] Installing demo_inspection script to /home/zaq/code/Auto_Car/ws_livox/install/nav2_simple_commander/lib/nav2_simple_commander
+[0.948s] Installing demo_picking script to /home/zaq/code/Auto_Car/ws_livox/install/nav2_simple_commander/lib/nav2_simple_commander
+[0.948s] Installing demo_recoveries script to /home/zaq/code/Auto_Car/ws_livox/install/nav2_simple_commander/lib/nav2_simple_commander
+[0.948s] Installing demo_security script to /home/zaq/code/Auto_Car/ws_livox/install/nav2_simple_commander/lib/nav2_simple_commander
+[0.948s] Installing example_assisted_teleop script to /home/zaq/code/Auto_Car/ws_livox/install/nav2_simple_commander/lib/nav2_simple_commander
+[0.948s] Installing example_follow_path script to /home/zaq/code/Auto_Car/ws_livox/install/nav2_simple_commander/lib/nav2_simple_commander
+[0.948s] Installing example_nav_through_poses script to /home/zaq/code/Auto_Car/ws_livox/install/nav2_simple_commander/lib/nav2_simple_commander
+[0.948s] Installing example_nav_to_pose script to /home/zaq/code/Auto_Car/ws_livox/install/nav2_simple_commander/lib/nav2_simple_commander
+[0.949s] Installing example_waypoint_follower script to /home/zaq/code/Auto_Car/ws_livox/install/nav2_simple_commander/lib/nav2_simple_commander
+[0.949s] writing list of installed files to '/home/zaq/code/Auto_Car/ws_livox/build/nav2_simple_commander/install.log'
+[0.972s] Invoked command in '/home/zaq/code/Auto_Car/ws_livox/src/navigation2/nav2_simple_commander' returned '0': AMENT_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/nav2_msgs:/home/zaq/code/Auto_Car/ws_livox/install/nav2_common:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/nav2_msgs:/home/zaq/code/Auto_Car/ws_livox/install/nav2_common:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/nav2_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/build/nav2_simple_commander/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/zaq/code/Auto_Car/ws_livox/install/nav2_simple_commander/lib/python3.10/site-packages:/home/zaq/code/Auto_Car/ws_livox/install/nav2_msgs/lib/python3.10/site-packages:/home/zaq/code/Auto_Car/ws_livox/install/nav2_common/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/nav2_simple_commander build --build-base /home/zaq/code/Auto_Car/ws_livox/build/nav2_simple_commander/build install --record /home/zaq/code/Auto_Car/ws_livox/build/nav2_simple_commander/install.log --single-version-externally-managed install_data

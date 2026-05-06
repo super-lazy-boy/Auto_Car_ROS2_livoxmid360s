@@ -1,0 +1,108 @@
+[0.007s] Invoking command in '/home/zaq/code/Auto_Car/ws_livox/build/livox_ros_driver2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/zaq/code/Auto_Car/ws_livox/src/livox_ros_driver2 -DPython3_EXECUTABLE=/usr/bin/python3 -DPYTHON_EXECUTABLE=/usr/bin/python3 -DPython3_FIND_STRATEGY=LOCATION -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2
+[0.048s] -- The C compiler identification is GNU 11.4.0
+[0.088s] -- The CXX compiler identification is GNU 11.4.0
+[0.093s] -- Detecting C compiler ABI info
+[0.147s] -- Detecting C compiler ABI info - done
+[0.152s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.152s] -- Detecting C compile features
+[0.152s] -- Detecting C compile features - done
+[0.154s] -- Detecting CXX compiler ABI info
+[0.213s] -- Detecting CXX compiler ABI info - done
+[0.218s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.218s] -- Detecting CXX compile features
+[0.218s] -- Detecting CXX compile features - done
+[0.218s] -- livox_ros_driver2 version: 1.2.4
+[0.219s] -- Found ament_cmake_auto: 1.3.13 (/opt/ros/humble/share/ament_cmake_auto/cmake)
+[0.320s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.359s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.414s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.418s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.443s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.492s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.493s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.562s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.582s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.612s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.617s] -- Looking for pthread.h
+[0.675s] -- Looking for pthread.h - found
+[0.675s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.730s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.732s] -- Found Threads: TRUE  
+[0.822s] -- Checking for module 'eigen3'
+[0.835s] --   Found eigen3, version 3.4.0
+[0.866s] -- Found Eigen: /usr/include/eigen3 (Required is at least version "3.1") 
+[0.866s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[0.890s] -- Checking for module 'flann'
+[0.901s] --   Found flann, version 1.9.1
+[0.936s] -- Found FLANN: /usr/lib/x86_64-linux-gnu/libflann_cpp.so  
+[0.937s] -- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)
+[1.648s] -- Checking for module 'libusb-1.0'
+[1.660s] --   Found libusb-1.0, version 1.0.25
+[1.692s] -- Found libusb: /usr/lib/x86_64-linux-gnu/libusb-1.0.so  
+[1.693s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[1.746s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[1.845s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[1.851s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[1.856s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[1.950s] -- Found Qhull version 8.0.2
+[2.049s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[2.145s] -- Found PCL_COMMON: /usr/lib/x86_64-linux-gnu/libpcl_common.so  
+[2.145s] -- Found PCL_KDTREE: /usr/lib/x86_64-linux-gnu/libpcl_kdtree.so  
+[2.146s] -- Found PCL_OCTREE: /usr/lib/x86_64-linux-gnu/libpcl_octree.so  
+[2.146s] -- Found PCL_SEARCH: /usr/lib/x86_64-linux-gnu/libpcl_search.so  
+[2.147s] -- Found PCL_SAMPLE_CONSENSUS: /usr/lib/x86_64-linux-gnu/libpcl_sample_consensus.so  
+[2.147s] -- Found PCL_FILTERS: /usr/lib/x86_64-linux-gnu/libpcl_filters.so  
+[2.147s] -- Found PCL_2D: /usr/include/pcl-1.12  
+[2.148s] -- Found PCL_GEOMETRY: /usr/include/pcl-1.12  
+[2.148s] -- Found PCL_IO: /usr/lib/x86_64-linux-gnu/libpcl_io.so  
+[2.149s] -- Found PCL_FEATURES: /usr/lib/x86_64-linux-gnu/libpcl_features.so  
+[2.149s] -- Found PCL_ML: /usr/lib/x86_64-linux-gnu/libpcl_ml.so  
+[2.150s] -- Found PCL_SEGMENTATION: /usr/lib/x86_64-linux-gnu/libpcl_segmentation.so  
+[2.150s] -- Found PCL_VISUALIZATION: /usr/lib/x86_64-linux-gnu/libpcl_visualization.so  
+[2.151s] -- Found PCL_SURFACE: /usr/lib/x86_64-linux-gnu/libpcl_surface.so  
+[2.151s] -- Found PCL_REGISTRATION: /usr/lib/x86_64-linux-gnu/libpcl_registration.so  
+[2.152s] -- Found PCL_KEYPOINTS: /usr/lib/x86_64-linux-gnu/libpcl_keypoints.so  
+[2.152s] -- Found PCL_TRACKING: /usr/lib/x86_64-linux-gnu/libpcl_tracking.so  
+[2.153s] -- Found PCL_RECOGNITION: /usr/lib/x86_64-linux-gnu/libpcl_recognition.so  
+[2.154s] -- Found PCL_STEREO: /usr/lib/x86_64-linux-gnu/libpcl_stereo.so  
+[2.154s] -- Found PCL_APPS: /usr/lib/x86_64-linux-gnu/libpcl_apps.so  
+[2.154s] -- Found PCL_IN_HAND_SCANNER: /usr/include/pcl-1.12  
+[2.155s] -- Found PCL_MODELER: /usr/include/pcl-1.12  
+[2.155s] -- Found PCL_POINT_CLOUD_EDITOR: /usr/include/pcl-1.12  
+[2.155s] -- Found PCL_OUTOFCORE: /usr/lib/x86_64-linux-gnu/libpcl_outofcore.so  
+[2.156s] -- Found PCL_PEOPLE: /usr/lib/x86_64-linux-gnu/libpcl_people.so  
+[2.189s] -- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.2") 
+[2.190s] -- Checking for module 'apr-1'
+[2.192s] --   No package 'apr-1' found
+[2.323s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[2.462s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.647s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.663s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[2.665s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[2.685s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[2.685s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[2.685s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[2.685s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[2.699s] -- Found PythonExtra: .so  
+[2.738s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[2.754s] -- Added test 'copyright' to check source files copyright and LICENSE
+[2.777s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[2.778s] -- Configured cppcheck include dirs: /home/zaq/code/Auto_Car/ws_livox/src/livox_ros_driver2/3rdparty;/home/zaq/code/Auto_Car/ws_livox/src/livox_ros_driver2/src
+[2.778s] -- Configured cppcheck exclude dirs and/or files: 
+[2.801s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[2.801s] -- Configured cpplint exclude dirs and/or files: 
+[2.804s] -- Added test 'flake8' to check Python code syntax and style conventions
+[2.809s] -- Added test 'lint_cmake' to check CMake code style
+[2.813s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[2.835s] -- Added test 'uncrustify' to check C / C++ code style
+[2.835s] -- Configured uncrustify additional arguments: 
+[2.838s] -- Added test 'xmllint' to check XML markup files
+[2.840s] -- Configuring done
+[2.844s] [0mCMake Error: The following variables are used in this project, but they are set to NOTFOUND.
+[2.844s] Please set them or make sure they are set and tested correctly in the CMake files:
+[2.844s] /home/zaq/code/Auto_Car/ws_livox/src/livox_ros_driver2/LIVOX_INTERFACES_INCLUDE_DIRECTORIES
+[2.844s]    used as include directory in directory /home/zaq/code/Auto_Car/ws_livox/src/livox_ros_driver2
+[2.844s] [0m
+[2.885s] -- Generating done
+[2.887s] [0mCMake Generate step failed.  Build files cannot be regenerated correctly.[0m
+[2.906s] Invoked command in '/home/zaq/code/Auto_Car/ws_livox/build/livox_ros_driver2' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/zaq/code/Auto_Car/ws_livox/src/livox_ros_driver2 -DPython3_EXECUTABLE=/usr/bin/python3 -DPYTHON_EXECUTABLE=/usr/bin/python3 -DPython3_FIND_STRATEGY=LOCATION -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2

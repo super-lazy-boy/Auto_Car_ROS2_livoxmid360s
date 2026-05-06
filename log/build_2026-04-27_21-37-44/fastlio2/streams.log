@@ -1,0 +1,28 @@
+[0.013s] Invoking command in '/home/zaq/code/Auto_Car/ws_livox/build/fastlio2': AMENT_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/zaq/code/Auto_Car/ws_livox/build/fastlio2 -- -j16 -l16
+[0.071s] [100%] Built target lio_node
+[0.082s] Invoked command in '/home/zaq/code/Auto_Car/ws_livox/build/fastlio2' returned '0': AMENT_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/zaq/code/Auto_Car/ws_livox/build/fastlio2 -- -j16 -l16
+[0.083s] Invoking command in '/home/zaq/code/Auto_Car/ws_livox/build/fastlio2': AMENT_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/zaq/code/Auto_Car/ws_livox/build/fastlio2
+[0.089s] -- Install configuration: "Release"
+[0.089s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/lib/fastlio2/lio_node
+[0.089s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/launch
+[0.089s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/launch/lio_launch.py
+[0.089s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/rviz
+[0.089s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/rviz/fastlio2.rviz
+[0.089s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/config
+[0.089s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/config/lio.yaml
+[0.089s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/ament_index/resource_index/package_run_dependencies/fastlio2
+[0.089s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/ament_index/resource_index/parent_prefix_path/fastlio2
+[0.089s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/environment/ament_prefix_path.sh
+[0.089s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/environment/ament_prefix_path.dsv
+[0.089s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/environment/path.sh
+[0.089s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/environment/path.dsv
+[0.089s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/local_setup.bash
+[0.089s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/local_setup.sh
+[0.089s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/local_setup.zsh
+[0.090s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/local_setup.dsv
+[0.090s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/package.dsv
+[0.090s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/ament_index/resource_index/packages/fastlio2
+[0.090s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/cmake/fastlio2Config.cmake
+[0.090s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/cmake/fastlio2Config-version.cmake
+[0.090s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/package.xml
+[0.109s] Invoked command in '/home/zaq/code/Auto_Car/ws_livox/build/fastlio2' returned '0': AMENT_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/zaq/code/Auto_Car/ws_livox/build/fastlio2

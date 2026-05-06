@@ -1,0 +1,28 @@
+[0.012s] Invoking command in '/home/zaq/code/Auto_Car/ws_livox/build/pgo': AMENT_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/zaq/code/Auto_Car/ws_livox/build/pgo -- -j16 -l16
+[0.068s] [100%] Built target pgo_node
+[0.077s] Invoked command in '/home/zaq/code/Auto_Car/ws_livox/build/pgo' returned '0': AMENT_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/zaq/code/Auto_Car/ws_livox/build/pgo -- -j16 -l16
+[0.078s] Invoking command in '/home/zaq/code/Auto_Car/ws_livox/build/pgo': AMENT_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/zaq/code/Auto_Car/ws_livox/build/pgo
+[0.083s] -- Install configuration: "Release"
+[0.083s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/pgo/lib/pgo/pgo_node
+[0.083s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/pgo/share/pgo/launch
+[0.083s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/pgo/share/pgo/launch/pgo_launch.py
+[0.084s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/pgo/share/pgo/config
+[0.084s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/pgo/share/pgo/config/pgo.yaml
+[0.084s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/pgo/share/pgo/rviz
+[0.084s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/pgo/share/pgo/rviz/pgo.rviz
+[0.084s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/pgo/share/ament_index/resource_index/package_run_dependencies/pgo
+[0.084s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/pgo/share/ament_index/resource_index/parent_prefix_path/pgo
+[0.084s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/pgo/share/pgo/environment/ament_prefix_path.sh
+[0.084s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/pgo/share/pgo/environment/ament_prefix_path.dsv
+[0.084s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/pgo/share/pgo/environment/path.sh
+[0.084s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/pgo/share/pgo/environment/path.dsv
+[0.084s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/pgo/share/pgo/local_setup.bash
+[0.084s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/pgo/share/pgo/local_setup.sh
+[0.084s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/pgo/share/pgo/local_setup.zsh
+[0.084s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/pgo/share/pgo/local_setup.dsv
+[0.084s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/pgo/share/pgo/package.dsv
+[0.084s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/pgo/share/ament_index/resource_index/packages/pgo
+[0.084s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/pgo/share/pgo/cmake/pgoConfig.cmake
+[0.084s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/pgo/share/pgo/cmake/pgoConfig-version.cmake
+[0.084s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/pgo/share/pgo/package.xml
+[0.106s] Invoked command in '/home/zaq/code/Auto_Car/ws_livox/build/pgo' returned '0': AMENT_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/zaq/code/Auto_Car/ws_livox/build/pgo

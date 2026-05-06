@@ -1,0 +1,96 @@
+[0.011s] Invoking command in '/home/zaq/code/Auto_Car/ws_livox/build/nav_2d_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/zaq/code/Auto_Car/ws_livox/src/navigation2/nav2_dwb_controller/nav_2d_msgs -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/zaq/code/Auto_Car/ws_livox/install/nav_2d_msgs
+[0.100s] -- The C compiler identification is GNU 11.4.0
+[0.150s] -- The CXX compiler identification is GNU 11.4.0
+[0.157s] -- Detecting C compiler ABI info
+[0.213s] -- Detecting C compiler ABI info - done
+[0.217s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.218s] -- Detecting C compile features
+[0.218s] -- Detecting C compile features - done
+[0.220s] -- Detecting CXX compiler ABI info
+[0.285s] -- Detecting CXX compiler ABI info - done
+[0.290s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.290s] -- Detecting CXX compile features
+[0.290s] -- Detecting CXX compile features - done
+[0.293s] -- Found geometry_msgs: 4.9.1 (/opt/ros/humble/share/geometry_msgs/cmake)
+[0.756s] -- Found Python3: /home/zaq/anaconda3/bin/python3 (found version "3.10.9") found components: Interpreter 
+[0.801s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.853s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.857s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.863s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.872s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.884s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.908s] -- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[1.128s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[1.463s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.598s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.617s] -- Found PythonInterp: /home/zaq/anaconda3/bin/python3 (found suitable version "3.10.9", minimum required is "3.6") 
+[1.618s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[1.637s] -- Found PythonLibs: /home/zaq/anaconda3/lib/libpython3.10.so (found suitable version "3.10.9", minimum required is "3.5") 
+[1.637s] -- Using PYTHON_EXECUTABLE: /home/zaq/anaconda3/bin/python3
+[1.637s] -- Using PYTHON_INCLUDE_DIRS: /home/zaq/anaconda3/include/python3.10
+[1.637s] -- Using PYTHON_LIBRARIES: /home/zaq/anaconda3/lib/libpython3.10.so
+[1.654s] -- Found PythonExtra: .so  
+[1.766s] -- Using numpy include directory: /home/zaq/anaconda3/lib/python3.10/site-packages/numpy/core/include
+[1.839s] -- Configuring done
+[1.860s] [33mCMake Warning at /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:166 (add_library):
+[1.860s]   Cannot generate a safe runtime search path for target
+[1.860s]   nav_2d_msgs__rosidl_generator_py because files in some directories may
+[1.860s]   conflict with libraries in implicit directories:
+[1.860s] 
+[1.860s]     runtime library [libpython3.10.so.1.0] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[1.860s]       /home/zaq/anaconda3/lib
+[1.860s] 
+[1.860s]   Some of these libraries may not be found correctly.
+[1.860s] Call Stack (most recent call first):
+[1.860s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[1.860s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[1.860s]   CMakeLists.txt:8 (rosidl_generate_interfaces)
+[1.860s] 
+[1.860s] [0m
+[1.862s] [33mCMake Warning at /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:226 (add_library):
+[1.862s]   Cannot generate a safe runtime search path for target
+[1.862s]   nav_2d_msgs__rosidl_typesupport_fastrtps_c__pyext because files in some
+[1.862s]   directories may conflict with libraries in implicit directories:
+[1.862s] 
+[1.862s]     runtime library [libpython3.10.so.1.0] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[1.862s]       /home/zaq/anaconda3/lib
+[1.862s] 
+[1.862s]   Some of these libraries may not be found correctly.
+[1.862s] Call Stack (most recent call first):
+[1.862s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[1.862s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[1.862s]   CMakeLists.txt:8 (rosidl_generate_interfaces)
+[1.862s] 
+[1.862s] [0m
+[1.863s] [33mCMake Warning at /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:226 (add_library):
+[1.863s]   Cannot generate a safe runtime search path for target
+[1.863s]   nav_2d_msgs__rosidl_typesupport_introspection_c__pyext because files in
+[1.863s]   some directories may conflict with libraries in implicit directories:
+[1.863s] 
+[1.863s]     runtime library [libpython3.10.so.1.0] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[1.863s]       /home/zaq/anaconda3/lib
+[1.863s] 
+[1.863s]   Some of these libraries may not be found correctly.
+[1.864s] Call Stack (most recent call first):
+[1.864s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[1.864s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[1.864s]   CMakeLists.txt:8 (rosidl_generate_interfaces)
+[1.864s] 
+[1.864s] [0m
+[1.865s] [33mCMake Warning at /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:226 (add_library):
+[1.865s]   Cannot generate a safe runtime search path for target
+[1.865s]   nav_2d_msgs__rosidl_typesupport_c__pyext because files in some directories
+[1.865s]   may conflict with libraries in implicit directories:
+[1.865s] 
+[1.865s]     runtime library [libpython3.10.so.1.0] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[1.865s]       /home/zaq/anaconda3/lib
+[1.865s] 
+[1.865s]   Some of these libraries may not be found correctly.
+[1.865s] Call Stack (most recent call first):
+[1.865s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[1.865s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[1.865s]   CMakeLists.txt:8 (rosidl_generate_interfaces)
+[1.865s] 
+[1.865s] [0m
+[1.869s] -- Generating done
+[1.877s] -- Build files have been written to: /home/zaq/code/Auto_Car/ws_livox/build/nav_2d_msgs

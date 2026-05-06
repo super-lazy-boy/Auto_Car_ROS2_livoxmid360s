@@ -1,0 +1,5 @@
+/home/zaq/code/Auto_Car/ws_livox/build/interface/rosidl_adapter/interface:srv/SaveMaps.idl
+/home/zaq/code/Auto_Car/ws_livox/build/interface/rosidl_adapter/interface:srv/Relocalize.idl
+/home/zaq/code/Auto_Car/ws_livox/build/interface/rosidl_adapter/interface:srv/IsValid.idl
+/home/zaq/code/Auto_Car/ws_livox/build/interface/rosidl_adapter/interface:srv/RefineMap.idl
+/home/zaq/code/Auto_Car/ws_livox/build/interface/rosidl_adapter/interface:srv/SavePoses.idl

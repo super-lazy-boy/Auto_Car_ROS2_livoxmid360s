@@ -1,0 +1,548 @@
+[0.080s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--cmake-args', '-DROS_EDITION=ROS2', '-DDISTRO_ROS=humble']
+[0.080s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=16, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=['-DROS_EDITION=ROS2', '-DDISTRO_ROS=humble'], cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x76b9bfa59270>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x76b9bfb62740>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x76b9bfb62740>>)
+[0.238s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.239s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.239s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.239s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.239s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.239s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.239s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/zaq/code/Auto_Car/ws_livox'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/fastlio2) by extensions ['ignore', 'ignore_ament_install']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/fastlio2) by extension 'ignore'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/fastlio2) by extension 'ignore_ament_install'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/fastlio2) by extensions ['colcon_pkg']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/fastlio2) by extension 'colcon_pkg'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/fastlio2) by extensions ['colcon_meta']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/fastlio2) by extension 'colcon_meta'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/fastlio2) by extensions ['ros']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/fastlio2) by extension 'ros'
+[0.252s] DEBUG:colcon.colcon_core.package_identification:Package 'src/fastlio2' with type 'ros.ament_cmake' and name 'fastlio2'
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/hba) by extensions ['ignore', 'ignore_ament_install']
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/hba) by extension 'ignore'
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/hba) by extension 'ignore_ament_install'
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/hba) by extensions ['colcon_pkg']
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/hba) by extension 'colcon_pkg'
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/hba) by extensions ['colcon_meta']
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/hba) by extension 'colcon_meta'
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/hba) by extensions ['ros']
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/hba) by extension 'ros'
+[0.253s] DEBUG:colcon.colcon_core.package_identification:Package 'src/hba' with type 'ros.ament_cmake' and name 'hba'
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/interface) by extensions ['ignore', 'ignore_ament_install']
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/interface) by extension 'ignore'
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/interface) by extension 'ignore_ament_install'
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/interface) by extensions ['colcon_pkg']
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/interface) by extension 'colcon_pkg'
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/interface) by extensions ['colcon_meta']
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/interface) by extension 'colcon_meta'
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/interface) by extensions ['ros']
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/interface) by extension 'ros'
+[0.253s] DEBUG:colcon.colcon_core.package_identification:Package 'src/interface' with type 'ros.ament_cmake' and name 'interface'
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/livox_ros_driver2) by extensions ['ignore', 'ignore_ament_install']
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/livox_ros_driver2) by extension 'ignore'
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/livox_ros_driver2) by extension 'ignore_ament_install'
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/livox_ros_driver2) by extensions ['colcon_pkg']
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/livox_ros_driver2) by extension 'colcon_pkg'
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/livox_ros_driver2) by extensions ['colcon_meta']
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/livox_ros_driver2) by extension 'colcon_meta'
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/livox_ros_driver2) by extensions ['ros']
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/livox_ros_driver2) by extension 'ros'
+[0.255s] DEBUG:colcon.colcon_core.package_identification:Package 'src/livox_ros_driver2' with type 'ros.ament_cmake' and name 'livox_ros_driver2'
+[0.255s] Level 1:colcon.colcon_core.package_identification:_identify(src/localizer) by extensions ['ignore', 'ignore_ament_install']
+[0.255s] Level 1:colcon.colcon_core.package_identification:_identify(src/localizer) by extension 'ignore'
+[0.255s] Level 1:colcon.colcon_core.package_identification:_identify(src/localizer) by extension 'ignore_ament_install'
+[0.255s] Level 1:colcon.colcon_core.package_identification:_identify(src/localizer) by extensions ['colcon_pkg']
+[0.255s] Level 1:colcon.colcon_core.package_identification:_identify(src/localizer) by extension 'colcon_pkg'
+[0.255s] Level 1:colcon.colcon_core.package_identification:_identify(src/localizer) by extensions ['colcon_meta']
+[0.255s] Level 1:colcon.colcon_core.package_identification:_identify(src/localizer) by extension 'colcon_meta'
+[0.255s] Level 1:colcon.colcon_core.package_identification:_identify(src/localizer) by extensions ['ros']
+[0.255s] Level 1:colcon.colcon_core.package_identification:_identify(src/localizer) by extension 'ros'
+[0.256s] DEBUG:colcon.colcon_core.package_identification:Package 'src/localizer' with type 'ros.ament_cmake' and name 'localizer'
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src/maps) by extensions ['ignore', 'ignore_ament_install']
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src/maps) by extension 'ignore'
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src/maps) by extension 'ignore_ament_install'
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src/maps) by extensions ['colcon_pkg']
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src/maps) by extension 'colcon_pkg'
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src/maps) by extensions ['colcon_meta']
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src/maps) by extension 'colcon_meta'
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src/maps) by extensions ['ros']
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src/maps) by extension 'ros'
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src/maps) by extensions ['cmake', 'python']
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src/maps) by extension 'cmake'
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src/maps) by extension 'python'
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src/maps) by extensions ['python_setup_py']
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src/maps) by extension 'python_setup_py'
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src/maps/lab) by extensions ['ignore', 'ignore_ament_install']
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src/maps/lab) by extension 'ignore'
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src/maps/lab) by extension 'ignore_ament_install'
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src/maps/lab) by extensions ['colcon_pkg']
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src/maps/lab) by extension 'colcon_pkg'
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src/maps/lab) by extensions ['colcon_meta']
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src/maps/lab) by extension 'colcon_meta'
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/maps/lab) by extensions ['ros']
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/maps/lab) by extension 'ros'
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/maps/lab) by extensions ['cmake', 'python']
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/maps/lab) by extension 'cmake'
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/maps/lab) by extension 'python'
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/maps/lab) by extensions ['python_setup_py']
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/maps/lab) by extension 'python_setup_py'
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/maps/lab/patches) by extensions ['ignore', 'ignore_ament_install']
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/maps/lab/patches) by extension 'ignore'
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/maps/lab/patches) by extension 'ignore_ament_install'
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/maps/lab/patches) by extensions ['colcon_pkg']
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/maps/lab/patches) by extension 'colcon_pkg'
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/maps/lab/patches) by extensions ['colcon_meta']
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/maps/lab/patches) by extension 'colcon_meta'
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/maps/lab/patches) by extensions ['ros']
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/maps/lab/patches) by extension 'ros'
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/maps/lab/patches) by extensions ['cmake', 'python']
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/maps/lab/patches) by extension 'cmake'
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/maps/lab/patches) by extension 'python'
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/maps/lab/patches) by extensions ['python_setup_py']
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/maps/lab/patches) by extension 'python_setup_py'
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/pgo) by extensions ['ignore', 'ignore_ament_install']
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/pgo) by extension 'ignore'
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/pgo) by extension 'ignore_ament_install'
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/pgo) by extensions ['colcon_pkg']
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/pgo) by extension 'colcon_pkg'
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/pgo) by extensions ['colcon_meta']
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/pgo) by extension 'colcon_meta'
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/pgo) by extensions ['ros']
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/pgo) by extension 'ros'
+[0.258s] DEBUG:colcon.colcon_core.package_identification:Package 'src/pgo' with type 'ros.ament_cmake' and name 'pgo'
+[0.258s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.258s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.258s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.258s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.258s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.283s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.283s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.285s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 3 installed packages in /home/user/ros2_ws/install
+[0.285s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 0 installed packages in /home/user/exercises_ws/install
+[0.286s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 376 installed packages in /opt/ros/humble
+[0.288s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.323s] Level 5:colcon.colcon_core.verb:set package 'interface' build argument 'cmake_args' from command line to '['-DROS_EDITION=ROS2', '-DDISTRO_ROS=humble']'
+[0.323s] Level 5:colcon.colcon_core.verb:set package 'interface' build argument 'cmake_target' from command line to 'None'
+[0.323s] Level 5:colcon.colcon_core.verb:set package 'interface' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.323s] Level 5:colcon.colcon_core.verb:set package 'interface' build argument 'cmake_clean_cache' from command line to 'False'
+[0.323s] Level 5:colcon.colcon_core.verb:set package 'interface' build argument 'cmake_clean_first' from command line to 'False'
+[0.323s] Level 5:colcon.colcon_core.verb:set package 'interface' build argument 'cmake_force_configure' from command line to 'False'
+[0.323s] Level 5:colcon.colcon_core.verb:set package 'interface' build argument 'ament_cmake_args' from command line to 'None'
+[0.323s] Level 5:colcon.colcon_core.verb:set package 'interface' build argument 'catkin_cmake_args' from command line to 'None'
+[0.323s] Level 5:colcon.colcon_core.verb:set package 'interface' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.324s] DEBUG:colcon.colcon_core.verb:Building package 'interface' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/zaq/code/Auto_Car/ws_livox/build/interface', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DROS_EDITION=ROS2', '-DDISTRO_ROS=humble'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/zaq/code/Auto_Car/ws_livox/install/interface', 'merge_install': False, 'path': '/home/zaq/code/Auto_Car/ws_livox/src/interface', 'symlink_install': False, 'test_result_base': None}
+[0.324s] Level 5:colcon.colcon_core.verb:set package 'livox_ros_driver2' build argument 'cmake_args' from command line to '['-DROS_EDITION=ROS2', '-DDISTRO_ROS=humble']'
+[0.324s] Level 5:colcon.colcon_core.verb:set package 'livox_ros_driver2' build argument 'cmake_target' from command line to 'None'
+[0.324s] Level 5:colcon.colcon_core.verb:set package 'livox_ros_driver2' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.324s] Level 5:colcon.colcon_core.verb:set package 'livox_ros_driver2' build argument 'cmake_clean_cache' from command line to 'False'
+[0.324s] Level 5:colcon.colcon_core.verb:set package 'livox_ros_driver2' build argument 'cmake_clean_first' from command line to 'False'
+[0.324s] Level 5:colcon.colcon_core.verb:set package 'livox_ros_driver2' build argument 'cmake_force_configure' from command line to 'False'
+[0.324s] Level 5:colcon.colcon_core.verb:set package 'livox_ros_driver2' build argument 'ament_cmake_args' from command line to 'None'
+[0.324s] Level 5:colcon.colcon_core.verb:set package 'livox_ros_driver2' build argument 'catkin_cmake_args' from command line to 'None'
+[0.324s] Level 5:colcon.colcon_core.verb:set package 'livox_ros_driver2' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.324s] DEBUG:colcon.colcon_core.verb:Building package 'livox_ros_driver2' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/zaq/code/Auto_Car/ws_livox/build/livox_ros_driver2', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DROS_EDITION=ROS2', '-DDISTRO_ROS=humble'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2', 'merge_install': False, 'path': '/home/zaq/code/Auto_Car/ws_livox/src/livox_ros_driver2', 'symlink_install': False, 'test_result_base': None}
+[0.324s] Level 5:colcon.colcon_core.verb:set package 'fastlio2' build argument 'cmake_args' from command line to '['-DROS_EDITION=ROS2', '-DDISTRO_ROS=humble']'
+[0.324s] Level 5:colcon.colcon_core.verb:set package 'fastlio2' build argument 'cmake_target' from command line to 'None'
+[0.324s] Level 5:colcon.colcon_core.verb:set package 'fastlio2' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.324s] Level 5:colcon.colcon_core.verb:set package 'fastlio2' build argument 'cmake_clean_cache' from command line to 'False'
+[0.324s] Level 5:colcon.colcon_core.verb:set package 'fastlio2' build argument 'cmake_clean_first' from command line to 'False'
+[0.324s] Level 5:colcon.colcon_core.verb:set package 'fastlio2' build argument 'cmake_force_configure' from command line to 'False'
+[0.324s] Level 5:colcon.colcon_core.verb:set package 'fastlio2' build argument 'ament_cmake_args' from command line to 'None'
+[0.324s] Level 5:colcon.colcon_core.verb:set package 'fastlio2' build argument 'catkin_cmake_args' from command line to 'None'
+[0.324s] Level 5:colcon.colcon_core.verb:set package 'fastlio2' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.324s] DEBUG:colcon.colcon_core.verb:Building package 'fastlio2' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/zaq/code/Auto_Car/ws_livox/build/fastlio2', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DROS_EDITION=ROS2', '-DDISTRO_ROS=humble'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/zaq/code/Auto_Car/ws_livox/install/fastlio2', 'merge_install': False, 'path': '/home/zaq/code/Auto_Car/ws_livox/src/fastlio2', 'symlink_install': False, 'test_result_base': None}
+[0.325s] Level 5:colcon.colcon_core.verb:set package 'hba' build argument 'cmake_args' from command line to '['-DROS_EDITION=ROS2', '-DDISTRO_ROS=humble']'
+[0.325s] Level 5:colcon.colcon_core.verb:set package 'hba' build argument 'cmake_target' from command line to 'None'
+[0.325s] Level 5:colcon.colcon_core.verb:set package 'hba' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.325s] Level 5:colcon.colcon_core.verb:set package 'hba' build argument 'cmake_clean_cache' from command line to 'False'
+[0.325s] Level 5:colcon.colcon_core.verb:set package 'hba' build argument 'cmake_clean_first' from command line to 'False'
+[0.325s] Level 5:colcon.colcon_core.verb:set package 'hba' build argument 'cmake_force_configure' from command line to 'False'
+[0.325s] Level 5:colcon.colcon_core.verb:set package 'hba' build argument 'ament_cmake_args' from command line to 'None'
+[0.325s] Level 5:colcon.colcon_core.verb:set package 'hba' build argument 'catkin_cmake_args' from command line to 'None'
+[0.325s] Level 5:colcon.colcon_core.verb:set package 'hba' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.325s] DEBUG:colcon.colcon_core.verb:Building package 'hba' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/zaq/code/Auto_Car/ws_livox/build/hba', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DROS_EDITION=ROS2', '-DDISTRO_ROS=humble'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/zaq/code/Auto_Car/ws_livox/install/hba', 'merge_install': False, 'path': '/home/zaq/code/Auto_Car/ws_livox/src/hba', 'symlink_install': False, 'test_result_base': None}
+[0.325s] Level 5:colcon.colcon_core.verb:set package 'localizer' build argument 'cmake_args' from command line to '['-DROS_EDITION=ROS2', '-DDISTRO_ROS=humble']'
+[0.325s] Level 5:colcon.colcon_core.verb:set package 'localizer' build argument 'cmake_target' from command line to 'None'
+[0.325s] Level 5:colcon.colcon_core.verb:set package 'localizer' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.325s] Level 5:colcon.colcon_core.verb:set package 'localizer' build argument 'cmake_clean_cache' from command line to 'False'
+[0.325s] Level 5:colcon.colcon_core.verb:set package 'localizer' build argument 'cmake_clean_first' from command line to 'False'
+[0.325s] Level 5:colcon.colcon_core.verb:set package 'localizer' build argument 'cmake_force_configure' from command line to 'False'
+[0.325s] Level 5:colcon.colcon_core.verb:set package 'localizer' build argument 'ament_cmake_args' from command line to 'None'
+[0.325s] Level 5:colcon.colcon_core.verb:set package 'localizer' build argument 'catkin_cmake_args' from command line to 'None'
+[0.325s] Level 5:colcon.colcon_core.verb:set package 'localizer' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.325s] DEBUG:colcon.colcon_core.verb:Building package 'localizer' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/zaq/code/Auto_Car/ws_livox/build/localizer', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DROS_EDITION=ROS2', '-DDISTRO_ROS=humble'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/zaq/code/Auto_Car/ws_livox/install/localizer', 'merge_install': False, 'path': '/home/zaq/code/Auto_Car/ws_livox/src/localizer', 'symlink_install': False, 'test_result_base': None}
+[0.325s] Level 5:colcon.colcon_core.verb:set package 'pgo' build argument 'cmake_args' from command line to '['-DROS_EDITION=ROS2', '-DDISTRO_ROS=humble']'
+[0.325s] Level 5:colcon.colcon_core.verb:set package 'pgo' build argument 'cmake_target' from command line to 'None'
+[0.325s] Level 5:colcon.colcon_core.verb:set package 'pgo' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.325s] Level 5:colcon.colcon_core.verb:set package 'pgo' build argument 'cmake_clean_cache' from command line to 'False'
+[0.325s] Level 5:colcon.colcon_core.verb:set package 'pgo' build argument 'cmake_clean_first' from command line to 'False'
+[0.325s] Level 5:colcon.colcon_core.verb:set package 'pgo' build argument 'cmake_force_configure' from command line to 'False'
+[0.325s] Level 5:colcon.colcon_core.verb:set package 'pgo' build argument 'ament_cmake_args' from command line to 'None'
+[0.325s] Level 5:colcon.colcon_core.verb:set package 'pgo' build argument 'catkin_cmake_args' from command line to 'None'
+[0.325s] Level 5:colcon.colcon_core.verb:set package 'pgo' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.325s] DEBUG:colcon.colcon_core.verb:Building package 'pgo' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/zaq/code/Auto_Car/ws_livox/build/pgo', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': ['-DROS_EDITION=ROS2', '-DDISTRO_ROS=humble'], 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/zaq/code/Auto_Car/ws_livox/install/pgo', 'merge_install': False, 'path': '/home/zaq/code/Auto_Car/ws_livox/src/pgo', 'symlink_install': False, 'test_result_base': None}
+[0.325s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.327s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.327s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/zaq/code/Auto_Car/ws_livox/src/interface' with build type 'ament_cmake'
+[0.327s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/zaq/code/Auto_Car/ws_livox/src/interface'
+[0.328s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.329s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.329s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.332s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/zaq/code/Auto_Car/ws_livox/src/livox_ros_driver2' with build type 'ament_cmake'
+[0.333s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/zaq/code/Auto_Car/ws_livox/src/livox_ros_driver2'
+[0.333s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.333s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.343s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/zaq/code/Auto_Car/ws_livox/build/interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/zaq/code/Auto_Car/ws_livox/src/interface -DROS_EDITION=ROS2 -DDISTRO_ROS=humble -DCMAKE_INSTALL_PREFIX=/home/zaq/code/Auto_Car/ws_livox/install/interface
+[0.346s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/zaq/code/Auto_Car/ws_livox/build/livox_ros_driver2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/zaq/code/Auto_Car/ws_livox/src/livox_ros_driver2 -DROS_EDITION=ROS2 -DDISTRO_ROS=humble -DCMAKE_INSTALL_PREFIX=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2
+[2.162s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/zaq/code/Auto_Car/ws_livox/build/interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/zaq/code/Auto_Car/ws_livox/src/interface -DROS_EDITION=ROS2 -DDISTRO_ROS=humble -DCMAKE_INSTALL_PREFIX=/home/zaq/code/Auto_Car/ws_livox/install/interface
+[2.163s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/zaq/code/Auto_Car/ws_livox/build/interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zaq/code/Auto_Car/ws_livox/build/interface -- -j16 -l16
+[4.702s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/zaq/code/Auto_Car/ws_livox/build/interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zaq/code/Auto_Car/ws_livox/build/interface -- -j16 -l16
+[4.712s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/zaq/code/Auto_Car/ws_livox/build/interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/zaq/code/Auto_Car/ws_livox/build/interface
+[4.722s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/zaq/code/Auto_Car/ws_livox/build/livox_ros_driver2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/zaq/code/Auto_Car/ws_livox/src/livox_ros_driver2 -DROS_EDITION=ROS2 -DDISTRO_ROS=humble -DCMAKE_INSTALL_PREFIX=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2
+[4.724s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/zaq/code/Auto_Car/ws_livox/build/livox_ros_driver2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zaq/code/Auto_Car/ws_livox/build/livox_ros_driver2 -- -j16 -l16
+[4.787s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(interface)
+[4.787s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/zaq/code/Auto_Car/ws_livox/build/interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/zaq/code/Auto_Car/ws_livox/build/interface
+[4.789s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/interface' for CMake module files
+[4.790s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/interface' for CMake config files
+[4.790s] Level 1:colcon.colcon_core.shell:create_environment_hook('interface', 'cmake_prefix_path')
+[4.790s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/hook/cmake_prefix_path.ps1'
+[4.791s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/hook/cmake_prefix_path.dsv'
+[4.791s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/hook/cmake_prefix_path.sh'
+[4.792s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/interface/lib'
+[4.792s] Level 1:colcon.colcon_core.shell:create_environment_hook('interface', 'ld_library_path_lib')
+[4.792s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/hook/ld_library_path_lib.ps1'
+[4.792s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/hook/ld_library_path_lib.dsv'
+[4.792s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/hook/ld_library_path_lib.sh'
+[4.793s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/interface/bin'
+[4.793s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/interface/lib/pkgconfig/interface.pc'
+[4.793s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages'
+[4.793s] Level 1:colcon.colcon_core.shell:create_environment_hook('interface', 'pythonpath')
+[4.793s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/hook/pythonpath.ps1'
+[4.793s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/hook/pythonpath.dsv'
+[4.793s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/hook/pythonpath.sh'
+[4.794s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/interface/bin'
+[4.794s] INFO:colcon.colcon_core.shell:Creating package script '/home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/package.ps1'
+[4.795s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/package.dsv'
+[4.795s] INFO:colcon.colcon_core.shell:Creating package script '/home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/package.sh'
+[4.796s] INFO:colcon.colcon_core.shell:Creating package script '/home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/package.bash'
+[4.796s] INFO:colcon.colcon_core.shell:Creating package script '/home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/package.zsh'
+[4.797s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/zaq/code/Auto_Car/ws_livox/install/interface/share/colcon-core/packages/interface)
+[4.798s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(interface)
+[4.798s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/interface' for CMake module files
+[4.798s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/interface' for CMake config files
+[4.798s] Level 1:colcon.colcon_core.shell:create_environment_hook('interface', 'cmake_prefix_path')
+[4.799s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/hook/cmake_prefix_path.ps1'
+[4.799s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/hook/cmake_prefix_path.dsv'
+[4.799s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/hook/cmake_prefix_path.sh'
+[4.800s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/interface/lib'
+[4.800s] Level 1:colcon.colcon_core.shell:create_environment_hook('interface', 'ld_library_path_lib')
+[4.800s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/hook/ld_library_path_lib.ps1'
+[4.800s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/hook/ld_library_path_lib.dsv'
+[4.800s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/hook/ld_library_path_lib.sh'
+[4.801s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/interface/bin'
+[4.801s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/interface/lib/pkgconfig/interface.pc'
+[4.801s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages'
+[4.801s] Level 1:colcon.colcon_core.shell:create_environment_hook('interface', 'pythonpath')
+[4.801s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/hook/pythonpath.ps1'
+[4.801s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/hook/pythonpath.dsv'
+[4.802s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/hook/pythonpath.sh'
+[4.802s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/interface/bin'
+[4.802s] INFO:colcon.colcon_core.shell:Creating package script '/home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/package.ps1'
+[4.803s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/package.dsv'
+[4.803s] INFO:colcon.colcon_core.shell:Creating package script '/home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/package.sh'
+[4.803s] INFO:colcon.colcon_core.shell:Creating package script '/home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/package.bash'
+[4.804s] INFO:colcon.colcon_core.shell:Creating package script '/home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/package.zsh'
+[4.804s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/zaq/code/Auto_Car/ws_livox/install/interface/share/colcon-core/packages/interface)
+[4.804s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/zaq/code/Auto_Car/ws_livox/src/hba' with build type 'ament_cmake'
+[4.804s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/zaq/code/Auto_Car/ws_livox/src/hba'
+[4.805s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[4.805s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[4.809s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/zaq/code/Auto_Car/ws_livox/src/localizer' with build type 'ament_cmake'
+[4.809s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/zaq/code/Auto_Car/ws_livox/src/localizer'
+[4.809s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[4.809s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[4.813s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/zaq/code/Auto_Car/ws_livox/src/pgo' with build type 'ament_cmake'
+[4.813s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/zaq/code/Auto_Car/ws_livox/src/pgo'
+[4.814s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[4.814s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[4.820s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/zaq/code/Auto_Car/ws_livox/build/hba': AMENT_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake /home/zaq/code/Auto_Car/ws_livox/src/hba -DROS_EDITION=ROS2 -DDISTRO_ROS=humble -DCMAKE_INSTALL_PREFIX=/home/zaq/code/Auto_Car/ws_livox/install/hba
+[4.823s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/zaq/code/Auto_Car/ws_livox/build/localizer': AMENT_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake /home/zaq/code/Auto_Car/ws_livox/src/localizer -DROS_EDITION=ROS2 -DDISTRO_ROS=humble -DCMAKE_INSTALL_PREFIX=/home/zaq/code/Auto_Car/ws_livox/install/localizer
+[4.825s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/zaq/code/Auto_Car/ws_livox/build/pgo': AMENT_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake /home/zaq/code/Auto_Car/ws_livox/src/pgo -DROS_EDITION=ROS2 -DDISTRO_ROS=humble -DCMAKE_INSTALL_PREFIX=/home/zaq/code/Auto_Car/ws_livox/install/pgo
+[9.110s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/zaq/code/Auto_Car/ws_livox/build/pgo' returned '0': AMENT_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake /home/zaq/code/Auto_Car/ws_livox/src/pgo -DROS_EDITION=ROS2 -DDISTRO_ROS=humble -DCMAKE_INSTALL_PREFIX=/home/zaq/code/Auto_Car/ws_livox/install/pgo
+[9.111s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/zaq/code/Auto_Car/ws_livox/build/pgo': AMENT_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/zaq/code/Auto_Car/ws_livox/build/pgo -- -j16 -l16
+[9.164s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/zaq/code/Auto_Car/ws_livox/build/localizer' returned '0': AMENT_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake /home/zaq/code/Auto_Car/ws_livox/src/localizer -DROS_EDITION=ROS2 -DDISTRO_ROS=humble -DCMAKE_INSTALL_PREFIX=/home/zaq/code/Auto_Car/ws_livox/install/localizer
+[9.165s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/zaq/code/Auto_Car/ws_livox/build/localizer': AMENT_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/zaq/code/Auto_Car/ws_livox/build/localizer -- -j16 -l16
+[9.204s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/zaq/code/Auto_Car/ws_livox/build/hba' returned '0': AMENT_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake /home/zaq/code/Auto_Car/ws_livox/src/hba -DROS_EDITION=ROS2 -DDISTRO_ROS=humble -DCMAKE_INSTALL_PREFIX=/home/zaq/code/Auto_Car/ws_livox/install/hba
+[9.206s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/zaq/code/Auto_Car/ws_livox/build/hba': AMENT_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/zaq/code/Auto_Car/ws_livox/build/hba -- -j16 -l16
+[14.579s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/zaq/code/Auto_Car/ws_livox/build/livox_ros_driver2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zaq/code/Auto_Car/ws_livox/build/livox_ros_driver2 -- -j16 -l16
+[14.581s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/zaq/code/Auto_Car/ws_livox/build/livox_ros_driver2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/zaq/code/Auto_Car/ws_livox/build/livox_ros_driver2
+[14.650s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(livox_ros_driver2)
+[14.650s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2' for CMake module files
+[14.651s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/zaq/code/Auto_Car/ws_livox/build/livox_ros_driver2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/zaq/code/Auto_Car/ws_livox/build/livox_ros_driver2
+[14.652s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2' for CMake config files
+[14.652s] Level 1:colcon.colcon_core.shell:create_environment_hook('livox_ros_driver2', 'cmake_prefix_path')
+[14.652s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/hook/cmake_prefix_path.ps1'
+[14.653s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/hook/cmake_prefix_path.dsv'
+[14.653s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/hook/cmake_prefix_path.sh'
+[14.654s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/lib'
+[14.654s] Level 1:colcon.colcon_core.shell:create_environment_hook('livox_ros_driver2', 'ld_library_path_lib')
+[14.654s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/hook/ld_library_path_lib.ps1'
+[14.655s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/hook/ld_library_path_lib.dsv'
+[14.655s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/hook/ld_library_path_lib.sh'
+[14.655s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/bin'
+[14.656s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/lib/pkgconfig/livox_ros_driver2.pc'
+[14.656s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/lib/python3.10/site-packages'
+[14.656s] Level 1:colcon.colcon_core.shell:create_environment_hook('livox_ros_driver2', 'pythonpath')
+[14.656s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/hook/pythonpath.ps1'
+[14.656s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/hook/pythonpath.dsv'
+[14.657s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/hook/pythonpath.sh'
+[14.657s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/bin'
+[14.658s] INFO:colcon.colcon_core.shell:Creating package script '/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/package.ps1'
+[14.659s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/package.dsv'
+[14.659s] INFO:colcon.colcon_core.shell:Creating package script '/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/package.sh'
+[14.660s] INFO:colcon.colcon_core.shell:Creating package script '/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/package.bash'
+[14.660s] INFO:colcon.colcon_core.shell:Creating package script '/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/package.zsh'
+[14.661s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/share/colcon-core/packages/livox_ros_driver2)
+[14.662s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(livox_ros_driver2)
+[14.662s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2' for CMake module files
+[14.663s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2' for CMake config files
+[14.663s] Level 1:colcon.colcon_core.shell:create_environment_hook('livox_ros_driver2', 'cmake_prefix_path')
+[14.663s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/hook/cmake_prefix_path.ps1'
+[14.664s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/hook/cmake_prefix_path.dsv'
+[14.664s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/hook/cmake_prefix_path.sh'
+[14.665s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/lib'
+[14.665s] Level 1:colcon.colcon_core.shell:create_environment_hook('livox_ros_driver2', 'ld_library_path_lib')
+[14.666s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/hook/ld_library_path_lib.ps1'
+[14.666s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/hook/ld_library_path_lib.dsv'
+[14.666s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/hook/ld_library_path_lib.sh'
+[14.667s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/bin'
+[14.667s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/lib/pkgconfig/livox_ros_driver2.pc'
+[14.667s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/lib/python3.10/site-packages'
+[14.667s] Level 1:colcon.colcon_core.shell:create_environment_hook('livox_ros_driver2', 'pythonpath')
+[14.667s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/hook/pythonpath.ps1'
+[14.668s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/hook/pythonpath.dsv'
+[14.668s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/hook/pythonpath.sh'
+[14.669s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/bin'
+[14.669s] INFO:colcon.colcon_core.shell:Creating package script '/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/package.ps1'
+[14.670s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/package.dsv'
+[14.671s] INFO:colcon.colcon_core.shell:Creating package script '/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/package.sh'
+[14.671s] INFO:colcon.colcon_core.shell:Creating package script '/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/package.bash'
+[14.671s] INFO:colcon.colcon_core.shell:Creating package script '/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/package.zsh'
+[14.672s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/share/colcon-core/packages/livox_ros_driver2)
+[14.672s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/zaq/code/Auto_Car/ws_livox/src/fastlio2' with build type 'ament_cmake'
+[14.672s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/zaq/code/Auto_Car/ws_livox/src/fastlio2'
+[14.672s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[14.672s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[14.682s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/zaq/code/Auto_Car/ws_livox/build/fastlio2': AMENT_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake /home/zaq/code/Auto_Car/ws_livox/src/fastlio2 -DROS_EDITION=ROS2 -DDISTRO_ROS=humble -DCMAKE_INSTALL_PREFIX=/home/zaq/code/Auto_Car/ws_livox/install/fastlio2
+[18.481s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/zaq/code/Auto_Car/ws_livox/build/fastlio2' returned '0': AMENT_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake /home/zaq/code/Auto_Car/ws_livox/src/fastlio2 -DROS_EDITION=ROS2 -DDISTRO_ROS=humble -DCMAKE_INSTALL_PREFIX=/home/zaq/code/Auto_Car/ws_livox/install/fastlio2
+[18.482s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/zaq/code/Auto_Car/ws_livox/build/fastlio2': AMENT_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/zaq/code/Auto_Car/ws_livox/build/fastlio2 -- -j16 -l16
+[27.570s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/zaq/code/Auto_Car/ws_livox/build/hba' returned '0': AMENT_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/zaq/code/Auto_Car/ws_livox/build/hba -- -j16 -l16
+[27.571s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/zaq/code/Auto_Car/ws_livox/build/hba': AMENT_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/zaq/code/Auto_Car/ws_livox/build/hba
+[27.588s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(hba)
+[27.588s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/hba' for CMake module files
+[27.589s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/zaq/code/Auto_Car/ws_livox/build/hba' returned '0': AMENT_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/zaq/code/Auto_Car/ws_livox/build/hba
+[27.589s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/hba' for CMake config files
+[27.589s] Level 1:colcon.colcon_core.shell:create_environment_hook('hba', 'cmake_prefix_path')
+[27.589s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/hook/cmake_prefix_path.ps1'
+[27.590s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/hook/cmake_prefix_path.dsv'
+[27.590s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/hook/cmake_prefix_path.sh'
+[27.590s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/hba/lib'
+[27.590s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/hba/bin'
+[27.590s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/hba/lib/pkgconfig/hba.pc'
+[27.591s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/hba/lib/python3.10/site-packages'
+[27.591s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/hba/bin'
+[27.591s] INFO:colcon.colcon_core.shell:Creating package script '/home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/package.ps1'
+[27.591s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/package.dsv'
+[27.592s] INFO:colcon.colcon_core.shell:Creating package script '/home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/package.sh'
+[27.592s] INFO:colcon.colcon_core.shell:Creating package script '/home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/package.bash'
+[27.593s] INFO:colcon.colcon_core.shell:Creating package script '/home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/package.zsh'
+[27.593s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/zaq/code/Auto_Car/ws_livox/install/hba/share/colcon-core/packages/hba)
+[27.593s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(hba)
+[27.594s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/hba' for CMake module files
+[27.594s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/hba' for CMake config files
+[27.594s] Level 1:colcon.colcon_core.shell:create_environment_hook('hba', 'cmake_prefix_path')
+[27.594s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/hook/cmake_prefix_path.ps1'
+[27.595s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/hook/cmake_prefix_path.dsv'
+[27.595s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/hook/cmake_prefix_path.sh'
+[27.595s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/hba/lib'
+[27.595s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/hba/bin'
+[27.595s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/hba/lib/pkgconfig/hba.pc'
+[27.596s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/hba/lib/python3.10/site-packages'
+[27.596s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/hba/bin'
+[27.596s] INFO:colcon.colcon_core.shell:Creating package script '/home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/package.ps1'
+[27.596s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/package.dsv'
+[27.597s] INFO:colcon.colcon_core.shell:Creating package script '/home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/package.sh'
+[27.597s] INFO:colcon.colcon_core.shell:Creating package script '/home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/package.bash'
+[27.597s] INFO:colcon.colcon_core.shell:Creating package script '/home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/package.zsh'
+[27.598s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/zaq/code/Auto_Car/ws_livox/install/hba/share/colcon-core/packages/hba)
+[35.682s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/zaq/code/Auto_Car/ws_livox/build/localizer' returned '0': AMENT_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/zaq/code/Auto_Car/ws_livox/build/localizer -- -j16 -l16
+[35.684s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/zaq/code/Auto_Car/ws_livox/build/localizer': AMENT_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/zaq/code/Auto_Car/ws_livox/build/localizer
+[35.698s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(localizer)
+[35.699s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/localizer' for CMake module files
+[35.699s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/zaq/code/Auto_Car/ws_livox/build/localizer' returned '0': AMENT_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/zaq/code/Auto_Car/ws_livox/build/localizer
+[35.700s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/localizer' for CMake config files
+[35.700s] Level 1:colcon.colcon_core.shell:create_environment_hook('localizer', 'cmake_prefix_path')
+[35.700s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zaq/code/Auto_Car/ws_livox/install/localizer/share/localizer/hook/cmake_prefix_path.ps1'
+[35.700s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/zaq/code/Auto_Car/ws_livox/install/localizer/share/localizer/hook/cmake_prefix_path.dsv'
+[35.700s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zaq/code/Auto_Car/ws_livox/install/localizer/share/localizer/hook/cmake_prefix_path.sh'
+[35.701s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/localizer/lib'
+[35.701s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/localizer/bin'
+[35.701s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/localizer/lib/pkgconfig/localizer.pc'
+[35.701s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/localizer/lib/python3.10/site-packages'
+[35.701s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/localizer/bin'
+[35.701s] INFO:colcon.colcon_core.shell:Creating package script '/home/zaq/code/Auto_Car/ws_livox/install/localizer/share/localizer/package.ps1'
+[35.702s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/zaq/code/Auto_Car/ws_livox/install/localizer/share/localizer/package.dsv'
+[35.702s] INFO:colcon.colcon_core.shell:Creating package script '/home/zaq/code/Auto_Car/ws_livox/install/localizer/share/localizer/package.sh'
+[35.702s] INFO:colcon.colcon_core.shell:Creating package script '/home/zaq/code/Auto_Car/ws_livox/install/localizer/share/localizer/package.bash'
+[35.702s] INFO:colcon.colcon_core.shell:Creating package script '/home/zaq/code/Auto_Car/ws_livox/install/localizer/share/localizer/package.zsh'
+[35.703s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/zaq/code/Auto_Car/ws_livox/install/localizer/share/colcon-core/packages/localizer)
+[35.703s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(localizer)
+[35.703s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/localizer' for CMake module files
+[35.703s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/localizer' for CMake config files
+[35.704s] Level 1:colcon.colcon_core.shell:create_environment_hook('localizer', 'cmake_prefix_path')
+[35.704s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zaq/code/Auto_Car/ws_livox/install/localizer/share/localizer/hook/cmake_prefix_path.ps1'
+[35.704s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/zaq/code/Auto_Car/ws_livox/install/localizer/share/localizer/hook/cmake_prefix_path.dsv'
+[35.704s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zaq/code/Auto_Car/ws_livox/install/localizer/share/localizer/hook/cmake_prefix_path.sh'
+[35.705s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/localizer/lib'
+[35.705s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/localizer/bin'
+[35.705s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/localizer/lib/pkgconfig/localizer.pc'
+[35.705s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/localizer/lib/python3.10/site-packages'
+[35.705s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/localizer/bin'
+[35.705s] INFO:colcon.colcon_core.shell:Creating package script '/home/zaq/code/Auto_Car/ws_livox/install/localizer/share/localizer/package.ps1'
+[35.706s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/zaq/code/Auto_Car/ws_livox/install/localizer/share/localizer/package.dsv'
+[35.706s] INFO:colcon.colcon_core.shell:Creating package script '/home/zaq/code/Auto_Car/ws_livox/install/localizer/share/localizer/package.sh'
+[35.706s] INFO:colcon.colcon_core.shell:Creating package script '/home/zaq/code/Auto_Car/ws_livox/install/localizer/share/localizer/package.bash'
+[35.706s] INFO:colcon.colcon_core.shell:Creating package script '/home/zaq/code/Auto_Car/ws_livox/install/localizer/share/localizer/package.zsh'
+[35.707s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/zaq/code/Auto_Car/ws_livox/install/localizer/share/colcon-core/packages/localizer)
+[39.094s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/zaq/code/Auto_Car/ws_livox/build/pgo' returned '0': AMENT_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/zaq/code/Auto_Car/ws_livox/build/pgo -- -j16 -l16
+[39.096s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/zaq/code/Auto_Car/ws_livox/build/pgo': AMENT_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/zaq/code/Auto_Car/ws_livox/build/pgo
+[39.109s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(pgo)
+[39.109s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/pgo' for CMake module files
+[39.110s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/zaq/code/Auto_Car/ws_livox/build/pgo' returned '0': AMENT_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/zaq/code/Auto_Car/ws_livox/build/pgo
+[39.110s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/pgo' for CMake config files
+[39.110s] Level 1:colcon.colcon_core.shell:create_environment_hook('pgo', 'cmake_prefix_path')
+[39.110s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zaq/code/Auto_Car/ws_livox/install/pgo/share/pgo/hook/cmake_prefix_path.ps1'
+[39.111s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/zaq/code/Auto_Car/ws_livox/install/pgo/share/pgo/hook/cmake_prefix_path.dsv'
+[39.111s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zaq/code/Auto_Car/ws_livox/install/pgo/share/pgo/hook/cmake_prefix_path.sh'
+[39.111s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/pgo/lib'
+[39.111s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/pgo/bin'
+[39.111s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/pgo/lib/pkgconfig/pgo.pc'
+[39.111s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/pgo/lib/python3.10/site-packages'
+[39.112s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/pgo/bin'
+[39.112s] INFO:colcon.colcon_core.shell:Creating package script '/home/zaq/code/Auto_Car/ws_livox/install/pgo/share/pgo/package.ps1'
+[39.112s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/zaq/code/Auto_Car/ws_livox/install/pgo/share/pgo/package.dsv'
+[39.112s] INFO:colcon.colcon_core.shell:Creating package script '/home/zaq/code/Auto_Car/ws_livox/install/pgo/share/pgo/package.sh'
+[39.113s] INFO:colcon.colcon_core.shell:Creating package script '/home/zaq/code/Auto_Car/ws_livox/install/pgo/share/pgo/package.bash'
+[39.113s] INFO:colcon.colcon_core.shell:Creating package script '/home/zaq/code/Auto_Car/ws_livox/install/pgo/share/pgo/package.zsh'
+[39.113s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/zaq/code/Auto_Car/ws_livox/install/pgo/share/colcon-core/packages/pgo)
+[39.113s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(pgo)
+[39.113s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/pgo' for CMake module files
+[39.114s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/pgo' for CMake config files
+[39.114s] Level 1:colcon.colcon_core.shell:create_environment_hook('pgo', 'cmake_prefix_path')
+[39.114s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zaq/code/Auto_Car/ws_livox/install/pgo/share/pgo/hook/cmake_prefix_path.ps1'
+[39.114s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/zaq/code/Auto_Car/ws_livox/install/pgo/share/pgo/hook/cmake_prefix_path.dsv'
+[39.114s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zaq/code/Auto_Car/ws_livox/install/pgo/share/pgo/hook/cmake_prefix_path.sh'
+[39.115s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/pgo/lib'
+[39.115s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/pgo/bin'
+[39.115s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/pgo/lib/pkgconfig/pgo.pc'
+[39.115s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/pgo/lib/python3.10/site-packages'
+[39.115s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/pgo/bin'
+[39.115s] INFO:colcon.colcon_core.shell:Creating package script '/home/zaq/code/Auto_Car/ws_livox/install/pgo/share/pgo/package.ps1'
+[39.116s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/zaq/code/Auto_Car/ws_livox/install/pgo/share/pgo/package.dsv'
+[39.116s] INFO:colcon.colcon_core.shell:Creating package script '/home/zaq/code/Auto_Car/ws_livox/install/pgo/share/pgo/package.sh'
+[39.116s] INFO:colcon.colcon_core.shell:Creating package script '/home/zaq/code/Auto_Car/ws_livox/install/pgo/share/pgo/package.bash'
+[39.116s] INFO:colcon.colcon_core.shell:Creating package script '/home/zaq/code/Auto_Car/ws_livox/install/pgo/share/pgo/package.zsh'
+[39.117s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/zaq/code/Auto_Car/ws_livox/install/pgo/share/colcon-core/packages/pgo)
+[39.208s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/zaq/code/Auto_Car/ws_livox/build/fastlio2' returned '0': AMENT_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/zaq/code/Auto_Car/ws_livox/build/fastlio2 -- -j16 -l16
+[39.210s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/zaq/code/Auto_Car/ws_livox/build/fastlio2': AMENT_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/zaq/code/Auto_Car/ws_livox/build/fastlio2
+[39.222s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(fastlio2)
+[39.223s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/fastlio2' for CMake module files
+[39.223s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/zaq/code/Auto_Car/ws_livox/build/fastlio2' returned '0': AMENT_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/zaq/code/Auto_Car/ws_livox/build/fastlio2
+[39.224s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/fastlio2' for CMake config files
+[39.224s] Level 1:colcon.colcon_core.shell:create_environment_hook('fastlio2', 'cmake_prefix_path')
+[39.224s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/hook/cmake_prefix_path.ps1'
+[39.224s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/hook/cmake_prefix_path.dsv'
+[39.224s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/hook/cmake_prefix_path.sh'
+[39.225s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/fastlio2/lib'
+[39.225s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/fastlio2/bin'
+[39.225s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/fastlio2/lib/pkgconfig/fastlio2.pc'
+[39.225s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/fastlio2/lib/python3.10/site-packages'
+[39.225s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/fastlio2/bin'
+[39.225s] INFO:colcon.colcon_core.shell:Creating package script '/home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/package.ps1'
+[39.226s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/package.dsv'
+[39.226s] INFO:colcon.colcon_core.shell:Creating package script '/home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/package.sh'
+[39.226s] INFO:colcon.colcon_core.shell:Creating package script '/home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/package.bash'
+[39.226s] INFO:colcon.colcon_core.shell:Creating package script '/home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/package.zsh'
+[39.226s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/colcon-core/packages/fastlio2)
+[39.227s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(fastlio2)
+[39.227s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/fastlio2' for CMake module files
+[39.227s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/fastlio2' for CMake config files
+[39.227s] Level 1:colcon.colcon_core.shell:create_environment_hook('fastlio2', 'cmake_prefix_path')
+[39.227s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/hook/cmake_prefix_path.ps1'
+[39.228s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/hook/cmake_prefix_path.dsv'
+[39.228s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/hook/cmake_prefix_path.sh'
+[39.228s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/fastlio2/lib'
+[39.228s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/fastlio2/bin'
+[39.228s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/fastlio2/lib/pkgconfig/fastlio2.pc'
+[39.228s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/fastlio2/lib/python3.10/site-packages'
+[39.228s] Level 1:colcon.colcon_core.environment:checking '/home/zaq/code/Auto_Car/ws_livox/install/fastlio2/bin'
+[39.229s] INFO:colcon.colcon_core.shell:Creating package script '/home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/package.ps1'
+[39.229s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/package.dsv'
+[39.229s] INFO:colcon.colcon_core.shell:Creating package script '/home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/package.sh'
+[39.229s] INFO:colcon.colcon_core.shell:Creating package script '/home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/package.bash'
+[39.230s] INFO:colcon.colcon_core.shell:Creating package script '/home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/package.zsh'
+[39.230s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/colcon-core/packages/fastlio2)
+[39.230s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[39.230s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[39.231s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[39.231s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[39.238s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[39.238s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[39.238s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[39.248s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[39.248s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/zaq/code/Auto_Car/ws_livox/install/local_setup.ps1'
+[39.249s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/zaq/code/Auto_Car/ws_livox/install/_local_setup_util_ps1.py'
+[39.250s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/zaq/code/Auto_Car/ws_livox/install/setup.ps1'
+[39.251s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/zaq/code/Auto_Car/ws_livox/install/local_setup.sh'
+[39.252s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/zaq/code/Auto_Car/ws_livox/install/_local_setup_util_sh.py'
+[39.252s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/zaq/code/Auto_Car/ws_livox/install/setup.sh'
+[39.255s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/zaq/code/Auto_Car/ws_livox/install/local_setup.bash'
+[39.256s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/zaq/code/Auto_Car/ws_livox/install/setup.bash'
+[39.257s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/zaq/code/Auto_Car/ws_livox/install/local_setup.zsh'
+[39.257s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/zaq/code/Auto_Car/ws_livox/install/setup.zsh'

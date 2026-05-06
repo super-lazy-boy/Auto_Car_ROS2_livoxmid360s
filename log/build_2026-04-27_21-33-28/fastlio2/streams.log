@@ -1,0 +1,107 @@
+[0.009s] Invoking command in '/home/zaq/code/Auto_Car/ws_livox/build/fastlio2': CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2:/home/zaq/code/Auto_Car/ws_livox/install/pgo:/home/zaq/code/Auto_Car/ws_livox/install/localizer:/home/zaq/code/Auto_Car/ws_livox/install/fastlio2:/home/zaq/code/Auto_Car/ws_livox/install/hba:/home/zaq/code/Auto_Car/ws_livox/install/interface:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble /usr/bin/cmake /home/zaq/code/Auto_Car/ws_livox/src/fastlio2 -DCMAKE_INSTALL_PREFIX=/home/zaq/code/Auto_Car/ws_livox/install/fastlio2
+[0.019s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.105s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[0.124s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.125s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.129s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.135s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.143s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.163s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.164s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.251s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.280s] -- Found tf2: 0.25.20 (/opt/ros/humble/share/tf2/cmake)
+[0.290s] -- Found tf2_ros: 0.25.20 (/opt/ros/humble/share/tf2_ros/cmake)
+[0.338s] -- Found nav_msgs: 4.9.1 (/opt/ros/humble/share/nav_msgs/cmake)
+[0.348s] -- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.359s] -- Found livox_ros_driver2: 1.0.0 (/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/share/livox_ros_driver2/cmake)
+[0.388s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[0.411s] -- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)
+[0.635s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[0.640s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[0.747s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[0.753s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[0.758s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[0.860s] -- Found Qhull version 8.0.2
+[0.963s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[1.069s] [33mCMake Warning (dev) at CMakeLists.txt:35 (find_package):
+[1.069s]   Policy CMP0074 is not set: find_package uses <PackageName>_ROOT variables.
+[1.069s]   Run "cmake --help-policy CMP0074" for policy details.  Use the cmake_policy
+[1.069s]   command to set the policy and suppress this warning.
+[1.069s] 
+[1.069s]   CMake variable PCL_ROOT is set to:
+[1.069s] 
+[1.070s]     /usr
+[1.070s] 
+[1.070s]   For compatibility, CMake is ignoring the variable.
+[1.070s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[1.070s] [0m
+[1.082s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.136s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.137s] -- Configured cppcheck include dirs: 
+[1.137s] -- Configured cppcheck exclude dirs and/or files: 
+[1.137s] -- Added test 'flake8' to check Python code syntax and style conventions
+[1.138s] -- Added test 'lint_cmake' to check CMake code style
+[1.138s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[1.140s] -- Added test 'uncrustify' to check C / C++ code style
+[1.140s] -- Configured uncrustify additional arguments: 
+[1.141s] -- Added test 'xmllint' to check XML markup files
+[1.141s] -- Configuring done
+[1.166s] [33mCMake Warning at CMakeLists.txt:52 (add_executable):
+[1.166s]   Cannot generate a safe runtime search path for target lio_node because
+[1.166s]   files in some directories may conflict with libraries in implicit
+[1.166s]   directories:
+[1.166s] 
+[1.166s]     runtime library [libpython3.10.so.1.0] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[1.166s]       /home/zaq/anaconda3/lib
+[1.167s]     runtime library [libpng16.so.16] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[1.167s]       /home/zaq/anaconda3/lib
+[1.167s]     runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[1.167s]       /home/zaq/anaconda3/lib
+[1.167s]     runtime library [libfreetype.so.6] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[1.167s]       /home/zaq/anaconda3/lib
+[1.167s]     runtime library [libQt5OpenGL.so.5] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[1.167s]       /home/zaq/anaconda3/lib
+[1.167s]     runtime library [libQt5Widgets.so.5] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[1.167s]       /home/zaq/anaconda3/lib
+[1.167s]     runtime library [libQt5Gui.so.5] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[1.167s]       /home/zaq/anaconda3/lib
+[1.167s]     runtime library [libQt5Core.so.5] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[1.167s]       /home/zaq/anaconda3/lib
+[1.167s]     runtime library [libtbb.so.12] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[1.168s]       /home/zaq/anaconda3/lib
+[1.168s] 
+[1.168s]   Some of these libraries may not be found correctly.
+[1.168s] 
+[1.168s] [0m
+[1.168s] -- Generating done
+[1.175s] -- Build files have been written to: /home/zaq/code/Auto_Car/ws_livox/build/fastlio2
+[1.189s] Invoked command in '/home/zaq/code/Auto_Car/ws_livox/build/fastlio2' returned '0': CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2:/home/zaq/code/Auto_Car/ws_livox/install/pgo:/home/zaq/code/Auto_Car/ws_livox/install/localizer:/home/zaq/code/Auto_Car/ws_livox/install/fastlio2:/home/zaq/code/Auto_Car/ws_livox/install/hba:/home/zaq/code/Auto_Car/ws_livox/install/interface:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble /usr/bin/cmake /home/zaq/code/Auto_Car/ws_livox/src/fastlio2 -DCMAKE_INSTALL_PREFIX=/home/zaq/code/Auto_Car/ws_livox/install/fastlio2
+[1.189s] Invoking command in '/home/zaq/code/Auto_Car/ws_livox/build/fastlio2': CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2:/home/zaq/code/Auto_Car/ws_livox/install/pgo:/home/zaq/code/Auto_Car/ws_livox/install/localizer:/home/zaq/code/Auto_Car/ws_livox/install/fastlio2:/home/zaq/code/Auto_Car/ws_livox/install/hba:/home/zaq/code/Auto_Car/ws_livox/install/interface:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble /usr/bin/cmake --build /home/zaq/code/Auto_Car/ws_livox/build/fastlio2 -- -j16 -l16
+[1.231s] [35m[1mConsolidate compiler generated dependencies of target lio_node[0m
+[1.272s] [100%] Built target lio_node
+[1.282s] Invoked command in '/home/zaq/code/Auto_Car/ws_livox/build/fastlio2' returned '0': CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2:/home/zaq/code/Auto_Car/ws_livox/install/pgo:/home/zaq/code/Auto_Car/ws_livox/install/localizer:/home/zaq/code/Auto_Car/ws_livox/install/fastlio2:/home/zaq/code/Auto_Car/ws_livox/install/hba:/home/zaq/code/Auto_Car/ws_livox/install/interface:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble /usr/bin/cmake --build /home/zaq/code/Auto_Car/ws_livox/build/fastlio2 -- -j16 -l16
+[1.283s] Invoking command in '/home/zaq/code/Auto_Car/ws_livox/build/fastlio2': CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2:/home/zaq/code/Auto_Car/ws_livox/install/pgo:/home/zaq/code/Auto_Car/ws_livox/install/localizer:/home/zaq/code/Auto_Car/ws_livox/install/fastlio2:/home/zaq/code/Auto_Car/ws_livox/install/hba:/home/zaq/code/Auto_Car/ws_livox/install/interface:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble /usr/bin/cmake --install /home/zaq/code/Auto_Car/ws_livox/build/fastlio2
+[1.289s] -- Install configuration: "Release"
+[1.290s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/lib/fastlio2/lio_node
+[1.290s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/launch
+[1.290s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/launch/lio_launch.py
+[1.290s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/rviz
+[1.290s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/rviz/fastlio2.rviz
+[1.290s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/config
+[1.290s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/config/lio.yaml
+[1.291s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/ament_index/resource_index/package_run_dependencies/fastlio2
+[1.291s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/ament_index/resource_index/parent_prefix_path/fastlio2
+[1.291s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/environment/ament_prefix_path.sh
+[1.291s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/environment/ament_prefix_path.dsv
+[1.291s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/environment/path.sh
+[1.291s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/environment/path.dsv
+[1.291s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/local_setup.bash
+[1.291s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/local_setup.sh
+[1.291s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/local_setup.zsh
+[1.291s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/local_setup.dsv
+[1.291s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/package.dsv
+[1.291s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/ament_index/resource_index/packages/fastlio2
+[1.291s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/cmake/fastlio2Config.cmake
+[1.291s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/cmake/fastlio2Config-version.cmake
+[1.291s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/package.xml
+[1.292s] Invoked command in '/home/zaq/code/Auto_Car/ws_livox/build/fastlio2' returned '0': CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2:/home/zaq/code/Auto_Car/ws_livox/install/pgo:/home/zaq/code/Auto_Car/ws_livox/install/localizer:/home/zaq/code/Auto_Car/ws_livox/install/fastlio2:/home/zaq/code/Auto_Car/ws_livox/install/hba:/home/zaq/code/Auto_Car/ws_livox/install/interface:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble /usr/bin/cmake --install /home/zaq/code/Auto_Car/ws_livox/build/fastlio2

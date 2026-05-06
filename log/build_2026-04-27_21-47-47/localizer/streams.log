@@ -1,0 +1,28 @@
+[0.029s] Invoking command in '/home/zaq/code/Auto_Car/ws_livox/build/localizer': AMENT_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/zaq/code/Auto_Car/ws_livox/build/localizer -- -j16 -l16
+[0.084s] [100%] Built target localizer_node
+[0.093s] Invoked command in '/home/zaq/code/Auto_Car/ws_livox/build/localizer' returned '0': AMENT_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/zaq/code/Auto_Car/ws_livox/build/localizer -- -j16 -l16
+[0.095s] Invoking command in '/home/zaq/code/Auto_Car/ws_livox/build/localizer': AMENT_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/zaq/code/Auto_Car/ws_livox/build/localizer
+[0.100s] -- Install configuration: "Release"
+[0.100s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/localizer/lib/localizer/localizer_node
+[0.101s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/localizer/share/localizer/launch
+[0.101s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/localizer/share/localizer/launch/localizer_launch.py
+[0.101s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/localizer/share/localizer/config
+[0.101s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/localizer/share/localizer/config/localizer.yaml
+[0.101s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/localizer/share/localizer/rviz
+[0.101s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/localizer/share/localizer/rviz/localizer.rviz
+[0.101s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/localizer/share/ament_index/resource_index/package_run_dependencies/localizer
+[0.101s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/localizer/share/ament_index/resource_index/parent_prefix_path/localizer
+[0.101s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/localizer/share/localizer/environment/ament_prefix_path.sh
+[0.101s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/localizer/share/localizer/environment/ament_prefix_path.dsv
+[0.101s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/localizer/share/localizer/environment/path.sh
+[0.101s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/localizer/share/localizer/environment/path.dsv
+[0.101s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/localizer/share/localizer/local_setup.bash
+[0.101s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/localizer/share/localizer/local_setup.sh
+[0.101s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/localizer/share/localizer/local_setup.zsh
+[0.101s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/localizer/share/localizer/local_setup.dsv
+[0.101s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/localizer/share/localizer/package.dsv
+[0.101s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/localizer/share/ament_index/resource_index/packages/localizer
+[0.101s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/localizer/share/localizer/cmake/localizerConfig.cmake
+[0.101s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/localizer/share/localizer/cmake/localizerConfig-version.cmake
+[0.101s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/localizer/share/localizer/package.xml
+[0.105s] Invoked command in '/home/zaq/code/Auto_Car/ws_livox/build/localizer' returned '0': AMENT_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/zaq/code/Auto_Car/ws_livox/build/localizer

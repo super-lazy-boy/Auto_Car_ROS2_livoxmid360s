@@ -1,0 +1,365 @@
+-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+-- Found interface: 0.0.0 (/home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/cmake)
+-- Found pcl_conversions: 2.4.5 (/opt/ros/humble/share/pcl_conversions/cmake)
+-- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+-- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)
+-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+-- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+-- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+-- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+-- Found Qhull version 8.0.2
+-- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+-- GTSAM include directory:  /usr/local/lib/cmake/GTSAM/../../../include
+[33mCMake Warning (dev) at CMakeLists.txt:30 (find_package):
+  Policy CMP0074 is not set: find_package uses <PackageName>_ROOT variables.
+  Run "cmake --help-policy CMP0074" for policy details.  Use the cmake_policy
+  command to set the policy and suppress this warning.
+
+  CMake variable PCL_ROOT is set to:
+
+    /usr
+
+  For compatibility, CMake is ignoring the variable.
+This warning is for project developers.  Use -Wno-dev to suppress it.
+[0m
+-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+-- Added test 'cppcheck' to perform static code analysis on C / C++ code
+-- Configured cppcheck include dirs: 
+-- Configured cppcheck exclude dirs and/or files: 
+-- Added test 'flake8' to check Python code syntax and style conventions
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+-- Added test 'uncrustify' to check C / C++ code style
+-- Configured uncrustify additional arguments: 
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done
+[33mCMake Warning at CMakeLists.txt:47 (add_executable):
+  Cannot generate a safe runtime search path for target hba_node because
+  files in some directories may conflict with libraries in implicit
+  directories:
+
+    runtime library [libpython3.10.so.1.0] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/zaq/anaconda3/lib
+    runtime library [libpng16.so.16] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/zaq/anaconda3/lib
+    runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/zaq/anaconda3/lib
+    runtime library [libfreetype.so.6] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/zaq/anaconda3/lib
+    runtime library [libQt5OpenGL.so.5] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/zaq/anaconda3/lib
+    runtime library [libQt5Widgets.so.5] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/zaq/anaconda3/lib
+    runtime library [libQt5Gui.so.5] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/zaq/anaconda3/lib
+    runtime library [libQt5Core.so.5] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/zaq/anaconda3/lib
+    runtime library [libtbb.so.12] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/zaq/anaconda3/lib
+    runtime library [libtbbmalloc.so.2] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+      /home/zaq/anaconda3/lib
+
+  Some of these libraries may not be found correctly.
+
+[0m
+-- Generating done
+-- Build files have been written to: /home/zaq/code/Auto_Car/ws_livox/build/hba
+[35m[1mConsolidate compiler generated dependencies of target hba_node[0m
+[100%] Built target hba_node
+-- Install configuration: "Release"
+-- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/hba/lib/hba/hba_node
+-- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/launch
+-- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/launch/hba_launch.py
+-- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/config
+-- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/config/hba.yaml
+-- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/rviz
+-- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/rviz/hba.rviz
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/166.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/217.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/48.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/179.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/75.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/109.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/65.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/108.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/208.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/207.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/165.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/102.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/114.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/167.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/31.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/56.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/215.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/180.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/235.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/206.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/153.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/116.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/10.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/186.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/219.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/105.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/222.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/120.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/164.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/133.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/24.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/8.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/121.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/41.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/54.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/57.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/169.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/118.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/129.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/101.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/146.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/197.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/203.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/127.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/44.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/160.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/113.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/139.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/14.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/13.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/155.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/66.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/226.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/73.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/177.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/147.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/194.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/230.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/233.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/87.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/117.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/30.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/145.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/63.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/157.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/35.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/231.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/83.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/15.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/132.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/131.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/90.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/1.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/68.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/210.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/209.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/100.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/182.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/205.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/96.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/190.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/150.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/111.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/86.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/34.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/39.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/171.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/33.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/110.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/3.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/213.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/159.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/184.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/236.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/95.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/70.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/181.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/50.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/81.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/227.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/163.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/89.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/201.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/4.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/29.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/225.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/9.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/37.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/176.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/126.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/189.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/192.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/136.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/7.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/91.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/218.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/134.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/53.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/80.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/26.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/220.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/84.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/36.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/94.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/49.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/138.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/61.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/67.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/175.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/214.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/40.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/202.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/221.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/17.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/196.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/46.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/172.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/20.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/78.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/228.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/97.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/142.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/60.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/158.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/216.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/200.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/93.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/51.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/198.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/119.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/106.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/77.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/71.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/112.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/104.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/137.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/125.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/62.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/55.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/23.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/174.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/32.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/43.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/88.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/12.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/72.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/22.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/141.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/47.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/156.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/103.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/11.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/25.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/85.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/140.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/168.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/16.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/211.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/2.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/237.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/58.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/45.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/18.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/161.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/144.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/193.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/188.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/98.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/212.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/38.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/92.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/27.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/154.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/135.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/82.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/170.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/123.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/99.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/79.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/21.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/223.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/42.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/148.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/151.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/173.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/204.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/187.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/143.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/28.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/74.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/178.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/59.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/69.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/76.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/115.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/185.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/19.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/191.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/152.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/107.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/124.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/195.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/128.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/6.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/199.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/130.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/64.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/229.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/162.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/52.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/149.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/234.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/5.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/0.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/183.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/232.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/122.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/patches/224.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/poses.txt
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/underground/map.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/lab
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/lab/patches
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/lab/patches/10.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/lab/patches/8.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/lab/patches/14.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/lab/patches/13.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/lab/patches/15.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/lab/patches/1.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/lab/patches/3.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/lab/patches/4.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/lab/patches/9.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/lab/patches/7.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/lab/patches/12.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/lab/patches/11.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/lab/patches/2.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/lab/patches/6.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/lab/patches/5.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/lab/patches/0.pcd
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/lab/poses.txt
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/maps/lab/map.pcd
+-- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/ament_index/resource_index/package_run_dependencies/hba
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/ament_index/resource_index/parent_prefix_path/hba
+-- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/environment/ament_prefix_path.sh
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/environment/path.sh
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/environment/path.dsv
+-- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/local_setup.bash
+-- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/local_setup.sh
+-- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/local_setup.zsh
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/local_setup.dsv
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/package.dsv
+-- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/ament_index/resource_index/packages/hba
+-- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/cmake/hbaConfig.cmake
+-- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/cmake/hbaConfig-version.cmake
+-- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/hba/share/hba/package.xml

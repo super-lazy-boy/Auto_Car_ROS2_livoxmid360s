@@ -1,0 +1,26 @@
+[0.009s] Invoking command in '/home/zaq/code/Auto_Car/ws_livox/build/pcd2grid': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zaq/code/Auto_Car/ws_livox/build/pcd2grid -- -j16 -l16
+[0.037s] Invoked command in '/home/zaq/code/Auto_Car/ws_livox/build/pcd2grid' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zaq/code/Auto_Car/ws_livox/build/pcd2grid -- -j16 -l16
+[0.045s] Invoking command in '/home/zaq/code/Auto_Car/ws_livox/build/pcd2grid': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/zaq/code/Auto_Car/ws_livox/build/pcd2grid
+[0.051s] -- Install configuration: ""
+[0.054s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/pcd2grid/share/pcd2grid/launch
+[0.055s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/pcd2grid/share/pcd2grid/launch/run_conversion.launch.py
+[0.055s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/pcd2grid/share/pcd2grid/config
+[0.055s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/pcd2grid/share/pcd2grid/config/octomap_params.yaml
+[0.055s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/pcd2grid/share/pcd2grid/maps
+[0.055s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/pcd2grid/share/pcd2grid/maps/underground
+[0.055s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/pcd2grid/share/ament_index/resource_index/package_run_dependencies/pcd2grid
+[0.055s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/pcd2grid/share/ament_index/resource_index/parent_prefix_path/pcd2grid
+[0.055s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/pcd2grid/share/pcd2grid/environment/ament_prefix_path.sh
+[0.055s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/pcd2grid/share/pcd2grid/environment/ament_prefix_path.dsv
+[0.055s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/pcd2grid/share/pcd2grid/environment/path.sh
+[0.055s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/pcd2grid/share/pcd2grid/environment/path.dsv
+[0.055s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/pcd2grid/share/pcd2grid/local_setup.bash
+[0.055s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/pcd2grid/share/pcd2grid/local_setup.sh
+[0.055s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/pcd2grid/share/pcd2grid/local_setup.zsh
+[0.055s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/pcd2grid/share/pcd2grid/local_setup.dsv
+[0.055s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/pcd2grid/share/pcd2grid/package.dsv
+[0.055s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/pcd2grid/share/ament_index/resource_index/packages/pcd2grid
+[0.055s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/pcd2grid/share/pcd2grid/cmake/pcd2gridConfig.cmake
+[0.055s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/pcd2grid/share/pcd2grid/cmake/pcd2gridConfig-version.cmake
+[0.055s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/pcd2grid/share/pcd2grid/package.xml
+[0.056s] Invoked command in '/home/zaq/code/Auto_Car/ws_livox/build/pcd2grid' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/zaq/code/Auto_Car/ws_livox/build/pcd2grid

@@ -1,0 +1,105 @@
+[0.013s] Invoking command in '/home/zaq/code/Auto_Car/ws_livox/build/livox_ros_driver2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/zaq/code/Auto_Car/ws_livox/src/livox_ros_driver2 -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2
+[0.023s] -- livox_ros_driver2 version: 1.2.6
+[0.024s] -- Found ament_cmake_auto: 1.3.14 (/opt/ros/humble/share/ament_cmake_auto/cmake)
+[0.108s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.184s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.185s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.205s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.255s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.256s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.356s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.469s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[0.498s] -- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)
+[0.792s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[0.797s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[0.903s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[0.907s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[0.913s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[1.015s] -- Found Qhull version 8.0.2
+[1.120s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[1.297s] -- Checking for module 'apr-1'
+[1.300s] --   No package 'apr-1' found
+[1.466s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[1.634s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.836s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.853s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[1.871s] -- Using PYTHON_EXECUTABLE: /home/zaq/anaconda3/bin/python3
+[1.871s] -- Using PYTHON_INCLUDE_DIRS: /home/zaq/anaconda3/include/python3.10
+[1.871s] -- Using PYTHON_LIBRARIES: /home/zaq/anaconda3/lib/libpython3.10.so
+[1.961s] -- Using numpy include directory: /home/zaq/anaconda3/lib/python3.10/site-packages/numpy/core/include
+[2.028s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[2.038s] -- Added test 'copyright' to check source files copyright and LICENSE
+[2.046s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[2.047s] -- Configured cppcheck include dirs: /home/zaq/code/Auto_Car/ws_livox/src/livox_ros_driver2/3rdparty;/home/zaq/code/Auto_Car/ws_livox/src/livox_ros_driver2/src
+[2.047s] -- Configured cppcheck exclude dirs and/or files: 
+[2.052s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[2.052s] -- Configured cpplint exclude dirs and/or files: 
+[2.053s] -- Added test 'flake8' to check Python code syntax and style conventions
+[2.055s] -- Added test 'lint_cmake' to check CMake code style
+[2.056s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[2.061s] -- Added test 'uncrustify' to check C / C++ code style
+[2.061s] -- Configured uncrustify additional arguments: 
+[2.062s] -- Added test 'xmllint' to check XML markup files
+[2.065s] -- Configuring done
+[2.096s] [33mCMake Warning at /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:166 (add_library):
+[2.096s]   Cannot generate a safe runtime search path for target
+[2.096s]   livox_interfaces2__rosidl_generator_py because files in some directories
+[2.096s]   may conflict with libraries in implicit directories:
+[2.096s] 
+[2.096s]     runtime library [libpython3.10.so.1.0] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[2.096s]       /home/zaq/anaconda3/lib
+[2.096s] 
+[2.096s]   Some of these libraries may not be found correctly.
+[2.097s] Call Stack (most recent call first):
+[2.097s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[2.097s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[2.097s]   CMakeLists.txt:241 (rosidl_generate_interfaces)
+[2.097s] 
+[2.097s] [0m
+[2.099s] [33mCMake Warning at /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:226 (add_library):
+[2.099s]   Cannot generate a safe runtime search path for target
+[2.099s]   livox_ros_driver2__rosidl_typesupport_fastrtps_c__pyext because files in
+[2.099s]   some directories may conflict with libraries in implicit directories:
+[2.099s] 
+[2.099s]     runtime library [libpython3.10.so.1.0] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[2.099s]       /home/zaq/anaconda3/lib
+[2.099s] 
+[2.099s]   Some of these libraries may not be found correctly.
+[2.099s] Call Stack (most recent call first):
+[2.099s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[2.099s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[2.099s]   CMakeLists.txt:241 (rosidl_generate_interfaces)
+[2.099s] 
+[2.099s] [0m
+[2.101s] [33mCMake Warning at /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:226 (add_library):
+[2.101s]   Cannot generate a safe runtime search path for target
+[2.101s]   livox_ros_driver2__rosidl_typesupport_introspection_c__pyext because files
+[2.101s]   in some directories may conflict with libraries in implicit directories:
+[2.101s] 
+[2.101s]     runtime library [libpython3.10.so.1.0] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[2.101s]       /home/zaq/anaconda3/lib
+[2.101s] 
+[2.101s]   Some of these libraries may not be found correctly.
+[2.101s] Call Stack (most recent call first):
+[2.101s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[2.101s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[2.101s]   CMakeLists.txt:241 (rosidl_generate_interfaces)
+[2.101s] 
+[2.101s] [0m
+[2.103s] [33mCMake Warning at /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:226 (add_library):
+[2.103s]   Cannot generate a safe runtime search path for target
+[2.103s]   livox_ros_driver2__rosidl_typesupport_c__pyext because files in some
+[2.103s]   directories may conflict with libraries in implicit directories:
+[2.104s] 
+[2.104s]     runtime library [libpython3.10.so.1.0] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[2.104s]       /home/zaq/anaconda3/lib
+[2.104s] 
+[2.104s]   Some of these libraries may not be found correctly.
+[2.104s] Call Stack (most recent call first):
+[2.104s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[2.104s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[2.104s]   CMakeLists.txt:241 (rosidl_generate_interfaces)
+[2.104s] 
+[2.104s] [0m
+[2.134s] -- Generating done
+[2.152s] -- Build files have been written to: /home/zaq/code/Auto_Car/ws_livox/build/livox_ros_driver2

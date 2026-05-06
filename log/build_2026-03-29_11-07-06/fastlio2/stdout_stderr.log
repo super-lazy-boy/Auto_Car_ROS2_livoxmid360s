@@ -1,0 +1,26 @@
+[35m[1mConsolidate compiler generated dependencies of target lio_node[0m
+[100%] Built target lio_node
+-- Install configuration: "Release"
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/lib/fastlio2/lio_node
+-- Set runtime path of "/home/zaq/code/Auto_Car/ws_livox/install/fastlio2/lib/fastlio2/lio_node" to ""
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/launch
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/launch/lio_launch.py
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/rviz
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/rviz/fastlio2.rviz
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/config
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/config/lio.yaml
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/ament_index/resource_index/package_run_dependencies/fastlio2
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/ament_index/resource_index/parent_prefix_path/fastlio2
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/environment/ament_prefix_path.sh
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/environment/ament_prefix_path.dsv
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/environment/path.sh
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/environment/path.dsv
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/local_setup.bash
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/local_setup.sh
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/local_setup.zsh
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/local_setup.dsv
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/package.dsv
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/ament_index/resource_index/packages/fastlio2
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/cmake/fastlio2Config.cmake
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/cmake/fastlio2Config-version.cmake
+-- Installing: /home/zaq/code/Auto_Car/ws_livox/install/fastlio2/share/fastlio2/package.xml

@@ -1,0 +1,7 @@
+{
+  "package_name": "livox_ros_driver2",
+  "non_idl_tuples": [
+    "/home/zaq/code/Auto_Car/ws_livox/src/livox_ros_driver2:msg/CustomPoint.msg",
+    "/home/zaq/code/Auto_Car/ws_livox/src/livox_ros_driver2:msg/CustomMsg.msg"
+  ]
+}

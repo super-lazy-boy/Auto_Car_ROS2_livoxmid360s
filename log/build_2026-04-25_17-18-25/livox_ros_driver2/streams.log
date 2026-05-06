@@ -1,0 +1,254 @@
+[0.006s] Invoking command in '/home/zaq/code/Auto_Car/ws_livox/build/livox_ros_driver2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/zaq/code/Auto_Car/ws_livox/src/livox_ros_driver2 -DROS_EDITION=ROS2 -DDISTRO_ROS=humble -DCMAKE_INSTALL_PREFIX=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2
+[0.043s] -- The C compiler identification is GNU 11.4.0
+[0.083s] -- The CXX compiler identification is GNU 11.4.0
+[0.088s] -- Detecting C compiler ABI info
+[0.140s] -- Detecting C compiler ABI info - done
+[0.144s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.144s] -- Detecting C compile features
+[0.144s] -- Detecting C compile features - done
+[0.146s] -- Detecting CXX compiler ABI info
+[0.207s] -- Detecting CXX compiler ABI info - done
+[0.211s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.211s] -- Detecting CXX compile features
+[0.211s] -- Detecting CXX compile features - done
+[0.212s] -- livox_ros_driver2 version: 1.2.6
+[0.213s] -- Found ament_cmake_auto: 1.3.13 (/opt/ros/humble/share/ament_cmake_auto/cmake)
+[0.677s] -- Found Python3: /home/zaq/anaconda3/bin/python3 (found version "3.10.9") found components: Interpreter 
+[0.795s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.799s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.827s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.883s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.885s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.964s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.986s] -- Found FastRTPS: /opt/ros/humble/include  
+[1.023s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.029s] -- Looking for pthread.h
+[1.087s] -- Looking for pthread.h - found
+[1.087s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.150s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.151s] -- Found Threads: TRUE  
+[1.255s] -- Checking for module 'eigen3'
+[1.267s] --   Found eigen3, version 3.4.0
+[1.302s] -- Found Eigen: /usr/include/eigen3 (Required is at least version "3.1") 
+[1.302s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[1.331s] -- Checking for module 'flann'
+[1.344s] --   Found flann, version 1.9.1
+[1.378s] -- Found FLANN: /usr/lib/x86_64-linux-gnu/libflann_cpp.so  
+[1.378s] -- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)
+[2.145s] -- Checking for module 'libusb-1.0'
+[2.156s] --   Found libusb-1.0, version 1.0.25
+[2.186s] -- Found libusb: /usr/lib/x86_64-linux-gnu/libusb-1.0.so  
+[2.187s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[2.240s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[2.462s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[2.475s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[2.493s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[2.712s] -- Found Qhull version 8.0.2
+[2.888s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[2.995s] -- Found PCL_COMMON: /usr/lib/x86_64-linux-gnu/libpcl_common.so  
+[2.996s] -- Found PCL_KDTREE: /usr/lib/x86_64-linux-gnu/libpcl_kdtree.so  
+[2.996s] -- Found PCL_OCTREE: /usr/lib/x86_64-linux-gnu/libpcl_octree.so  
+[2.997s] -- Found PCL_SEARCH: /usr/lib/x86_64-linux-gnu/libpcl_search.so  
+[2.997s] -- Found PCL_SAMPLE_CONSENSUS: /usr/lib/x86_64-linux-gnu/libpcl_sample_consensus.so  
+[2.998s] -- Found PCL_FILTERS: /usr/lib/x86_64-linux-gnu/libpcl_filters.so  
+[2.998s] -- Found PCL_2D: /usr/include/pcl-1.12  
+[2.998s] -- Found PCL_GEOMETRY: /usr/include/pcl-1.12  
+[2.999s] -- Found PCL_IO: /usr/lib/x86_64-linux-gnu/libpcl_io.so  
+[2.999s] -- Found PCL_FEATURES: /usr/lib/x86_64-linux-gnu/libpcl_features.so  
+[3.000s] -- Found PCL_ML: /usr/lib/x86_64-linux-gnu/libpcl_ml.so  
+[3.000s] -- Found PCL_SEGMENTATION: /usr/lib/x86_64-linux-gnu/libpcl_segmentation.so  
+[3.001s] -- Found PCL_VISUALIZATION: /usr/lib/x86_64-linux-gnu/libpcl_visualization.so  
+[3.001s] -- Found PCL_SURFACE: /usr/lib/x86_64-linux-gnu/libpcl_surface.so  
+[3.002s] -- Found PCL_REGISTRATION: /usr/lib/x86_64-linux-gnu/libpcl_registration.so  
+[3.002s] -- Found PCL_KEYPOINTS: /usr/lib/x86_64-linux-gnu/libpcl_keypoints.so  
+[3.003s] -- Found PCL_TRACKING: /usr/lib/x86_64-linux-gnu/libpcl_tracking.so  
+[3.004s] -- Found PCL_RECOGNITION: /usr/lib/x86_64-linux-gnu/libpcl_recognition.so  
+[3.004s] -- Found PCL_STEREO: /usr/lib/x86_64-linux-gnu/libpcl_stereo.so  
+[3.005s] -- Found PCL_APPS: /usr/lib/x86_64-linux-gnu/libpcl_apps.so  
+[3.005s] -- Found PCL_IN_HAND_SCANNER: /usr/include/pcl-1.12  
+[3.005s] -- Found PCL_MODELER: /usr/include/pcl-1.12  
+[3.005s] -- Found PCL_POINT_CLOUD_EDITOR: /usr/include/pcl-1.12  
+[3.006s] -- Found PCL_OUTOFCORE: /usr/lib/x86_64-linux-gnu/libpcl_outofcore.so  
+[3.007s] -- Found PCL_PEOPLE: /usr/lib/x86_64-linux-gnu/libpcl_people.so  
+[3.043s] -- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.2") 
+[3.044s] -- Checking for module 'apr-1'
+[3.047s] --   No package 'apr-1' found
+[3.192s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[3.352s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.550s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.568s] -- Found PythonInterp: /home/zaq/anaconda3/bin/python3 (found suitable version "3.10.9", minimum required is "3.6") 
+[3.569s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[3.589s] -- Found PythonLibs: /home/zaq/anaconda3/lib/libpython3.10.so (found suitable version "3.10.9", minimum required is "3.5") 
+[3.589s] -- Using PYTHON_EXECUTABLE: /home/zaq/anaconda3/bin/python3
+[3.589s] -- Using PYTHON_INCLUDE_DIRS: /home/zaq/anaconda3/include/python3.10
+[3.589s] -- Using PYTHON_LIBRARIES: /home/zaq/anaconda3/lib/libpython3.10.so
+[3.606s] -- Found PythonExtra: .so  
+[3.714s] -- Using numpy include directory: /home/zaq/anaconda3/lib/python3.10/site-packages/numpy/core/include
+[3.730s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[3.747s] -- Added test 'copyright' to check source files copyright and LICENSE
+[3.754s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[3.755s] -- Configured cppcheck include dirs: /home/zaq/code/Auto_Car/ws_livox/src/livox_ros_driver2/3rdparty;/home/zaq/code/Auto_Car/ws_livox/src/livox_ros_driver2/src
+[3.755s] -- Configured cppcheck exclude dirs and/or files: 
+[3.761s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[3.761s] -- Configured cpplint exclude dirs and/or files: 
+[3.762s] -- Added test 'flake8' to check Python code syntax and style conventions
+[3.763s] -- Added test 'lint_cmake' to check CMake code style
+[3.764s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[3.770s] -- Added test 'uncrustify' to check C / C++ code style
+[3.770s] -- Configured uncrustify additional arguments: 
+[3.771s] -- Added test 'xmllint' to check XML markup files
+[3.773s] -- Configuring done
+[3.794s] [33mCMake Warning at /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:166 (add_library):
+[3.794s]   Cannot generate a safe runtime search path for target
+[3.795s]   livox_interfaces2__rosidl_generator_py because files in some directories
+[3.795s]   may conflict with libraries in implicit directories:
+[3.795s] 
+[3.795s]     runtime library [libpython3.10.so.1.0] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[3.795s]       /home/zaq/anaconda3/lib
+[3.795s] 
+[3.795s]   Some of these libraries may not be found correctly.
+[3.795s] Call Stack (most recent call first):
+[3.795s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[3.795s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[3.795s]   CMakeLists.txt:241 (rosidl_generate_interfaces)
+[3.795s] 
+[3.795s] [0m
+[3.796s] [33mCMake Warning at /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:226 (add_library):
+[3.796s]   Cannot generate a safe runtime search path for target
+[3.796s]   livox_ros_driver2__rosidl_typesupport_fastrtps_c__pyext because files in
+[3.796s]   some directories may conflict with libraries in implicit directories:
+[3.796s] 
+[3.796s]     runtime library [libpython3.10.so.1.0] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[3.796s]       /home/zaq/anaconda3/lib
+[3.796s] 
+[3.796s]   Some of these libraries may not be found correctly.
+[3.796s] Call Stack (most recent call first):
+[3.796s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[3.796s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[3.796s]   CMakeLists.txt:241 (rosidl_generate_interfaces)
+[3.796s] 
+[3.796s] [0m
+[3.797s] [33mCMake Warning at /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:226 (add_library):
+[3.797s]   Cannot generate a safe runtime search path for target
+[3.797s]   livox_ros_driver2__rosidl_typesupport_introspection_c__pyext because files
+[3.797s]   in some directories may conflict with libraries in implicit directories:
+[3.797s] 
+[3.798s]     runtime library [libpython3.10.so.1.0] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[3.798s]       /home/zaq/anaconda3/lib
+[3.798s] 
+[3.798s]   Some of these libraries may not be found correctly.
+[3.798s] Call Stack (most recent call first):
+[3.798s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[3.798s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[3.798s]   CMakeLists.txt:241 (rosidl_generate_interfaces)
+[3.798s] 
+[3.798s] [0m
+[3.799s] [33mCMake Warning at /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:226 (add_library):
+[3.799s]   Cannot generate a safe runtime search path for target
+[3.799s]   livox_ros_driver2__rosidl_typesupport_c__pyext because files in some
+[3.799s]   directories may conflict with libraries in implicit directories:
+[3.799s] 
+[3.799s]     runtime library [libpython3.10.so.1.0] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[3.799s]       /home/zaq/anaconda3/lib
+[3.799s] 
+[3.799s]   Some of these libraries may not be found correctly.
+[3.799s] Call Stack (most recent call first):
+[3.799s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[3.799s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[3.799s]   CMakeLists.txt:241 (rosidl_generate_interfaces)
+[3.799s] 
+[3.799s] [0m
+[3.822s] -- Generating done
+[3.837s] -- Build files have been written to: /home/zaq/code/Auto_Car/ws_livox/build/livox_ros_driver2
+[3.854s] Invoked command in '/home/zaq/code/Auto_Car/ws_livox/build/livox_ros_driver2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/zaq/code/Auto_Car/ws_livox/src/livox_ros_driver2 -DROS_EDITION=ROS2 -DDISTRO_ROS=humble -DCMAKE_INSTALL_PREFIX=/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2
+[3.855s] Invoking command in '/home/zaq/code/Auto_Car/ws_livox/build/livox_ros_driver2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zaq/code/Auto_Car/ws_livox/build/livox_ros_driver2 -- -j16 -l16
+[3.888s] [  1%] [34m[1mGenerating C code for ROS interfaces[0m
+[3.896s] [  5%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2_node.dir/rclcpp_components/node_main_livox_ros_driver2_node.cpp.o[0m
+[3.896s] [  5%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[3.903s] [  5%] Built target ament_cmake_python_copy_livox_ros_driver2
+[4.184s] running egg_info
+[4.185s] creating livox_ros_driver2.egg-info
+[4.204s] writing livox_ros_driver2.egg-info/PKG-INFO
+[4.204s] writing dependency_links to livox_ros_driver2.egg-info/dependency_links.txt
+[4.205s] writing top-level names to livox_ros_driver2.egg-info/top_level.txt
+[4.205s] writing manifest file 'livox_ros_driver2.egg-info/SOURCES.txt'
+[4.244s] reading manifest file 'livox_ros_driver2.egg-info/SOURCES.txt'
+[4.244s] writing manifest file 'livox_ros_driver2.egg-info/SOURCES.txt'
+[4.259s] [  5%] Built target livox_interfaces2__cpp
+[4.269s] [  7%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[4.269s] [  8%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[4.269s] [ 10%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[4.273s] [ 12%] [32mBuilding C object CMakeFiles/livox_interfaces2__rosidl_generator_c.dir/rosidl_generator_c/livox_ros_driver2/msg/detail/custom_msg__functions.c.o[0m
+[4.273s] [ 14%] [32mBuilding C object CMakeFiles/livox_interfaces2__rosidl_generator_c.dir/rosidl_generator_c/livox_ros_driver2/msg/detail/custom_point__functions.c.o[0m
+[4.308s] [ 14%] Built target ament_cmake_python_build_livox_ros_driver2_egg
+[4.311s] [ 15%] [32m[1mLinking C shared library liblivox_ros_driver2__rosidl_generator_c.so[0m
+[4.344s] [ 15%] Built target livox_interfaces2__rosidl_generator_c
+[4.354s] [ 19%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[4.354s] [ 19%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[4.354s] [ 21%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[4.612s] [ 22%] [32mBuilding CXX object CMakeFiles/livox_interfaces2__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/livox_ros_driver2/msg/detail/custom_point__type_support.cpp.o[0m
+[4.613s] [ 24%] [32mBuilding CXX object CMakeFiles/livox_interfaces2__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/livox_ros_driver2/msg/detail/custom_msg__type_support.cpp.o[0m
+[4.624s] [ 28%] [32mBuilding CXX object CMakeFiles/livox_interfaces2__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/livox_ros_driver2/msg/custom_msg__type_support.cpp.o[0m
+[4.624s] [ 28%] [32mBuilding CXX object CMakeFiles/livox_interfaces2__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/livox_ros_driver2/msg/custom_point__type_support.cpp.o[0m
+[4.644s] [ 29%] [32mBuilding CXX object CMakeFiles/livox_interfaces2__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/livox_ros_driver2/msg/detail/dds_fastrtps/custom_point__type_support.cpp.o[0m
+[4.645s] [ 31%] [32mBuilding CXX object CMakeFiles/livox_interfaces2__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/livox_ros_driver2/msg/detail/dds_fastrtps/custom_msg__type_support.cpp.o[0m
+[4.710s] [ 35%] [32mBuilding CXX object CMakeFiles/livox_interfaces2__rosidl_typesupport_c.dir/rosidl_typesupport_c/livox_ros_driver2/msg/custom_point__type_support.cpp.o[0m
+[4.710s] [ 35%] [32mBuilding CXX object CMakeFiles/livox_interfaces2__rosidl_typesupport_c.dir/rosidl_typesupport_c/livox_ros_driver2/msg/custom_msg__type_support.cpp.o[0m
+[4.747s] [ 36%] [32m[1mLinking CXX shared library liblivox_ros_driver2__rosidl_typesupport_c.so[0m
+[4.798s] [ 36%] Built target livox_interfaces2__rosidl_typesupport_c
+[4.875s] [ 43%] [32mBuilding C object CMakeFiles/livox_interfaces2__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/livox_ros_driver2/msg/detail/custom_point__type_support.c.o[0m
+[4.875s] [ 43%] [32mBuilding CXX object CMakeFiles/livox_interfaces2__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/livox_ros_driver2/msg/detail/custom_point__type_support_c.cpp.o[0m
+[4.875s] [ 43%] [32mBuilding CXX object CMakeFiles/livox_interfaces2__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/livox_ros_driver2/msg/detail/custom_msg__type_support_c.cpp.o[0m
+[4.875s] [ 43%] [32mBuilding C object CMakeFiles/livox_interfaces2__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/livox_ros_driver2/msg/detail/custom_msg__type_support.c.o[0m
+[4.891s] [ 45%] [32m[1mLinking CXX shared library liblivox_ros_driver2__rosidl_typesupport_cpp.so[0m
+[4.917s] [ 47%] [32m[1mLinking C shared library liblivox_ros_driver2__rosidl_typesupport_introspection_c.so[0m
+[4.937s] [ 47%] Built target livox_interfaces2__rosidl_typesupport_cpp
+[4.949s] [ 47%] Built target livox_interfaces2__rosidl_typesupport_introspection_c
+[4.962s] [ 54%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/driver_node.cpp.o[0m
+[4.962s] [ 54%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/lds.cpp.o[0m
+[4.962s] [ 54%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/lds_lidar.cpp.o[0m
+[4.962s] [ 54%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/comm/comm.cpp.o[0m
+[4.965s] [ 56%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/livox_ros_driver2.cpp.o[0m
+[4.965s] [ 57%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/lddc.cpp.o[0m
+[4.971s] [ 63%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/comm/cache_index.cpp.o[0m
+[4.971s] [ 63%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/comm/lidar_imu_data_queue.cpp.o[0m
+[4.971s] [ 63%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/comm/ldq.cpp.o[0m
+[4.971s] [ 64%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/comm/semaphore.cpp.o[0m
+[5.058s] [ 66%] [32m[1mLinking CXX shared library liblivox_ros_driver2__rosidl_typesupport_introspection_cpp.so[0m
+[5.058s] [ 68%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/comm/pub_handler.cpp.o[0m
+[5.120s] [ 70%] [32m[1mLinking CXX shared library liblivox_ros_driver2__rosidl_typesupport_fastrtps_cpp.so[0m
+[5.223s] [ 71%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/parse_cfg_file/parse_cfg_file.cpp.o[0m
+[5.302s] [ 71%] Built target livox_interfaces2__rosidl_typesupport_introspection_cpp
+[5.324s] [ 73%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/parse_cfg_file/parse_livox_lidar_cfg.cpp.o[0m
+[5.332s] [ 75%] [32m[1mLinking CXX shared library liblivox_ros_driver2__rosidl_typesupport_fastrtps_c.so[0m
+[5.343s] [ 75%] Built target livox_interfaces2__rosidl_typesupport_fastrtps_cpp
+[5.372s] [ 77%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/call_back/lidar_common_callback.cpp.o[0m
+[5.389s] [ 78%] [32mBuilding CXX object CMakeFiles/livox_ros_driver2.dir/src/call_back/livox_lidar_callback.cpp.o[0m
+[5.534s] [ 78%] Built target livox_interfaces2__rosidl_typesupport_fastrtps_c
+[5.590s] [ 78%] Built target livox_interfaces2
+[5.635s] [ 80%] [34m[1mGenerating Python code for ROS interfaces[0m
+[5.826s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/livox_ros_driver2/src/comm/pub_handler.cpp:[m[K In static member function ‘[01m[Kstatic void livox_ros::PubHandler::OnLivoxLidarPointCloudCallback(uint32_t, uint8_t, LivoxLidarEthernetPacket*, void*)[m[K’:
+[5.826s] [01m[K/home/zaq/code/Auto_Car/ws_livox/src/livox_ros_driver2/src/comm/pub_handler.cpp:135:103:[m[K [01;31m[Kerror: [m[K‘[01m[KkLivoxLidarTypeMid360s[m[K’ is not a member of ‘[01m[KLivoxLidarDeviceType[m[K’
+[5.826s]   135 |   } else if (dev_type == LivoxLidarDeviceType::kLivoxLidarTypeMid360||dev_type==LivoxLidarDeviceType::[01;31m[KkLivoxLidarTypeMid360s[m[K) {
+[5.826s]       |                                                                                                       [01;31m[K^~~~~~~~~~~~~~~~~~~~~~[m[K
+[6.049s] gmake[2]: *** [CMakeFiles/livox_ros_driver2.dir/build.make:216: CMakeFiles/livox_ros_driver2.dir/src/comm/pub_handler.cpp.o] Error 1
+[6.049s] gmake[2]: *** Waiting for unfinished jobs....
+[6.400s] [ 80%] Built target livox_interfaces2__py
+[6.420s] [ 84%] [32mBuilding C object CMakeFiles/livox_interfaces2__rosidl_generator_py.dir/rosidl_generator_py/livox_ros_driver2/msg/_custom_point_s.c.o[0m
+[6.420s] [ 84%] [32mBuilding C object CMakeFiles/livox_interfaces2__rosidl_generator_py.dir/rosidl_generator_py/livox_ros_driver2/msg/_custom_msg_s.c.o[0m
+[6.508s] [ 85%] [32m[1mLinking C shared library rosidl_generator_py/livox_ros_driver2/liblivox_interfaces2__rosidl_generator_py.so[0m
+[6.544s] [ 85%] Built target livox_interfaces2__rosidl_generator_py
+[6.564s] [ 87%] [32mBuilding C object CMakeFiles/livox_ros_driver2__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/livox_ros_driver2/_livox_ros_driver2_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[6.565s] [ 89%] [32mBuilding C object CMakeFiles/livox_ros_driver2__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/livox_ros_driver2/_livox_ros_driver2_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[6.565s] [ 91%] [32mBuilding C object CMakeFiles/livox_ros_driver2__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/livox_ros_driver2/_livox_ros_driver2_s.ep.rosidl_typesupport_c.c.o[0m
+[6.646s] [ 92%] [32m[1mLinking C shared library rosidl_generator_py/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[6.654s] [ 94%] [32m[1mLinking C shared library rosidl_generator_py/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[6.655s] [ 96%] [32m[1mLinking C shared library rosidl_generator_py/livox_ros_driver2/livox_ros_driver2_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[6.684s] [ 96%] Built target livox_ros_driver2__rosidl_typesupport_fastrtps_c__pyext
+[6.688s] [ 96%] Built target livox_ros_driver2__rosidl_typesupport_c__pyext
+[6.689s] [ 96%] Built target livox_ros_driver2__rosidl_typesupport_introspection_c__pyext
+[6.993s] [ 98%] [32m[1mLinking CXX executable livox_ros_driver2_node[0m
+[7.088s] [ 98%] Built target livox_ros_driver2_node
+[12.184s] gmake[1]: *** [CMakeFiles/Makefile2:595: CMakeFiles/livox_ros_driver2.dir/all] Error 2
+[12.184s] gmake: *** [Makefile:146: all] Error 2
+[12.186s] Invoked command in '/home/zaq/code/Auto_Car/ws_livox/build/livox_ros_driver2' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zaq/code/Auto_Car/ws_livox/build/livox_ros_driver2 -- -j16 -l16

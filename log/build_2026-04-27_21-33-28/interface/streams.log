@@ -1,0 +1,345 @@
+[0.012s] Invoking command in '/home/zaq/code/Auto_Car/ws_livox/build/interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/zaq/code/Auto_Car/ws_livox/src/interface -DCMAKE_INSTALL_PREFIX=/home/zaq/code/Auto_Car/ws_livox/install/interface
+[0.023s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.107s] -- Found std_msgs: 4.9.1 (/opt/ros/humble/share/std_msgs/cmake)
+[0.122s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.123s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.126s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.132s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.138s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.152s] -- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.362s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[0.605s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.702s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.718s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[0.736s] -- Using PYTHON_EXECUTABLE: /home/zaq/anaconda3/bin/python3
+[0.736s] -- Using PYTHON_INCLUDE_DIRS: /home/zaq/anaconda3/include/python3.10
+[0.736s] -- Using PYTHON_LIBRARIES: /home/zaq/anaconda3/lib/libpython3.10.so
+[0.819s] -- Using numpy include directory: /home/zaq/anaconda3/lib/python3.10/site-packages/numpy/core/include
+[0.874s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.879s] -- Added test 'lint_cmake' to check CMake code style
+[0.880s] -- Added test 'xmllint' to check XML markup files
+[0.881s] -- Configuring done
+[0.898s] [33mCMake Warning at /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:166 (add_library):
+[0.898s]   Cannot generate a safe runtime search path for target
+[0.898s]   interface__rosidl_generator_py because files in some directories may
+[0.898s]   conflict with libraries in implicit directories:
+[0.898s] 
+[0.898s]     runtime library [libpython3.10.so.1.0] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[0.898s]       /home/zaq/anaconda3/lib
+[0.898s] 
+[0.898s]   Some of these libraries may not be found correctly.
+[0.898s] Call Stack (most recent call first):
+[0.898s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[0.898s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[0.898s]   CMakeLists.txt:13 (rosidl_generate_interfaces)
+[0.898s] 
+[0.898s] [0m
+[0.900s] [33mCMake Warning at /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:226 (add_library):
+[0.900s]   Cannot generate a safe runtime search path for target
+[0.900s]   interface__rosidl_typesupport_fastrtps_c__pyext because files in some
+[0.900s]   directories may conflict with libraries in implicit directories:
+[0.900s] 
+[0.900s]     runtime library [libpython3.10.so.1.0] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[0.900s]       /home/zaq/anaconda3/lib
+[0.901s] 
+[0.901s]   Some of these libraries may not be found correctly.
+[0.901s] Call Stack (most recent call first):
+[0.901s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[0.901s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[0.901s]   CMakeLists.txt:13 (rosidl_generate_interfaces)
+[0.901s] 
+[0.901s] [0m
+[0.901s] [33mCMake Warning at /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:226 (add_library):
+[0.901s]   Cannot generate a safe runtime search path for target
+[0.902s]   interface__rosidl_typesupport_introspection_c__pyext because files in some
+[0.902s]   directories may conflict with libraries in implicit directories:
+[0.902s] 
+[0.902s]     runtime library [libpython3.10.so.1.0] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[0.902s]       /home/zaq/anaconda3/lib
+[0.902s] 
+[0.902s]   Some of these libraries may not be found correctly.
+[0.902s] Call Stack (most recent call first):
+[0.902s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[0.902s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[0.902s]   CMakeLists.txt:13 (rosidl_generate_interfaces)
+[0.902s] 
+[0.902s] [0m
+[0.903s] [33mCMake Warning at /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:226 (add_library):
+[0.903s]   Cannot generate a safe runtime search path for target
+[0.903s]   interface__rosidl_typesupport_c__pyext because files in some directories
+[0.903s]   may conflict with libraries in implicit directories:
+[0.903s] 
+[0.903s]     runtime library [libpython3.10.so.1.0] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[0.903s]       /home/zaq/anaconda3/lib
+[0.903s] 
+[0.903s]   Some of these libraries may not be found correctly.
+[0.903s] Call Stack (most recent call first):
+[0.903s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[0.903s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[0.904s]   CMakeLists.txt:13 (rosidl_generate_interfaces)
+[0.904s] 
+[0.904s] [0m
+[0.908s] -- Generating done
+[0.918s] -- Build files have been written to: /home/zaq/code/Auto_Car/ws_livox/build/interface
+[0.924s] Invoked command in '/home/zaq/code/Auto_Car/ws_livox/build/interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/zaq/code/Auto_Car/ws_livox/src/interface -DCMAKE_INSTALL_PREFIX=/home/zaq/code/Auto_Car/ws_livox/install/interface
+[0.926s] Invoking command in '/home/zaq/code/Auto_Car/ws_livox/build/interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zaq/code/Auto_Car/ws_livox/build/interface -- -j16 -l16
+[0.959s] [35m[1mConsolidate compiler generated dependencies of target interface__rosidl_generator_c[0m
+[0.966s] [  3%] Built target interface__rs
+[0.966s] [  3%] Built target interface__cpp
+[0.968s] [ 14%] Built target interface__rosidl_generator_c
+[0.975s] [35m[1mConsolidate compiler generated dependencies of target interface__rosidl_typesupport_introspection_cpp[0m
+[0.975s] [ 14%] Built target ament_cmake_python_copy_interface
+[0.975s] [35m[1mConsolidate compiler generated dependencies of target interface__rosidl_typesupport_fastrtps_cpp[0m
+[0.975s] [35m[1mConsolidate compiler generated dependencies of target interface__rosidl_typesupport_cpp[0m
+[0.976s] [35m[1mConsolidate compiler generated dependencies of target interface__rosidl_typesupport_c[0m
+[0.976s] [35m[1mConsolidate compiler generated dependencies of target interface__rosidl_typesupport_introspection_c[0m
+[0.977s] [35m[1mConsolidate compiler generated dependencies of target interface__rosidl_typesupport_fastrtps_c[0m
+[0.990s] [ 35%] Built target interface__rosidl_typesupport_c
+[0.990s] [ 35%] Built target interface__rosidl_typesupport_introspection_c
+[0.990s] [ 54%] Built target interface__rosidl_typesupport_fastrtps_cpp
+[0.990s] [ 57%] Built target interface__rosidl_typesupport_cpp
+[0.991s] [ 68%] Built target interface__rosidl_typesupport_introspection_cpp
+[0.993s] [ 79%] Built target interface__rosidl_typesupport_fastrtps_c
+[1.011s] [ 79%] Built target interface
+[1.030s] [ 81%] Built target interface__py
+[1.040s] [35m[1mConsolidate compiler generated dependencies of target interface__rosidl_generator_py[0m
+[1.055s] [ 90%] Built target interface__rosidl_generator_py
+[1.063s] [35m[1mConsolidate compiler generated dependencies of target interface__rosidl_typesupport_fastrtps_c__pyext[0m
+[1.063s] [35m[1mConsolidate compiler generated dependencies of target interface__rosidl_typesupport_c__pyext[0m
+[1.063s] [35m[1mConsolidate compiler generated dependencies of target interface__rosidl_typesupport_introspection_c__pyext[0m
+[1.073s] [100%] Built target interface__rosidl_typesupport_c__pyext
+[1.073s] [100%] Built target interface__rosidl_typesupport_introspection_c__pyext
+[1.073s] [100%] Built target interface__rosidl_typesupport_fastrtps_c__pyext
+[1.215s] running egg_info
+[1.233s] writing interface.egg-info/PKG-INFO
+[1.234s] writing dependency_links to interface.egg-info/dependency_links.txt
+[1.234s] writing top-level names to interface.egg-info/top_level.txt
+[1.265s] reading manifest file 'interface.egg-info/SOURCES.txt'
+[1.265s] writing manifest file 'interface.egg-info/SOURCES.txt'
+[1.298s] [100%] Built target ament_cmake_python_build_interface_egg
+[1.309s] Invoked command in '/home/zaq/code/Auto_Car/ws_livox/build/interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zaq/code/Auto_Car/ws_livox/build/interface -- -j16 -l16
+[1.317s] Invoking command in '/home/zaq/code/Auto_Car/ws_livox/build/interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/zaq/code/Auto_Car/ws_livox/build/interface
+[1.324s] -- Install configuration: ""
+[1.324s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/ament_index/resource_index/rosidl_interfaces/interface
+[1.324s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface
+[1.324s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/msg
+[1.324s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/msg/rosidl_generator_c__visibility_control.h
+[1.324s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv
+[1.324s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/save_poses.h
+[1.324s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/refine_map.h
+[1.324s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/save_maps.h
+[1.324s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/is_valid.h
+[1.324s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail
+[1.324s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/save_maps__struct.h
+[1.324s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/save_maps__functions.c
+[1.325s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/is_valid__type_support.h
+[1.325s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/relocalize__functions.c
+[1.325s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/refine_map__functions.h
+[1.325s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/is_valid__struct.h
+[1.325s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/relocalize__struct.h
+[1.325s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/relocalize__functions.h
+[1.325s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/save_poses__struct.h
+[1.325s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/refine_map__struct.h
+[1.325s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/save_maps__type_support.h
+[1.325s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/refine_map__type_support.h
+[1.325s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/is_valid__functions.h
+[1.325s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/is_valid__functions.c
+[1.325s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/save_poses__type_support.h
+[1.325s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/save_maps__functions.h
+[1.325s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/save_poses__functions.c
+[1.325s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/refine_map__functions.c
+[1.325s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/save_poses__functions.h
+[1.325s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/relocalize__type_support.h
+[1.325s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/relocalize.h
+[1.325s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/environment/library_path.sh
+[1.325s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/environment/library_path.dsv
+[1.325s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/lib/libinterface__rosidl_generator_c.so
+[1.325s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface
+[1.326s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/msg
+[1.326s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[1.326s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv
+[1.326s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail
+[1.326s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/relocalize__rosidl_typesupport_fastrtps_c.h
+[1.326s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/is_valid__rosidl_typesupport_fastrtps_c.h
+[1.326s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/refine_map__rosidl_typesupport_fastrtps_c.h
+[1.326s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/save_poses__rosidl_typesupport_fastrtps_c.h
+[1.326s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/save_maps__rosidl_typesupport_fastrtps_c.h
+[1.326s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/lib/libinterface__rosidl_typesupport_fastrtps_c.so
+[1.326s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface
+[1.326s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/msg
+[1.326s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/msg/rosidl_generator_cpp__visibility_control.hpp
+[1.326s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv
+[1.326s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/refine_map.hpp
+[1.326s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/save_poses.hpp
+[1.326s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/save_maps.hpp
+[1.326s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/is_valid.hpp
+[1.327s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail
+[1.327s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/save_maps__struct.hpp
+[1.327s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/save_poses__struct.hpp
+[1.327s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/relocalize__struct.hpp
+[1.327s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/relocalize__type_support.hpp
+[1.327s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/save_maps__builder.hpp
+[1.327s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/refine_map__builder.hpp
+[1.327s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/relocalize__builder.hpp
+[1.327s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/save_maps__traits.hpp
+[1.327s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/is_valid__struct.hpp
+[1.327s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/save_poses__builder.hpp
+[1.327s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/save_poses__type_support.hpp
+[1.327s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/refine_map__traits.hpp
+[1.327s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/is_valid__traits.hpp
+[1.327s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/relocalize__traits.hpp
+[1.327s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/save_maps__type_support.hpp
+[1.327s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/save_poses__traits.hpp
+[1.327s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/refine_map__type_support.hpp
+[1.327s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/is_valid__builder.hpp
+[1.327s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/refine_map__struct.hpp
+[1.327s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/is_valid__type_support.hpp
+[1.327s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/relocalize.hpp
+[1.327s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface
+[1.327s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/msg
+[1.327s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[1.327s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv
+[1.327s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail
+[1.328s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/dds_fastrtps
+[1.328s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/save_poses__rosidl_typesupport_fastrtps_cpp.hpp
+[1.328s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/is_valid__rosidl_typesupport_fastrtps_cpp.hpp
+[1.328s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/save_maps__rosidl_typesupport_fastrtps_cpp.hpp
+[1.328s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/relocalize__rosidl_typesupport_fastrtps_cpp.hpp
+[1.328s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/refine_map__rosidl_typesupport_fastrtps_cpp.hpp
+[1.328s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/lib/libinterface__rosidl_typesupport_fastrtps_cpp.so
+[1.328s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface
+[1.328s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/msg
+[1.328s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[1.328s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv
+[1.328s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail
+[1.328s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/save_maps__type_support.c
+[1.328s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/relocalize__type_support.c
+[1.328s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/is_valid__type_support.c
+[1.328s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/is_valid__rosidl_typesupport_introspection_c.h
+[1.328s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/save_poses__rosidl_typesupport_introspection_c.h
+[1.329s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/refine_map__rosidl_typesupport_introspection_c.h
+[1.329s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/save_poses__type_support.c
+[1.329s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/refine_map__type_support.c
+[1.329s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/save_maps__rosidl_typesupport_introspection_c.h
+[1.329s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/relocalize__rosidl_typesupport_introspection_c.h
+[1.329s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/lib/libinterface__rosidl_typesupport_introspection_c.so
+[1.329s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/lib/libinterface__rosidl_typesupport_c.so
+[1.329s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface
+[1.329s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv
+[1.329s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail
+[1.329s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/relocalize__type_support.cpp
+[1.330s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/refine_map__type_support.cpp
+[1.330s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/save_poses__rosidl_typesupport_introspection_cpp.hpp
+[1.330s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/save_maps__rosidl_typesupport_introspection_cpp.hpp
+[1.330s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/save_maps__type_support.cpp
+[1.330s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/is_valid__type_support.cpp
+[1.330s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/is_valid__rosidl_typesupport_introspection_cpp.hpp
+[1.330s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/relocalize__rosidl_typesupport_introspection_cpp.hpp
+[1.330s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/save_poses__type_support.cpp
+[1.330s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/include/interface/interface/srv/detail/refine_map__rosidl_typesupport_introspection_cpp.hpp
+[1.330s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/lib/libinterface__rosidl_typesupport_introspection_cpp.so
+[1.330s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/lib/libinterface__rosidl_typesupport_cpp.so
+[1.330s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/environment/pythonpath.sh
+[1.330s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/environment/pythonpath.dsv
+[1.330s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages/interface-0.0.0-py3.10.egg-info
+[1.330s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages/interface-0.0.0-py3.10.egg-info/SOURCES.txt
+[1.330s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages/interface-0.0.0-py3.10.egg-info/dependency_links.txt
+[1.330s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages/interface-0.0.0-py3.10.egg-info/top_level.txt
+[1.330s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages/interface-0.0.0-py3.10.egg-info/PKG-INFO
+[1.330s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages/interface
+[1.330s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages/interface/_interface_s.ep.rosidl_typesupport_fastrtps_c.c
+[1.330s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages/interface/__init__.py
+[1.330s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages/interface/interface_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[1.330s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages/interface/_interface_s.ep.rosidl_typesupport_c.c
+[1.331s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages/interface/interface_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[1.331s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages/interface/srv
+[1.331s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages/interface/srv/__init__.py
+[1.331s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages/interface/srv/_refine_map_s.c
+[1.331s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages/interface/srv/_refine_map.py
+[1.331s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages/interface/srv/_is_valid_s.c
+[1.331s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages/interface/srv/_save_maps_s.c
+[1.331s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages/interface/srv/_save_poses_s.c
+[1.331s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages/interface/srv/_save_maps.py
+[1.331s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages/interface/srv/_relocalize_s.c
+[1.331s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages/interface/srv/_is_valid.py
+[1.331s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages/interface/srv/_relocalize.py
+[1.331s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages/interface/srv/_save_poses.py
+[1.331s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages/interface/libinterface__rosidl_generator_py.so
+[1.331s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages/interface/interface_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[1.331s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages/interface/_interface_s.ep.rosidl_typesupport_introspection_c.c
+[1.352s] Listing '/home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages/interface'...
+[1.352s] Compiling '/home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages/interface/__init__.py'...
+[1.352s] Listing '/home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages/interface/srv'...
+[1.355s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages/interface/interface_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[1.356s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages/interface/interface_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[1.356s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages/interface/interface_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[1.356s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/lib/libinterface__rosidl_generator_py.so
+[1.356s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/ament_index/resource_index/rust_packages/interface
+[1.356s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/rust
+[1.357s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/rust/Cargo.toml
+[1.357s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/rust/src
+[1.357s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/rust/src/srv.rs
+[1.357s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/rust/src/lib.rs
+[1.357s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/rust/src/srv
+[1.357s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/rust/src/srv/rmw.rs
+[1.357s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/rust/build.rs
+[1.357s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/srv/SaveMaps.idl
+[1.357s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/srv/Relocalize.idl
+[1.357s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/srv/IsValid.idl
+[1.357s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/srv/RefineMap.idl
+[1.357s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/srv/SavePoses.idl
+[1.357s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/srv/SaveMaps.srv
+[1.357s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/srv/SaveMaps_Request.msg
+[1.357s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/srv/SaveMaps_Response.msg
+[1.357s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/srv/Relocalize.srv
+[1.357s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/srv/Relocalize_Request.msg
+[1.357s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/srv/Relocalize_Response.msg
+[1.357s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/srv/IsValid.srv
+[1.357s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/srv/IsValid_Request.msg
+[1.357s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/srv/IsValid_Response.msg
+[1.357s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/srv/RefineMap.srv
+[1.358s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/srv/RefineMap_Request.msg
+[1.358s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/srv/RefineMap_Response.msg
+[1.358s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/srv/SavePoses.srv
+[1.358s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/srv/SavePoses_Request.msg
+[1.358s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/srv/SavePoses_Response.msg
+[1.358s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/ament_index/resource_index/package_run_dependencies/interface
+[1.358s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/ament_index/resource_index/parent_prefix_path/interface
+[1.358s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/environment/ament_prefix_path.sh
+[1.358s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/environment/ament_prefix_path.dsv
+[1.358s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/environment/path.sh
+[1.358s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/environment/path.dsv
+[1.358s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/local_setup.bash
+[1.358s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/local_setup.sh
+[1.358s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/local_setup.zsh
+[1.358s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/local_setup.dsv
+[1.358s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/package.dsv
+[1.358s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/ament_index/resource_index/packages/interface
+[1.358s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/cmake/export_interface__rosidl_generator_cExport.cmake
+[1.358s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/cmake/export_interface__rosidl_generator_cExport-noconfig.cmake
+[1.358s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/cmake/export_interface__rosidl_typesupport_fastrtps_cExport.cmake
+[1.358s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/cmake/export_interface__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[1.358s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/cmake/export_interface__rosidl_generator_cppExport.cmake
+[1.358s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/cmake/export_interface__rosidl_typesupport_fastrtps_cppExport.cmake
+[1.358s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/cmake/export_interface__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[1.358s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/cmake/interface__rosidl_typesupport_introspection_cExport.cmake
+[1.358s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/cmake/interface__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[1.358s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/cmake/interface__rosidl_typesupport_cExport.cmake
+[1.358s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/cmake/interface__rosidl_typesupport_cExport-noconfig.cmake
+[1.359s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/cmake/interface__rosidl_typesupport_introspection_cppExport.cmake
+[1.359s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/cmake/interface__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[1.359s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/cmake/interface__rosidl_typesupport_cppExport.cmake
+[1.359s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/cmake/interface__rosidl_typesupport_cppExport-noconfig.cmake
+[1.359s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/cmake/export_interface__rosidl_generator_pyExport.cmake
+[1.359s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/cmake/export_interface__rosidl_generator_pyExport-noconfig.cmake
+[1.359s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/cmake/rosidl_cmake-extras.cmake
+[1.359s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/cmake/ament_cmake_export_dependencies-extras.cmake
+[1.359s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/cmake/ament_cmake_export_include_directories-extras.cmake
+[1.359s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/cmake/ament_cmake_export_libraries-extras.cmake
+[1.359s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/cmake/ament_cmake_export_targets-extras.cmake
+[1.359s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[1.359s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[1.359s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/cmake/interfaceConfig.cmake
+[1.359s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/cmake/interfaceConfig-version.cmake
+[1.359s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/package.xml
+[1.361s] Invoked command in '/home/zaq/code/Auto_Car/ws_livox/build/interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/zaq/code/Auto_Car/ws_livox/build/interface

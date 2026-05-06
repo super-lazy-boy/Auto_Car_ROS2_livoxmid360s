@@ -1,0 +1,116 @@
+[0.012s] Invoking command in '/home/zaq/code/Auto_Car/ws_livox/build/pgo': AMENT_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake /home/zaq/code/Auto_Car/ws_livox/src/pgo -DCMAKE_INSTALL_PREFIX=/home/zaq/code/Auto_Car/ws_livox/install/pgo
+[0.021s] -- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.113s] -- Found std_msgs: 4.9.1 (/opt/ros/humble/share/std_msgs/cmake)
+[0.133s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.135s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.140s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.148s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.156s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.172s] -- Found rclcpp: 16.0.18 (/opt/ros/humble/share/rclcpp/cmake)
+[0.186s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.187s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.271s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.297s] -- Found nav_msgs: 4.9.1 (/opt/ros/humble/share/nav_msgs/cmake)
+[0.317s] -- Found tf2_ros: 0.25.19 (/opt/ros/humble/share/tf2_ros/cmake)
+[0.375s] -- Found pcl_conversions: 2.4.5 (/opt/ros/humble/share/pcl_conversions/cmake)
+[0.409s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[0.431s] -- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)
+[0.646s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[0.651s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[0.752s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[0.756s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[0.760s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[0.861s] -- Found Qhull version 8.0.2
+[0.960s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[1.064s] -- Found visualization_msgs: 4.9.1 (/opt/ros/humble/share/visualization_msgs/cmake)
+[1.093s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found suitable version "1.74.0", minimum required is "1.70") found components: graph serialization program_options random timer chrono 
+[1.094s] -- GTSAM include directory:  /usr/local/lib/cmake/GTSAM/../../../include
+[1.100s] [33mCMake Warning (dev) at CMakeLists.txt:31 (find_package):
+[1.100s]   Policy CMP0074 is not set: find_package uses <PackageName>_ROOT variables.
+[1.100s]   Run "cmake --help-policy CMP0074" for policy details.  Use the cmake_policy
+[1.100s]   command to set the policy and suppress this warning.
+[1.100s] 
+[1.100s]   CMake variable PCL_ROOT is set to:
+[1.100s] 
+[1.100s]     /usr
+[1.100s] 
+[1.100s]   For compatibility, CMake is ignoring the variable.
+[1.101s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[1.101s] [0m
+[1.106s] -- Found interface: 0.0.0 (/home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/cmake)
+[1.123s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.198s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.198s] -- Configured cppcheck include dirs: 
+[1.198s] -- Configured cppcheck exclude dirs and/or files: 
+[1.198s] -- Added test 'flake8' to check Python code syntax and style conventions
+[1.199s] -- Added test 'lint_cmake' to check CMake code style
+[1.199s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[1.200s] -- Added test 'uncrustify' to check C / C++ code style
+[1.200s] -- Configured uncrustify additional arguments: 
+[1.201s] -- Added test 'xmllint' to check XML markup files
+[1.202s] -- Configuring done
+[1.263s] [33mCMake Warning at CMakeLists.txt:45 (add_executable):
+[1.263s]   Cannot generate a safe runtime search path for target pgo_node because
+[1.263s]   files in some directories may conflict with libraries in implicit
+[1.263s]   directories:
+[1.263s] 
+[1.263s]     runtime library [libpython3.10.so.1.0] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[1.263s]       /home/zaq/anaconda3/lib
+[1.264s]     runtime library [libpng16.so.16] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[1.264s]       /home/zaq/anaconda3/lib
+[1.264s]     runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[1.264s]       /home/zaq/anaconda3/lib
+[1.264s]     runtime library [libfreetype.so.6] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[1.264s]       /home/zaq/anaconda3/lib
+[1.264s]     runtime library [libQt5OpenGL.so.5] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[1.264s]       /home/zaq/anaconda3/lib
+[1.264s]     runtime library [libQt5Widgets.so.5] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[1.264s]       /home/zaq/anaconda3/lib
+[1.264s]     runtime library [libQt5Gui.so.5] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[1.264s]       /home/zaq/anaconda3/lib
+[1.264s]     runtime library [libQt5Core.so.5] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[1.264s]       /home/zaq/anaconda3/lib
+[1.264s]     runtime library [libtbb.so.12] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[1.264s]       /home/zaq/anaconda3/lib
+[1.264s]     runtime library [libtbbmalloc.so.2] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[1.264s]       /home/zaq/anaconda3/lib
+[1.264s] 
+[1.264s]   Some of these libraries may not be found correctly.
+[1.264s] 
+[1.264s] [0m
+[1.264s] -- Generating done
+[1.271s] -- Build files have been written to: /home/zaq/code/Auto_Car/ws_livox/build/pgo
+[1.283s] Invoked command in '/home/zaq/code/Auto_Car/ws_livox/build/pgo' returned '0': AMENT_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake /home/zaq/code/Auto_Car/ws_livox/src/pgo -DCMAKE_INSTALL_PREFIX=/home/zaq/code/Auto_Car/ws_livox/install/pgo
+[1.285s] Invoking command in '/home/zaq/code/Auto_Car/ws_livox/build/pgo': AMENT_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/zaq/code/Auto_Car/ws_livox/build/pgo -- -j16 -l16
+[1.329s] [ 25%] [32mBuilding CXX object CMakeFiles/pgo_node.dir/src/pgos/simple_pgo.cpp.o[0m
+[1.329s] [ 50%] [32mBuilding CXX object CMakeFiles/pgo_node.dir/src/pgos/commons.cpp.o[0m
+[1.329s] [ 75%] [32mBuilding CXX object CMakeFiles/pgo_node.dir/src/pgo_node.cpp.o[0m
+[22.388s] [100%] [32m[1mLinking CXX executable pgo_node[0m
+[23.056s] [100%] Built target pgo_node
+[23.067s] Invoked command in '/home/zaq/code/Auto_Car/ws_livox/build/pgo' returned '0': AMENT_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/zaq/code/Auto_Car/ws_livox/build/pgo -- -j16 -l16
+[23.068s] Invoking command in '/home/zaq/code/Auto_Car/ws_livox/build/pgo': AMENT_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/zaq/code/Auto_Car/ws_livox/build/pgo
+[23.075s] -- Install configuration: "Release"
+[23.075s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/pgo/lib/pgo/pgo_node
+[23.077s] -- Set runtime path of "/home/zaq/code/Auto_Car/ws_livox/install/pgo/lib/pgo/pgo_node" to ""
+[23.077s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/pgo/share/pgo/launch
+[23.077s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/pgo/share/pgo/launch/pgo_launch.py
+[23.077s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/pgo/share/pgo/config
+[23.077s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/pgo/share/pgo/config/pgo.yaml
+[23.077s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/pgo/share/pgo/rviz
+[23.078s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/pgo/share/pgo/rviz/pgo.rviz
+[23.078s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/pgo/share/ament_index/resource_index/package_run_dependencies/pgo
+[23.078s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/pgo/share/ament_index/resource_index/parent_prefix_path/pgo
+[23.078s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/pgo/share/pgo/environment/ament_prefix_path.sh
+[23.078s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/pgo/share/pgo/environment/ament_prefix_path.dsv
+[23.078s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/pgo/share/pgo/environment/path.sh
+[23.078s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/pgo/share/pgo/environment/path.dsv
+[23.078s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/pgo/share/pgo/local_setup.bash
+[23.078s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/pgo/share/pgo/local_setup.sh
+[23.079s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/pgo/share/pgo/local_setup.zsh
+[23.079s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/pgo/share/pgo/local_setup.dsv
+[23.079s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/pgo/share/pgo/package.dsv
+[23.079s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/pgo/share/ament_index/resource_index/packages/pgo
+[23.079s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/pgo/share/pgo/cmake/pgoConfig.cmake
+[23.079s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/pgo/share/pgo/cmake/pgoConfig-version.cmake
+[23.079s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/pgo/share/pgo/package.xml
+[23.081s] Invoked command in '/home/zaq/code/Auto_Car/ws_livox/build/pgo' returned '0': AMENT_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/zaq/code/Auto_Car/ws_livox/build/pgo

@@ -1,0 +1,10 @@
+{
+  "package_name": "interface",
+  "non_idl_tuples": [
+    "/home/zaq/code/Auto_Car/ws_livox/src/interface:srv/SaveMaps.srv",
+    "/home/zaq/code/Auto_Car/ws_livox/src/interface:srv/Relocalize.srv",
+    "/home/zaq/code/Auto_Car/ws_livox/src/interface:srv/IsValid.srv",
+    "/home/zaq/code/Auto_Car/ws_livox/src/interface:srv/RefineMap.srv",
+    "/home/zaq/code/Auto_Car/ws_livox/src/interface:srv/SavePoses.srv"
+  ]
+}

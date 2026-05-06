@@ -1,0 +1,108 @@
+[0.010s] Invoking command in '/home/zaq/code/Auto_Car/ws_livox/build/localizer': CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:/home/zaq/code/Auto_Car/ws_livox/install/pgo:/home/zaq/code/Auto_Car/ws_livox/install/localizer:/home/zaq/code/Auto_Car/ws_livox/install/fastlio2:/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2:/home/zaq/code/Auto_Car/ws_livox/install/hba:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib:/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/lib:/home/user/ros2_ws/install/custom_nav2_planner/lib:/home/user/ros2_ws/install/create_plan_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages:/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/lib/python3.10/site-packages:/home/user/ros2_ws/install/create_plan_msgs/local/lib/python3.10/dist-packages:/home/user/ros2_ws/install/andino_gz/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages /usr/bin/cmake /home/zaq/code/Auto_Car/ws_livox/src/localizer -DCMAKE_INSTALL_PREFIX=/home/zaq/code/Auto_Car/ws_livox/install/localizer
+[0.018s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.103s] -- Found std_msgs: 4.9.1 (/opt/ros/humble/share/std_msgs/cmake)
+[0.123s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.125s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.130s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.139s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.146s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.162s] -- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.179s] -- Found nav_msgs: 4.9.1 (/opt/ros/humble/share/nav_msgs/cmake)
+[0.189s] -- Found message_filters: 4.3.15 (/opt/ros/humble/share/message_filters/cmake)
+[0.205s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.205s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.289s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.312s] -- Found tf2_ros: 0.25.20 (/opt/ros/humble/share/tf2_ros/cmake)
+[0.359s] -- Found interface: 0.0.0 (/home/zaq/code/Auto_Car/ws_livox/install/interface/share/interface/cmake)
+[0.366s] -- Found pcl_conversions: 2.4.5 (/opt/ros/humble/share/pcl_conversions/cmake)
+[0.387s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[0.412s] -- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)
+[0.659s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[0.665s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[0.784s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[0.790s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[0.795s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[0.903s] -- Found Qhull version 8.0.2
+[1.012s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[1.123s] [33mCMake Warning (dev) at CMakeLists.txt:28 (find_package):
+[1.123s]   Policy CMP0074 is not set: find_package uses <PackageName>_ROOT variables.
+[1.124s]   Run "cmake --help-policy CMP0074" for policy details.  Use the cmake_policy
+[1.124s]   command to set the policy and suppress this warning.
+[1.124s] 
+[1.124s]   CMake variable PCL_ROOT is set to:
+[1.124s] 
+[1.124s]     /usr
+[1.124s] 
+[1.124s]   For compatibility, CMake is ignoring the variable.
+[1.124s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[1.124s] [0m
+[1.137s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.201s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.201s] -- Configured cppcheck include dirs: 
+[1.202s] -- Configured cppcheck exclude dirs and/or files: 
+[1.202s] -- Added test 'flake8' to check Python code syntax and style conventions
+[1.202s] -- Added test 'lint_cmake' to check CMake code style
+[1.203s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[1.204s] -- Added test 'uncrustify' to check C / C++ code style
+[1.204s] -- Configured uncrustify additional arguments: 
+[1.204s] -- Added test 'xmllint' to check XML markup files
+[1.204s] -- Configuring done
+[1.233s] [33mCMake Warning at CMakeLists.txt:42 (add_executable):
+[1.233s]   Cannot generate a safe runtime search path for target localizer_node
+[1.233s]   because files in some directories may conflict with libraries in implicit
+[1.233s]   directories:
+[1.233s] 
+[1.233s]     runtime library [libpython3.10.so.1.0] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[1.233s]       /home/zaq/anaconda3/lib
+[1.233s]     runtime library [libpng16.so.16] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[1.233s]       /home/zaq/anaconda3/lib
+[1.233s]     runtime library [libz.so.1] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[1.233s]       /home/zaq/anaconda3/lib
+[1.233s]     runtime library [libfreetype.so.6] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[1.233s]       /home/zaq/anaconda3/lib
+[1.233s]     runtime library [libQt5OpenGL.so.5] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[1.233s]       /home/zaq/anaconda3/lib
+[1.233s]     runtime library [libQt5Widgets.so.5] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[1.233s]       /home/zaq/anaconda3/lib
+[1.233s]     runtime library [libQt5Gui.so.5] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[1.233s]       /home/zaq/anaconda3/lib
+[1.233s]     runtime library [libQt5Core.so.5] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[1.233s]       /home/zaq/anaconda3/lib
+[1.233s]     runtime library [libtbb.so.12] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[1.233s]       /home/zaq/anaconda3/lib
+[1.233s] 
+[1.234s]   Some of these libraries may not be found correctly.
+[1.234s] 
+[1.234s] [0m
+[1.234s] -- Generating done
+[1.242s] -- Build files have been written to: /home/zaq/code/Auto_Car/ws_livox/build/localizer
+[1.255s] Invoked command in '/home/zaq/code/Auto_Car/ws_livox/build/localizer' returned '0': CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:/home/zaq/code/Auto_Car/ws_livox/install/pgo:/home/zaq/code/Auto_Car/ws_livox/install/localizer:/home/zaq/code/Auto_Car/ws_livox/install/fastlio2:/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2:/home/zaq/code/Auto_Car/ws_livox/install/hba:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib:/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/lib:/home/user/ros2_ws/install/custom_nav2_planner/lib:/home/user/ros2_ws/install/create_plan_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages:/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/lib/python3.10/site-packages:/home/user/ros2_ws/install/create_plan_msgs/local/lib/python3.10/dist-packages:/home/user/ros2_ws/install/andino_gz/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages /usr/bin/cmake /home/zaq/code/Auto_Car/ws_livox/src/localizer -DCMAKE_INSTALL_PREFIX=/home/zaq/code/Auto_Car/ws_livox/install/localizer
+[1.257s] Invoking command in '/home/zaq/code/Auto_Car/ws_livox/build/localizer': CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:/home/zaq/code/Auto_Car/ws_livox/install/pgo:/home/zaq/code/Auto_Car/ws_livox/install/localizer:/home/zaq/code/Auto_Car/ws_livox/install/fastlio2:/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2:/home/zaq/code/Auto_Car/ws_livox/install/hba:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib:/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/lib:/home/user/ros2_ws/install/custom_nav2_planner/lib:/home/user/ros2_ws/install/create_plan_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages:/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/lib/python3.10/site-packages:/home/user/ros2_ws/install/create_plan_msgs/local/lib/python3.10/dist-packages:/home/user/ros2_ws/install/andino_gz/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages /usr/bin/cmake --build /home/zaq/code/Auto_Car/ws_livox/build/localizer -- -j16 -l16
+[1.294s] [35m[1mConsolidate compiler generated dependencies of target localizer_node[0m
+[1.330s] [100%] Built target localizer_node
+[1.343s] Invoked command in '/home/zaq/code/Auto_Car/ws_livox/build/localizer' returned '0': CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:/home/zaq/code/Auto_Car/ws_livox/install/pgo:/home/zaq/code/Auto_Car/ws_livox/install/localizer:/home/zaq/code/Auto_Car/ws_livox/install/fastlio2:/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2:/home/zaq/code/Auto_Car/ws_livox/install/hba:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib:/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/lib:/home/user/ros2_ws/install/custom_nav2_planner/lib:/home/user/ros2_ws/install/create_plan_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages:/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/lib/python3.10/site-packages:/home/user/ros2_ws/install/create_plan_msgs/local/lib/python3.10/dist-packages:/home/user/ros2_ws/install/andino_gz/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages /usr/bin/cmake --build /home/zaq/code/Auto_Car/ws_livox/build/localizer -- -j16 -l16
+[1.345s] Invoking command in '/home/zaq/code/Auto_Car/ws_livox/build/localizer': CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:/home/zaq/code/Auto_Car/ws_livox/install/pgo:/home/zaq/code/Auto_Car/ws_livox/install/localizer:/home/zaq/code/Auto_Car/ws_livox/install/fastlio2:/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2:/home/zaq/code/Auto_Car/ws_livox/install/hba:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib:/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/lib:/home/user/ros2_ws/install/custom_nav2_planner/lib:/home/user/ros2_ws/install/create_plan_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages:/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/lib/python3.10/site-packages:/home/user/ros2_ws/install/create_plan_msgs/local/lib/python3.10/dist-packages:/home/user/ros2_ws/install/andino_gz/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages /usr/bin/cmake --install /home/zaq/code/Auto_Car/ws_livox/build/localizer
+[1.350s] -- Install configuration: "Release"
+[1.351s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/localizer/lib/localizer/localizer_node
+[1.351s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/localizer/share/localizer/launch
+[1.351s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/localizer/share/localizer/launch/localizer_launch.py
+[1.351s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/localizer/share/localizer/config
+[1.351s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/localizer/share/localizer/config/localizer.yaml
+[1.351s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/localizer/share/localizer/rviz
+[1.351s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/localizer/share/localizer/rviz/localizer.rviz
+[1.351s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/localizer/share/ament_index/resource_index/package_run_dependencies/localizer
+[1.351s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/localizer/share/ament_index/resource_index/parent_prefix_path/localizer
+[1.351s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/localizer/share/localizer/environment/ament_prefix_path.sh
+[1.351s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/localizer/share/localizer/environment/ament_prefix_path.dsv
+[1.352s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/localizer/share/localizer/environment/path.sh
+[1.352s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/localizer/share/localizer/environment/path.dsv
+[1.352s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/localizer/share/localizer/local_setup.bash
+[1.352s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/localizer/share/localizer/local_setup.sh
+[1.352s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/localizer/share/localizer/local_setup.zsh
+[1.352s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/localizer/share/localizer/local_setup.dsv
+[1.352s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/localizer/share/localizer/package.dsv
+[1.352s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/localizer/share/ament_index/resource_index/packages/localizer
+[1.352s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/localizer/share/localizer/cmake/localizerConfig.cmake
+[1.352s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/localizer/share/localizer/cmake/localizerConfig-version.cmake
+[1.352s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/localizer/share/localizer/package.xml
+[1.354s] Invoked command in '/home/zaq/code/Auto_Car/ws_livox/build/localizer' returned '0': CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface:/home/zaq/code/Auto_Car/ws_livox/install/pgo:/home/zaq/code/Auto_Car/ws_livox/install/localizer:/home/zaq/code/Auto_Car/ws_livox/install/fastlio2:/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2:/home/zaq/code/Auto_Car/ws_livox/install/hba:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib:/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/lib:/home/user/ros2_ws/install/custom_nav2_planner/lib:/home/user/ros2_ws/install/create_plan_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/interface/lib/python3.10/site-packages:/home/zaq/code/Auto_Car/ws_livox/install/livox_ros_driver2/lib/python3.10/site-packages:/home/user/ros2_ws/install/create_plan_msgs/local/lib/python3.10/dist-packages:/home/user/ros2_ws/install/andino_gz/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages /usr/bin/cmake --install /home/zaq/code/Auto_Car/ws_livox/build/localizer

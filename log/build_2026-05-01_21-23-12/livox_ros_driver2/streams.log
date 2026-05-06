@@ -1,0 +1,26 @@
+[0.017s] Invoking command in '/home/zaq/code/Auto_Car/ws_livox/build/livox_ros_driver2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zaq/code/Auto_Car/ws_livox/build/livox_ros_driver2 -- -j16 -l16
+[0.348s] [  5%] Built target livox_interfaces2__cpp
+[0.348s] [  5%] Built target livox_interfaces2__rs
+[0.348s] [ 10%] Built target livox_interfaces2__rosidl_generator_c
+[0.348s] [ 13%] Built target livox_ros_driver2_node
+[0.348s] [ 13%] Built target ament_cmake_python_copy_livox_ros_driver2
+[0.348s] [ 32%] Built target livox_interfaces2__rosidl_typesupport_introspection_cpp
+[0.348s] [ 34%] Built target livox_interfaces2__rosidl_typesupport_cpp
+[0.348s] [ 34%] Built target livox_interfaces2__rosidl_typesupport_fastrtps_cpp
+[0.348s] [ 41%] Built target livox_interfaces2__rosidl_typesupport_fastrtps_c
+[0.348s] [ 48%] Built target livox_interfaces2__rosidl_typesupport_introspection_c
+[0.348s] [ 55%] Built target livox_interfaces2__rosidl_typesupport_c
+[0.348s] [ 55%] Built target livox_interfaces2
+[0.348s] [ 82%] Built target livox_ros_driver2
+[0.349s] [ 84%] Built target livox_interfaces2__py
+[0.349s] [ 89%] Built target livox_interfaces2__rosidl_generator_py
+[0.349s] [100%] Built target livox_ros_driver2__rosidl_typesupport_c__pyext
+[0.349s] [100%] Built target livox_ros_driver2__rosidl_typesupport_introspection_c__pyext
+[0.349s] [100%] Built target livox_ros_driver2__rosidl_typesupport_fastrtps_c__pyext
+[0.349s] running egg_info
+[0.349s] writing livox_ros_driver2.egg-info/PKG-INFO
+[0.349s] writing dependency_links to livox_ros_driver2.egg-info/dependency_links.txt
+[0.349s] writing top-level names to livox_ros_driver2.egg-info/top_level.txt
+[0.358s] reading manifest file 'livox_ros_driver2.egg-info/SOURCES.txt'
+[0.358s] writing manifest file 'livox_ros_driver2.egg-info/SOURCES.txt'
+[0.400s] [100%] Built target ament_cmake_python_build_livox_ros_driver2_egg

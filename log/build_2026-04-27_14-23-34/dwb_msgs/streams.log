@@ -1,0 +1,570 @@
+[0.009s] Invoking command in '/home/zaq/code/Auto_Car/ws_livox/build/dwb_msgs': AMENT_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/nav_2d_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/nav_2d_msgs:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/nav_2d_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/nav_2d_msgs/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake /home/zaq/code/Auto_Car/ws_livox/src/navigation2/nav2_dwb_controller/dwb_msgs -DROS_EDITION=ROS2 -DDISTRO_ROS=humble -DCMAKE_INSTALL_PREFIX=/home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs
+[0.055s] -- The C compiler identification is GNU 11.4.0
+[0.104s] -- The CXX compiler identification is GNU 11.4.0
+[0.110s] -- Detecting C compiler ABI info
+[0.187s] -- Detecting C compiler ABI info - done
+[0.195s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.195s] -- Detecting C compile features
+[0.196s] -- Detecting C compile features - done
+[0.201s] -- Detecting CXX compiler ABI info
+[0.301s] -- Detecting CXX compiler ABI info - done
+[0.311s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.311s] -- Detecting CXX compile features
+[0.312s] -- Detecting CXX compile features - done
+[0.315s] -- Found builtin_interfaces: 1.2.2 (/opt/ros/humble/share/builtin_interfaces/cmake)
+[1.241s] -- Found Python3: /home/zaq/anaconda3/bin/python3 (found version "3.10.9") found components: Interpreter 
+[1.454s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.461s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.473s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.490s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.513s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.538s] -- Found geometry_msgs: 4.9.1 (/opt/ros/humble/share/geometry_msgs/cmake)
+[1.574s] -- Found nav_2d_msgs: 1.1.20 (/home/zaq/code/Auto_Car/ws_livox/install/nav_2d_msgs/share/nav_2d_msgs/cmake)
+[1.603s] -- Found nav_msgs: 4.9.1 (/opt/ros/humble/share/nav_msgs/cmake)
+[1.631s] -- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[2.260s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[3.193s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.432s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.462s] -- Found PythonInterp: /home/zaq/anaconda3/bin/python3 (found suitable version "3.10.9", minimum required is "3.6") 
+[3.466s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[3.494s] -- Found PythonLibs: /home/zaq/anaconda3/lib/libpython3.10.so (found suitable version "3.10.9", minimum required is "3.5") 
+[3.494s] -- Using PYTHON_EXECUTABLE: /home/zaq/anaconda3/bin/python3
+[3.495s] -- Using PYTHON_INCLUDE_DIRS: /home/zaq/anaconda3/include/python3.10
+[3.495s] -- Using PYTHON_LIBRARIES: /home/zaq/anaconda3/lib/libpython3.10.so
+[3.523s] -- Found PythonExtra: .so  
+[3.725s] -- Using numpy include directory: /home/zaq/anaconda3/lib/python3.10/site-packages/numpy/core/include
+[3.842s] -- Configuring done
+[3.874s] [33mCMake Warning at /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:166 (add_library):
+[3.874s]   Cannot generate a safe runtime search path for target
+[3.874s]   dwb_msgs__rosidl_generator_py because files in some directories may
+[3.874s]   conflict with libraries in implicit directories:
+[3.874s] 
+[3.874s]     runtime library [libpython3.10.so.1.0] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[3.874s]       /home/zaq/anaconda3/lib
+[3.874s] 
+[3.875s]   Some of these libraries may not be found correctly.
+[3.875s] Call Stack (most recent call first):
+[3.875s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[3.875s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[3.875s]   CMakeLists.txt:11 (rosidl_generate_interfaces)
+[3.875s] 
+[3.875s] [0m
+[3.877s] [33mCMake Warning at /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:226 (add_library):
+[3.877s]   Cannot generate a safe runtime search path for target
+[3.878s]   dwb_msgs__rosidl_typesupport_fastrtps_c__pyext because files in some
+[3.878s]   directories may conflict with libraries in implicit directories:
+[3.878s] 
+[3.878s]     runtime library [libpython3.10.so.1.0] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[3.878s]       /home/zaq/anaconda3/lib
+[3.878s] 
+[3.878s]   Some of these libraries may not be found correctly.
+[3.878s] Call Stack (most recent call first):
+[3.878s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[3.878s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[3.878s]   CMakeLists.txt:11 (rosidl_generate_interfaces)
+[3.878s] 
+[3.878s] [0m
+[3.881s] [33mCMake Warning at /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:226 (add_library):
+[3.881s]   Cannot generate a safe runtime search path for target
+[3.881s]   dwb_msgs__rosidl_typesupport_introspection_c__pyext because files in some
+[3.881s]   directories may conflict with libraries in implicit directories:
+[3.881s] 
+[3.881s]     runtime library [libpython3.10.so.1.0] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[3.881s]       /home/zaq/anaconda3/lib
+[3.881s] 
+[3.881s]   Some of these libraries may not be found correctly.
+[3.881s] Call Stack (most recent call first):
+[3.881s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[3.881s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[3.881s]   CMakeLists.txt:11 (rosidl_generate_interfaces)
+[3.882s] 
+[3.882s] [0m
+[3.884s] [33mCMake Warning at /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:226 (add_library):
+[3.884s]   Cannot generate a safe runtime search path for target
+[3.884s]   dwb_msgs__rosidl_typesupport_c__pyext because files in some directories may
+[3.884s]   conflict with libraries in implicit directories:
+[3.884s] 
+[3.884s]     runtime library [libpython3.10.so.1.0] in /usr/lib/x86_64-linux-gnu may be hidden by files in:
+[3.884s]       /home/zaq/anaconda3/lib
+[3.884s] 
+[3.884s]   Some of these libraries may not be found correctly.
+[3.884s] Call Stack (most recent call first):
+[3.884s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[3.884s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[3.884s]   CMakeLists.txt:11 (rosidl_generate_interfaces)
+[3.884s] 
+[3.885s] [0m
+[3.892s] -- Generating done
+[3.894s] [33mCMake Warning:
+[3.894s]   Manually-specified variables were not used by the project:
+[3.895s] 
+[3.895s]     DISTRO_ROS
+[3.895s]     ROS_EDITION
+[3.895s] 
+[3.895s] [0m
+[3.906s] -- Build files have been written to: /home/zaq/code/Auto_Car/ws_livox/build/dwb_msgs
+[3.919s] Invoked command in '/home/zaq/code/Auto_Car/ws_livox/build/dwb_msgs' returned '0': AMENT_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/nav_2d_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/nav_2d_msgs:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/nav_2d_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/nav_2d_msgs/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake /home/zaq/code/Auto_Car/ws_livox/src/navigation2/nav2_dwb_controller/dwb_msgs -DROS_EDITION=ROS2 -DDISTRO_ROS=humble -DCMAKE_INSTALL_PREFIX=/home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs
+[3.921s] Invoking command in '/home/zaq/code/Auto_Car/ws_livox/build/dwb_msgs': AMENT_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/nav_2d_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/nav_2d_msgs:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/nav_2d_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/nav_2d_msgs/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/zaq/code/Auto_Car/ws_livox/build/dwb_msgs -- -j16 -l16
+[3.968s] [  1%] [34m[1mGenerating C code for ROS interfaces[0m
+[3.980s] [  2%] [34m[1mGenerating Rust code for ROS interfaces[0m
+[3.980s] [  3%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[3.991s] [  3%] Built target ament_cmake_python_copy_dwb_msgs
+[4.466s] running egg_info
+[4.466s] creating dwb_msgs.egg-info
+[4.503s] writing dwb_msgs.egg-info/PKG-INFO
+[4.503s] writing dependency_links to dwb_msgs.egg-info/dependency_links.txt
+[4.503s] writing top-level names to dwb_msgs.egg-info/top_level.txt
+[4.503s] writing manifest file 'dwb_msgs.egg-info/SOURCES.txt'
+[4.562s] reading manifest file 'dwb_msgs.egg-info/SOURCES.txt'
+[4.563s] writing manifest file 'dwb_msgs.egg-info/SOURCES.txt'
+[4.645s] [  3%] Built target ament_cmake_python_build_dwb_msgs_egg
+[4.649s] [  3%] Built target dwb_msgs__rs
+[5.064s] [  3%] Built target dwb_msgs__cpp
+[5.075s] [  4%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[5.076s] [  6%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[5.076s] [  6%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[5.338s] [  7%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_generator_c.dir/rosidl_generator_c/dwb_msgs/msg/detail/local_plan_evaluation__functions.c.o[0m
+[5.338s] [  8%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_generator_c.dir/rosidl_generator_c/dwb_msgs/msg/detail/critic_score__functions.c.o[0m
+[5.338s] [  9%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_generator_c.dir/rosidl_generator_c/dwb_msgs/msg/detail/trajectory_score__functions.c.o[0m
+[5.339s] [ 10%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_generator_c.dir/rosidl_generator_c/dwb_msgs/msg/detail/trajectory2_d__functions.c.o[0m
+[5.340s] [ 11%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_generator_c.dir/rosidl_generator_c/dwb_msgs/srv/detail/debug_local_plan__functions.c.o[0m
+[5.345s] [ 12%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_generator_c.dir/rosidl_generator_c/dwb_msgs/srv/detail/generate_trajectory__functions.c.o[0m
+[5.346s] [ 13%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_generator_c.dir/rosidl_generator_c/dwb_msgs/srv/detail/get_critic_score__functions.c.o[0m
+[5.351s] [ 15%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_generator_c.dir/rosidl_generator_c/dwb_msgs/srv/detail/score_trajectory__functions.c.o[0m
+[5.353s] [ 15%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_generator_c.dir/rosidl_generator_c/dwb_msgs/srv/detail/generate_twists__functions.c.o[0m
+[5.465s] [ 16%] [32m[1mLinking C shared library libdwb_msgs__rosidl_generator_c.so[0m
+[5.519s] [ 16%] Built target dwb_msgs__rosidl_generator_c
+[5.534s] [ 18%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[5.536s] [ 18%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[5.543s] [ 19%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[6.078s] [ 20%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/dwb_msgs/msg/critic_score__type_support.cpp.o[0m
+[6.081s] [ 21%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/dwb_msgs/msg/local_plan_evaluation__type_support.cpp.o[0m
+[6.089s] [ 22%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/dwb_msgs/msg/trajectory2_d__type_support.cpp.o[0m
+[6.106s] [ 23%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/dwb_msgs/srv/debug_local_plan__type_support.cpp.o[0m
+[6.107s] [ 25%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/dwb_msgs/srv/generate_trajectory__type_support.cpp.o[0m
+[6.121s] [ 26%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/dwb_msgs/msg/trajectory_score__type_support.cpp.o[0m
+[6.123s] [ 27%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/dwb_msgs/srv/get_critic_score__type_support.cpp.o[0m
+[6.124s] [ 28%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/dwb_msgs/srv/generate_twists__type_support.cpp.o[0m
+[6.145s] [ 29%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/dwb_msgs/srv/score_trajectory__type_support.cpp.o[0m
+[6.204s] [ 30%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/dwb_msgs/msg/detail/critic_score__type_support.cpp.o[0m
+[6.207s] [ 31%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/dwb_msgs/msg/detail/local_plan_evaluation__type_support.cpp.o[0m
+[6.218s] [ 32%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/dwb_msgs/msg/detail/trajectory2_d__type_support.cpp.o[0m
+[6.617s] [ 33%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/dwb_msgs/msg/detail/trajectory_score__type_support.cpp.o[0m
+[6.706s] [ 34%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/dwb_msgs/srv/detail/debug_local_plan__type_support.cpp.o[0m
+[6.752s] [ 35%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/dwb_msgs/srv/detail/generate_trajectory__type_support.cpp.o[0m
+[6.798s] [ 36%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/dwb_msgs/srv/detail/generate_twists__type_support.cpp.o[0m
+[6.801s] [ 37%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/dwb_msgs/srv/detail/get_critic_score__type_support.cpp.o[0m
+[6.815s] [ 38%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/dwb_msgs/msg/detail/dds_fastrtps/critic_score__type_support.cpp.o[0m
+[6.876s] [ 39%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/dwb_msgs/srv/detail/score_trajectory__type_support.cpp.o[0m
+[6.966s] [ 40%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/dwb_msgs/msg/detail/dds_fastrtps/local_plan_evaluation__type_support.cpp.o[0m
+[7.016s] [ 41%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/dwb_msgs/msg/detail/dds_fastrtps/trajectory2_d__type_support.cpp.o[0m
+[7.024s] [ 42%] [32m[1mLinking CXX shared library libdwb_msgs__rosidl_typesupport_cpp.so[0m
+[7.057s] [ 43%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/dwb_msgs/msg/critic_score__type_support.cpp.o[0m
+[7.186s] [ 44%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/dwb_msgs/msg/trajectory2_d__type_support.cpp.o[0m
+[7.186s] [ 45%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/dwb_msgs/msg/local_plan_evaluation__type_support.cpp.o[0m
+[7.200s] [ 45%] Built target dwb_msgs__rosidl_typesupport_cpp
+[7.266s] [ 46%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/dwb_msgs/msg/detail/dds_fastrtps/trajectory_score__type_support.cpp.o[0m
+[7.303s] [ 47%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/dwb_msgs/msg/trajectory_score__type_support.cpp.o[0m
+[7.307s] [ 48%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/dwb_msgs/srv/detail/dds_fastrtps/debug_local_plan__type_support.cpp.o[0m
+[7.386s] [ 50%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/dwb_msgs/srv/debug_local_plan__type_support.cpp.o[0m
+[7.487s] [ 51%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/dwb_msgs/srv/generate_trajectory__type_support.cpp.o[0m
+[7.509s] [ 52%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/dwb_msgs/msg/detail/critic_score__type_support_c.cpp.o[0m
+[7.532s] [ 53%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/dwb_msgs/msg/detail/local_plan_evaluation__type_support_c.cpp.o[0m
+[7.596s] [ 54%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/dwb_msgs/srv/generate_twists__type_support.cpp.o[0m
+[7.677s] [ 55%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/dwb_msgs/msg/detail/critic_score__type_support.c.o[0m
+[7.716s] [ 56%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/dwb_msgs/msg/detail/trajectory2_d__type_support_c.cpp.o[0m
+[7.748s] [ 57%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/dwb_msgs/srv/get_critic_score__type_support.cpp.o[0m
+[7.769s] [ 58%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/dwb_msgs/msg/detail/local_plan_evaluation__type_support.c.o[0m
+[7.833s] [ 59%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/dwb_msgs/srv/score_trajectory__type_support.cpp.o[0m
+[7.893s] [ 60%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/dwb_msgs/msg/detail/trajectory_score__type_support_c.cpp.o[0m
+[7.917s] [ 61%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/dwb_msgs/msg/detail/trajectory2_d__type_support.c.o[0m
+[7.980s] [ 62%] [32m[1mLinking CXX shared library libdwb_msgs__rosidl_typesupport_c.so[0m
+[8.032s] [ 63%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/dwb_msgs/srv/detail/dds_fastrtps/generate_trajectory__type_support.cpp.o[0m
+[8.060s] [ 64%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/dwb_msgs/srv/detail/debug_local_plan__type_support_c.cpp.o[0m
+[8.078s] [ 65%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/dwb_msgs/msg/detail/trajectory_score__type_support.c.o[0m
+[8.120s] [ 66%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/dwb_msgs/srv/detail/generate_trajectory__type_support_c.cpp.o[0m
+[8.168s] [ 67%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/dwb_msgs/srv/detail/dds_fastrtps/generate_twists__type_support.cpp.o[0m
+[8.177s] [ 68%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/dwb_msgs/srv/detail/dds_fastrtps/get_critic_score__type_support.cpp.o[0m
+[8.191s] [ 68%] Built target dwb_msgs__rosidl_typesupport_c
+[8.224s] [ 69%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/dwb_msgs/srv/detail/dds_fastrtps/score_trajectory__type_support.cpp.o[0m
+[8.239s] [ 70%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/dwb_msgs/srv/detail/debug_local_plan__type_support.c.o[0m
+[8.395s] [ 71%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/dwb_msgs/srv/detail/generate_trajectory__type_support.c.o[0m
+[8.502s] [ 72%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/dwb_msgs/srv/detail/generate_twists__type_support_c.cpp.o[0m
+[8.530s] [ 73%] [32m[1mLinking CXX shared library libdwb_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[8.565s] [ 75%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/dwb_msgs/srv/detail/get_critic_score__type_support_c.cpp.o[0m
+[8.571s] [ 76%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/dwb_msgs/srv/detail/generate_twists__type_support.c.o[0m
+[8.650s] [ 77%] [32mBuilding CXX object CMakeFiles/dwb_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/dwb_msgs/srv/detail/score_trajectory__type_support_c.cpp.o[0m
+[8.731s] [ 78%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/dwb_msgs/srv/detail/get_critic_score__type_support.c.o[0m
+[8.803s] [ 79%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/dwb_msgs/srv/detail/score_trajectory__type_support.c.o[0m
+[8.948s] [ 80%] [32m[1mLinking C shared library libdwb_msgs__rosidl_typesupport_introspection_c.so[0m
+[8.975s] [ 80%] Built target dwb_msgs__rosidl_typesupport_introspection_cpp
+[9.076s] [ 80%] Built target dwb_msgs__rosidl_typesupport_introspection_c
+[9.504s] [ 81%] [32m[1mLinking CXX shared library libdwb_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[9.629s] [ 81%] Built target dwb_msgs__rosidl_typesupport_fastrtps_c
+[9.695s] [ 82%] [32m[1mLinking CXX shared library libdwb_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[9.872s] [ 82%] Built target dwb_msgs__rosidl_typesupport_fastrtps_cpp
+[9.922s] [ 82%] Built target dwb_msgs
+[9.988s] [ 83%] [34m[1mGenerating Python code for ROS interfaces[0m
+[13.499s] [ 83%] Built target dwb_msgs__py
+[13.556s] [ 84%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_generator_py.dir/rosidl_generator_py/dwb_msgs/msg/_critic_score_s.c.o[0m
+[13.558s] [ 85%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_generator_py.dir/rosidl_generator_py/dwb_msgs/msg/_trajectory2_d_s.c.o[0m
+[13.562s] [ 86%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_generator_py.dir/rosidl_generator_py/dwb_msgs/msg/_local_plan_evaluation_s.c.o[0m
+[13.563s] [ 88%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_generator_py.dir/rosidl_generator_py/dwb_msgs/srv/_debug_local_plan_s.c.o[0m
+[13.564s] [ 87%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_generator_py.dir/rosidl_generator_py/dwb_msgs/msg/_trajectory_score_s.c.o[0m
+[13.568s] [ 90%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_generator_py.dir/rosidl_generator_py/dwb_msgs/srv/_generate_trajectory_s.c.o[0m
+[13.568s] [ 90%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_generator_py.dir/rosidl_generator_py/dwb_msgs/srv/_generate_twists_s.c.o[0m
+[13.569s] [ 91%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_generator_py.dir/rosidl_generator_py/dwb_msgs/srv/_get_critic_score_s.c.o[0m
+[13.572s] [ 92%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_generator_py.dir/rosidl_generator_py/dwb_msgs/srv/_score_trajectory_s.c.o[0m
+[13.879s] [ 93%] [32m[1mLinking C shared library rosidl_generator_py/dwb_msgs/libdwb_msgs__rosidl_generator_py.so[0m
+[14.010s] [ 93%] Built target dwb_msgs__rosidl_generator_py
+[14.073s] [ 94%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/dwb_msgs/_dwb_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[14.078s] [ 95%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/dwb_msgs/_dwb_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[14.084s] [ 96%] [32mBuilding C object CMakeFiles/dwb_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/dwb_msgs/_dwb_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[14.483s] [ 97%] [32m[1mLinking C shared library rosidl_generator_py/dwb_msgs/dwb_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[14.483s] [ 98%] [32m[1mLinking C shared library rosidl_generator_py/dwb_msgs/dwb_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[14.486s] [100%] [32m[1mLinking C shared library rosidl_generator_py/dwb_msgs/dwb_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[14.614s] [100%] Built target dwb_msgs__rosidl_typesupport_fastrtps_c__pyext
+[14.614s] [100%] Built target dwb_msgs__rosidl_typesupport_c__pyext
+[14.658s] [100%] Built target dwb_msgs__rosidl_typesupport_introspection_c__pyext
+[14.721s] Invoked command in '/home/zaq/code/Auto_Car/ws_livox/build/dwb_msgs' returned '0': AMENT_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/nav_2d_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/nav_2d_msgs:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/nav_2d_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/nav_2d_msgs/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/zaq/code/Auto_Car/ws_livox/build/dwb_msgs -- -j16 -l16
+[14.722s] Invoking command in '/home/zaq/code/Auto_Car/ws_livox/build/dwb_msgs': AMENT_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/nav_2d_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/nav_2d_msgs:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/nav_2d_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/nav_2d_msgs/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/zaq/code/Auto_Car/ws_livox/build/dwb_msgs
+[14.741s] -- Install configuration: ""
+[14.741s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/ament_index/resource_index/rosidl_interfaces/dwb_msgs
+[14.742s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs
+[14.742s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg
+[14.742s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/trajectory2_d.h
+[14.742s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/trajectory_score.h
+[14.743s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/rosidl_generator_c__visibility_control.h
+[14.743s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail
+[14.743s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/critic_score__functions.h
+[14.744s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/critic_score__struct.h
+[14.744s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory_score__struct.h
+[14.744s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory_score__functions.h
+[14.749s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/local_plan_evaluation__type_support.h
+[14.749s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/critic_score__functions.c
+[14.749s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory_score__functions.c
+[14.749s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory2_d__type_support.h
+[14.750s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory2_d__functions.h
+[14.750s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory2_d__struct.h
+[14.750s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory2_d__functions.c
+[14.750s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/critic_score__type_support.h
+[14.750s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/local_plan_evaluation__functions.c
+[14.750s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory_score__type_support.h
+[14.750s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/local_plan_evaluation__functions.h
+[14.750s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/local_plan_evaluation__struct.h
+[14.751s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/critic_score.h
+[14.751s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/local_plan_evaluation.h
+[14.751s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv
+[14.751s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/get_critic_score.h
+[14.751s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/generate_trajectory.h
+[14.751s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/debug_local_plan.h
+[14.751s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/generate_twists.h
+[14.752s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail
+[14.752s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/get_critic_score__functions.c
+[14.752s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_trajectory__functions.c
+[14.752s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/score_trajectory__functions.c
+[14.752s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/score_trajectory__struct.h
+[14.753s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_twists__struct.h
+[14.753s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/debug_local_plan__struct.h
+[14.753s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/get_critic_score__type_support.h
+[14.753s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_twists__functions.c
+[14.753s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/get_critic_score__functions.h
+[14.753s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/score_trajectory__functions.h
+[14.753s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_trajectory__struct.h
+[14.754s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_twists__functions.h
+[14.754s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/get_critic_score__struct.h
+[14.756s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/debug_local_plan__functions.h
+[14.756s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_trajectory__type_support.h
+[14.756s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/debug_local_plan__type_support.h
+[14.756s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_twists__type_support.h
+[14.757s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/debug_local_plan__functions.c
+[14.757s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_trajectory__functions.h
+[14.757s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/score_trajectory__type_support.h
+[14.757s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/score_trajectory.h
+[14.758s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/environment/library_path.sh
+[14.758s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/environment/library_path.dsv
+[14.758s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/libdwb_msgs__rosidl_generator_c.so
+[14.759s] -- Set runtime path of "/home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/libdwb_msgs__rosidl_generator_c.so" to ""
+[14.762s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs
+[14.765s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg
+[14.765s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[14.765s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail
+[14.765s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/local_plan_evaluation__rosidl_typesupport_fastrtps_c.h
+[14.765s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory_score__rosidl_typesupport_fastrtps_c.h
+[14.765s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/critic_score__rosidl_typesupport_fastrtps_c.h
+[14.765s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory2_d__rosidl_typesupport_fastrtps_c.h
+[14.767s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv
+[14.767s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail
+[14.767s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/debug_local_plan__rosidl_typesupport_fastrtps_c.h
+[14.769s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_trajectory__rosidl_typesupport_fastrtps_c.h
+[14.769s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/score_trajectory__rosidl_typesupport_fastrtps_c.h
+[14.769s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/get_critic_score__rosidl_typesupport_fastrtps_c.h
+[14.769s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_twists__rosidl_typesupport_fastrtps_c.h
+[14.769s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/libdwb_msgs__rosidl_typesupport_fastrtps_c.so
+[14.769s] -- Set runtime path of "/home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/libdwb_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[14.769s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs
+[14.769s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg
+[14.769s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/critic_score.hpp
+[14.769s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/trajectory_score.hpp
+[14.770s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/trajectory2_d.hpp
+[14.770s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[14.770s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail
+[14.770s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/local_plan_evaluation__builder.hpp
+[14.770s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/critic_score__type_support.hpp
+[14.770s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/critic_score__traits.hpp
+[14.770s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory_score__traits.hpp
+[14.770s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory2_d__type_support.hpp
+[14.770s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory2_d__struct.hpp
+[14.770s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory_score__struct.hpp
+[14.771s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/local_plan_evaluation__type_support.hpp
+[14.771s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/critic_score__builder.hpp
+[14.777s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory_score__builder.hpp
+[14.777s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/critic_score__struct.hpp
+[14.777s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory_score__type_support.hpp
+[14.778s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory2_d__builder.hpp
+[14.778s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/local_plan_evaluation__struct.hpp
+[14.778s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/local_plan_evaluation__traits.hpp
+[14.778s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory2_d__traits.hpp
+[14.778s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/local_plan_evaluation.hpp
+[14.778s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv
+[14.778s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/debug_local_plan.hpp
+[14.778s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/get_critic_score.hpp
+[14.778s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/score_trajectory.hpp
+[14.778s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/generate_twists.hpp
+[14.778s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/generate_trajectory.hpp
+[14.778s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail
+[14.778s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/score_trajectory__type_support.hpp
+[14.778s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/get_critic_score__traits.hpp
+[14.783s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/get_critic_score__struct.hpp
+[14.783s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_trajectory__traits.hpp
+[14.783s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_twists__type_support.hpp
+[14.783s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/score_trajectory__struct.hpp
+[14.783s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_trajectory__builder.hpp
+[14.783s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/debug_local_plan__builder.hpp
+[14.785s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/debug_local_plan__type_support.hpp
+[14.785s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/get_critic_score__type_support.hpp
+[14.785s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/debug_local_plan__struct.hpp
+[14.785s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/debug_local_plan__traits.hpp
+[14.786s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/score_trajectory__traits.hpp
+[14.786s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_trajectory__type_support.hpp
+[14.786s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_trajectory__struct.hpp
+[14.786s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_twists__traits.hpp
+[14.787s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/score_trajectory__builder.hpp
+[14.787s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/get_critic_score__builder.hpp
+[14.787s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_twists__struct.hpp
+[14.797s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_twists__builder.hpp
+[14.797s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs
+[14.797s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg
+[14.797s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[14.797s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail
+[14.797s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory2_d__rosidl_typesupport_fastrtps_cpp.hpp
+[14.797s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/dds_fastrtps
+[14.797s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory_score__rosidl_typesupport_fastrtps_cpp.hpp
+[14.798s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/critic_score__rosidl_typesupport_fastrtps_cpp.hpp
+[14.798s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/local_plan_evaluation__rosidl_typesupport_fastrtps_cpp.hpp
+[14.798s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv
+[14.798s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail
+[14.798s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_trajectory__rosidl_typesupport_fastrtps_cpp.hpp
+[14.798s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_twists__rosidl_typesupport_fastrtps_cpp.hpp
+[14.798s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/get_critic_score__rosidl_typesupport_fastrtps_cpp.hpp
+[14.798s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/dds_fastrtps
+[14.798s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/score_trajectory__rosidl_typesupport_fastrtps_cpp.hpp
+[14.798s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/debug_local_plan__rosidl_typesupport_fastrtps_cpp.hpp
+[14.798s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/libdwb_msgs__rosidl_typesupport_fastrtps_cpp.so
+[14.798s] -- Set runtime path of "/home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/libdwb_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[14.798s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs
+[14.798s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg
+[14.798s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[14.802s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail
+[14.802s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/critic_score__rosidl_typesupport_introspection_c.h
+[14.802s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory_score__type_support.c
+[14.802s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/local_plan_evaluation__type_support.c
+[14.802s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory_score__rosidl_typesupport_introspection_c.h
+[14.802s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory2_d__type_support.c
+[14.802s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/critic_score__type_support.c
+[14.802s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/local_plan_evaluation__rosidl_typesupport_introspection_c.h
+[14.802s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory2_d__rosidl_typesupport_introspection_c.h
+[14.803s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv
+[14.803s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail
+[14.803s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/debug_local_plan__rosidl_typesupport_introspection_c.h
+[14.803s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_twists__rosidl_typesupport_introspection_c.h
+[14.803s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_trajectory__rosidl_typesupport_introspection_c.h
+[14.803s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/score_trajectory__rosidl_typesupport_introspection_c.h
+[14.806s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/get_critic_score__type_support.c
+[14.806s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_twists__type_support.c
+[14.806s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/get_critic_score__rosidl_typesupport_introspection_c.h
+[14.806s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/debug_local_plan__type_support.c
+[14.806s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_trajectory__type_support.c
+[14.806s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/score_trajectory__type_support.c
+[14.806s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/libdwb_msgs__rosidl_typesupport_introspection_c.so
+[14.807s] -- Set runtime path of "/home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/libdwb_msgs__rosidl_typesupport_introspection_c.so" to ""
+[14.807s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/libdwb_msgs__rosidl_typesupport_c.so
+[14.807s] -- Set runtime path of "/home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/libdwb_msgs__rosidl_typesupport_c.so" to ""
+[14.807s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs
+[14.807s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg
+[14.807s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail
+[14.807s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory2_d__type_support.cpp
+[14.814s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/critic_score__rosidl_typesupport_introspection_cpp.hpp
+[14.814s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory_score__rosidl_typesupport_introspection_cpp.hpp
+[14.814s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/local_plan_evaluation__rosidl_typesupport_introspection_cpp.hpp
+[14.814s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory_score__type_support.cpp
+[14.814s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/trajectory2_d__rosidl_typesupport_introspection_cpp.hpp
+[14.814s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/local_plan_evaluation__type_support.cpp
+[14.814s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/msg/detail/critic_score__type_support.cpp
+[14.815s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv
+[14.815s] -- Up-to-date: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail
+[14.815s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/score_trajectory__type_support.cpp
+[14.815s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/get_critic_score__type_support.cpp
+[14.818s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/score_trajectory__rosidl_typesupport_introspection_cpp.hpp
+[14.818s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_trajectory__type_support.cpp
+[14.818s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/get_critic_score__rosidl_typesupport_introspection_cpp.hpp
+[14.818s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_twists__rosidl_typesupport_introspection_cpp.hpp
+[14.822s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/debug_local_plan__rosidl_typesupport_introspection_cpp.hpp
+[14.822s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_twists__type_support.cpp
+[14.822s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/generate_trajectory__rosidl_typesupport_introspection_cpp.hpp
+[14.822s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/include/dwb_msgs/dwb_msgs/srv/detail/debug_local_plan__type_support.cpp
+[14.822s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/libdwb_msgs__rosidl_typesupport_introspection_cpp.so
+[14.822s] -- Set runtime path of "/home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/libdwb_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[14.822s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/libdwb_msgs__rosidl_typesupport_cpp.so
+[14.822s] -- Set runtime path of "/home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/libdwb_msgs__rosidl_typesupport_cpp.so" to ""
+[14.822s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/environment/pythonpath.sh
+[14.823s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/environment/pythonpath.dsv
+[14.823s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/python3.10/site-packages/dwb_msgs-1.1.20-py3.10.egg-info
+[14.823s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/python3.10/site-packages/dwb_msgs-1.1.20-py3.10.egg-info/SOURCES.txt
+[14.823s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/python3.10/site-packages/dwb_msgs-1.1.20-py3.10.egg-info/dependency_links.txt
+[14.827s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/python3.10/site-packages/dwb_msgs-1.1.20-py3.10.egg-info/top_level.txt
+[14.830s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/python3.10/site-packages/dwb_msgs-1.1.20-py3.10.egg-info/PKG-INFO
+[14.830s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/python3.10/site-packages/dwb_msgs
+[14.830s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/python3.10/site-packages/dwb_msgs/__init__.py
+[14.830s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/python3.10/site-packages/dwb_msgs/dwb_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[14.830s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/python3.10/site-packages/dwb_msgs/msg
+[14.830s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/python3.10/site-packages/dwb_msgs/msg/__init__.py
+[14.830s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/python3.10/site-packages/dwb_msgs/msg/_trajectory2_d.py
+[14.830s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/python3.10/site-packages/dwb_msgs/msg/_critic_score_s.c
+[14.830s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/python3.10/site-packages/dwb_msgs/msg/_local_plan_evaluation.py
+[14.830s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/python3.10/site-packages/dwb_msgs/msg/_trajectory_score_s.c
+[14.830s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/python3.10/site-packages/dwb_msgs/msg/_critic_score.py
+[14.831s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/python3.10/site-packages/dwb_msgs/msg/_local_plan_evaluation_s.c
+[14.831s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/python3.10/site-packages/dwb_msgs/msg/_trajectory2_d_s.c
+[14.831s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/python3.10/site-packages/dwb_msgs/msg/_trajectory_score.py
+[14.831s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/python3.10/site-packages/dwb_msgs/dwb_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[14.831s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/python3.10/site-packages/dwb_msgs/_dwb_msgs_s.ep.rosidl_typesupport_c.c
+[14.831s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/python3.10/site-packages/dwb_msgs/_dwb_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[14.831s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/python3.10/site-packages/dwb_msgs/srv
+[14.831s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/python3.10/site-packages/dwb_msgs/srv/__init__.py
+[14.832s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/python3.10/site-packages/dwb_msgs/srv/_get_critic_score.py
+[14.832s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/python3.10/site-packages/dwb_msgs/srv/_generate_twists.py
+[14.832s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/python3.10/site-packages/dwb_msgs/srv/_score_trajectory.py
+[14.832s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/python3.10/site-packages/dwb_msgs/srv/_debug_local_plan_s.c
+[14.833s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/python3.10/site-packages/dwb_msgs/srv/_get_critic_score_s.c
+[14.833s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/python3.10/site-packages/dwb_msgs/srv/_generate_trajectory.py
+[14.833s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/python3.10/site-packages/dwb_msgs/srv/_generate_trajectory_s.c
+[14.833s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/python3.10/site-packages/dwb_msgs/srv/_generate_twists_s.c
+[14.833s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/python3.10/site-packages/dwb_msgs/srv/_score_trajectory_s.c
+[14.833s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/python3.10/site-packages/dwb_msgs/srv/_debug_local_plan.py
+[14.834s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/python3.10/site-packages/dwb_msgs/_dwb_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[14.834s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/python3.10/site-packages/dwb_msgs/libdwb_msgs__rosidl_generator_py.so
+[14.834s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/python3.10/site-packages/dwb_msgs/dwb_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[14.942s] Listing '/home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/python3.10/site-packages/dwb_msgs'...
+[14.943s] Compiling '/home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/python3.10/site-packages/dwb_msgs/__init__.py'...
+[14.943s] Listing '/home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/python3.10/site-packages/dwb_msgs/msg'...
+[14.943s] Compiling '/home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/python3.10/site-packages/dwb_msgs/msg/__init__.py'...
+[14.943s] Compiling '/home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/python3.10/site-packages/dwb_msgs/msg/_critic_score.py'...
+[14.943s] Compiling '/home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/python3.10/site-packages/dwb_msgs/msg/_local_plan_evaluation.py'...
+[14.943s] Compiling '/home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/python3.10/site-packages/dwb_msgs/msg/_trajectory2_d.py'...
+[14.943s] Compiling '/home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/python3.10/site-packages/dwb_msgs/msg/_trajectory_score.py'...
+[14.943s] Listing '/home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/python3.10/site-packages/dwb_msgs/srv'...
+[14.943s] Compiling '/home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/python3.10/site-packages/dwb_msgs/srv/__init__.py'...
+[14.943s] Compiling '/home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/python3.10/site-packages/dwb_msgs/srv/_debug_local_plan.py'...
+[14.943s] Compiling '/home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/python3.10/site-packages/dwb_msgs/srv/_generate_trajectory.py'...
+[14.943s] Compiling '/home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/python3.10/site-packages/dwb_msgs/srv/_generate_twists.py'...
+[14.943s] Compiling '/home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/python3.10/site-packages/dwb_msgs/srv/_get_critic_score.py'...
+[14.943s] Compiling '/home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/python3.10/site-packages/dwb_msgs/srv/_score_trajectory.py'...
+[14.952s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/python3.10/site-packages/dwb_msgs/dwb_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[14.953s] -- Set runtime path of "/home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/python3.10/site-packages/dwb_msgs/dwb_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[14.954s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/python3.10/site-packages/dwb_msgs/dwb_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[14.955s] -- Set runtime path of "/home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/python3.10/site-packages/dwb_msgs/dwb_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[14.956s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/python3.10/site-packages/dwb_msgs/dwb_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[14.956s] -- Set runtime path of "/home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/python3.10/site-packages/dwb_msgs/dwb_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[14.956s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/libdwb_msgs__rosidl_generator_py.so
+[14.957s] -- Set runtime path of "/home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/lib/libdwb_msgs__rosidl_generator_py.so" to ""
+[14.958s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/ament_index/resource_index/rust_packages/dwb_msgs
+[14.958s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/rust
+[14.958s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/rust/Cargo.toml
+[14.959s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/rust/src
+[14.959s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/rust/src/msg.rs
+[14.960s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/rust/src/msg
+[14.960s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/rust/src/msg/rmw.rs
+[14.960s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/rust/src/srv.rs
+[14.960s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/rust/src/lib.rs
+[14.961s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/rust/src/srv
+[14.961s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/rust/src/srv/rmw.rs
+[14.961s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/rust/build.rs
+[14.962s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/msg/CriticScore.idl
+[14.962s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/msg/LocalPlanEvaluation.idl
+[14.963s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/msg/Trajectory2D.idl
+[14.963s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/msg/TrajectoryScore.idl
+[14.963s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/srv/DebugLocalPlan.idl
+[14.964s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/srv/GenerateTrajectory.idl
+[14.964s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/srv/GenerateTwists.idl
+[14.965s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/srv/GetCriticScore.idl
+[14.965s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/srv/ScoreTrajectory.idl
+[14.965s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/msg/CriticScore.msg
+[14.966s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/msg/LocalPlanEvaluation.msg
+[14.966s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/msg/Trajectory2D.msg
+[14.967s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/msg/TrajectoryScore.msg
+[14.967s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/srv/DebugLocalPlan.srv
+[14.968s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/srv/DebugLocalPlan_Request.msg
+[14.968s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/srv/DebugLocalPlan_Response.msg
+[14.968s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/srv/GenerateTrajectory.srv
+[14.969s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/srv/GenerateTrajectory_Request.msg
+[14.969s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/srv/GenerateTrajectory_Response.msg
+[14.970s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/srv/GenerateTwists.srv
+[14.970s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/srv/GenerateTwists_Request.msg
+[14.970s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/srv/GenerateTwists_Response.msg
+[14.970s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/srv/GetCriticScore.srv
+[14.971s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/srv/GetCriticScore_Request.msg
+[14.971s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/srv/GetCriticScore_Response.msg
+[14.972s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/srv/ScoreTrajectory.srv
+[14.972s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/srv/ScoreTrajectory_Request.msg
+[14.973s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/srv/ScoreTrajectory_Response.msg
+[14.973s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/ament_index/resource_index/package_run_dependencies/dwb_msgs
+[14.973s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/ament_index/resource_index/parent_prefix_path/dwb_msgs
+[14.974s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/environment/ament_prefix_path.sh
+[14.974s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/environment/ament_prefix_path.dsv
+[14.975s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/environment/path.sh
+[14.975s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/environment/path.dsv
+[14.975s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/local_setup.bash
+[14.976s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/local_setup.sh
+[14.976s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/local_setup.zsh
+[14.977s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/local_setup.dsv
+[14.977s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/package.dsv
+[14.977s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/ament_index/resource_index/packages/dwb_msgs
+[14.978s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/cmake/export_dwb_msgs__rosidl_generator_cExport.cmake
+[14.978s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/cmake/export_dwb_msgs__rosidl_generator_cExport-noconfig.cmake
+[14.978s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/cmake/export_dwb_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[14.979s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/cmake/export_dwb_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[14.980s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/cmake/export_dwb_msgs__rosidl_generator_cppExport.cmake
+[14.980s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/cmake/export_dwb_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[14.980s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/cmake/export_dwb_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[14.980s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/cmake/dwb_msgs__rosidl_typesupport_introspection_cExport.cmake
+[14.981s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/cmake/dwb_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[14.982s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/cmake/dwb_msgs__rosidl_typesupport_cExport.cmake
+[14.982s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/cmake/dwb_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[14.982s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/cmake/dwb_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[14.985s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/cmake/dwb_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[14.985s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/cmake/dwb_msgs__rosidl_typesupport_cppExport.cmake
+[14.985s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/cmake/dwb_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[14.986s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/cmake/export_dwb_msgs__rosidl_generator_pyExport.cmake
+[14.986s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/cmake/export_dwb_msgs__rosidl_generator_pyExport-noconfig.cmake
+[14.986s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/cmake/rosidl_cmake-extras.cmake
+[14.987s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[14.988s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[14.988s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[14.988s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[14.989s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[14.989s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[14.989s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/cmake/dwb_msgsConfig.cmake
+[14.990s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/cmake/dwb_msgsConfig-version.cmake
+[14.993s] -- Installing: /home/zaq/code/Auto_Car/ws_livox/install/dwb_msgs/share/dwb_msgs/package.xml
+[15.000s] Invoked command in '/home/zaq/code/Auto_Car/ws_livox/build/dwb_msgs' returned '0': AMENT_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/nav_2d_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/zaq/code/Auto_Car/ws_livox/install/nav_2d_msgs:/home/user/ros2_ws/install/custom_nav2_planner:/home/user/ros2_ws/install/create_plan_msgs:/home/user/ros2_ws/install/andino_gz:/opt/ros/humble LD_LIBRARY_PATH=/home/zaq/code/Auto_Car/ws_livox/install/nav_2d_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/install/nav_2d_msgs/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/zaq/code/Auto_Car/ws_livox/build/dwb_msgs

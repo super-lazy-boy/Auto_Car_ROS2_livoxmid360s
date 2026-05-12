@@ -1,0 +1,4 @@
+Invoking command in '/home/zaq/code/Auto_Car/ws_livox/build/pcd2grid': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zaq/code/Auto_Car/ws_livox/build/pcd2grid -- -j16 -l16
+Invoked command in '/home/zaq/code/Auto_Car/ws_livox/build/pcd2grid' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/zaq/code/Auto_Car/ws_livox/build/pcd2grid -- -j16 -l16
+Invoking command in '/home/zaq/code/Auto_Car/ws_livox/build/pcd2grid': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/zaq/code/Auto_Car/ws_livox/build/pcd2grid
+Invoked command in '/home/zaq/code/Auto_Car/ws_livox/build/pcd2grid' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/zaq/code/Auto_Car/ws_livox/build/pcd2grid

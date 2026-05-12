@@ -18,3 +18,9 @@ ros2 launch pcd2grid run_conversion.launch.py(图片的路径在launch代码中�
 source install/setup.bash
 ros2 run nav2_map_server map_saver_cli -t /map -f ~/code/Auto_Car/ws_livox/src/pcd2grid/maps/underground/map_2d
 安装 Nav2 核心包：sudo apt install ros-humble-navigation2 ros-humble-nav2-bringup ros-humble-nav2-simple-commander
+ros launch customer_planner planner.launch.py
+ros2 service call /astar_planner_node/get_plan nav_msgs/srv/GetPlan "{
+  start: {header: {frame_id: 'map'}, pose: {position: {x: 0.0, y: 0.0, z: 0.0}}},
+  goal: {header: {frame_id: 'map'}, pose: {position: {x: 20.0, y: 20.0, z: 0.0}}},
+  tolerance: 0.1
+}"

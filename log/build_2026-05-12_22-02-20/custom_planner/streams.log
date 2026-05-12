@@ -1,0 +1,25 @@
+[0.615s] Invoking command in '/home/zaq/code/Auto_Car/ws_livox/src/custom_planner': PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/build/custom_planner/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/zaq/code/Auto_Car/ws_livox/install/custom_planner/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/custom_planner build --build-base /home/zaq/code/Auto_Car/ws_livox/build/custom_planner/build install --record /home/zaq/code/Auto_Car/ws_livox/build/custom_planner/install.log --single-version-externally-managed install_data
+[0.762s] running egg_info
+[0.762s] writing ../../build/custom_planner/custom_planner.egg-info/PKG-INFO
+[0.762s] writing dependency_links to ../../build/custom_planner/custom_planner.egg-info/dependency_links.txt
+[0.762s] writing entry points to ../../build/custom_planner/custom_planner.egg-info/entry_points.txt
+[0.762s] writing requirements to ../../build/custom_planner/custom_planner.egg-info/requires.txt
+[0.762s] writing top-level names to ../../build/custom_planner/custom_planner.egg-info/top_level.txt
+[0.763s] reading manifest file '../../build/custom_planner/custom_planner.egg-info/SOURCES.txt'
+[0.764s] writing manifest file '../../build/custom_planner/custom_planner.egg-info/SOURCES.txt'
+[0.764s] running build
+[0.764s] running build_py
+[0.764s] copying custom_planner/astar_node.py -> /home/zaq/code/Auto_Car/ws_livox/build/custom_planner/build/lib/custom_planner
+[0.764s] running install
+[0.764s] running install_lib
+[0.764s] copying /home/zaq/code/Auto_Car/ws_livox/build/custom_planner/build/lib/custom_planner/astar_node.py -> /home/zaq/code/Auto_Car/ws_livox/install/custom_planner/lib/python3.10/site-packages/custom_planner
+[0.765s] byte-compiling /home/zaq/code/Auto_Car/ws_livox/install/custom_planner/lib/python3.10/site-packages/custom_planner/astar_node.py to astar_node.cpython-310.pyc
+[0.766s] running install_data
+[0.766s] running install_egg_info
+[0.767s] removing '/home/zaq/code/Auto_Car/ws_livox/install/custom_planner/lib/python3.10/site-packages/custom_planner-0.0.0-py3.10.egg-info' (and everything under it)
+[0.768s] Copying ../../build/custom_planner/custom_planner.egg-info to /home/zaq/code/Auto_Car/ws_livox/install/custom_planner/lib/python3.10/site-packages/custom_planner-0.0.0-py3.10.egg-info
+[0.768s] running install_scripts
+[0.782s] Installing astar_node script to /home/zaq/code/Auto_Car/ws_livox/install/custom_planner/lib/custom_planner
+[0.783s] Installing local_navigator_node script to /home/zaq/code/Auto_Car/ws_livox/install/custom_planner/lib/custom_planner
+[0.783s] writing list of installed files to '/home/zaq/code/Auto_Car/ws_livox/build/custom_planner/install.log'
+[0.805s] Invoked command in '/home/zaq/code/Auto_Car/ws_livox/src/custom_planner' returned '0': PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/build/custom_planner/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/zaq/code/Auto_Car/ws_livox/install/custom_planner/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/custom_planner build --build-base /home/zaq/code/Auto_Car/ws_livox/build/custom_planner/build install --record /home/zaq/code/Auto_Car/ws_livox/build/custom_planner/install.log --single-version-externally-managed install_data

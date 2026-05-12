@@ -1,0 +1,21 @@
+[0.656s] Invoking command in '/home/zaq/code/Auto_Car/ws_livox/src/fw_mid_ctrl': PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/build/fw_mid_ctrl/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/zaq/code/Auto_Car/ws_livox/install/fw_mid_ctrl/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/fw_mid_ctrl build --build-base /home/zaq/code/Auto_Car/ws_livox/build/fw_mid_ctrl/build install --record /home/zaq/code/Auto_Car/ws_livox/build/fw_mid_ctrl/install.log --single-version-externally-managed install_data
+[0.800s] running egg_info
+[0.800s] writing ../../build/fw_mid_ctrl/fw_mid_ctrl.egg-info/PKG-INFO
+[0.800s] writing dependency_links to ../../build/fw_mid_ctrl/fw_mid_ctrl.egg-info/dependency_links.txt
+[0.801s] writing entry points to ../../build/fw_mid_ctrl/fw_mid_ctrl.egg-info/entry_points.txt
+[0.801s] writing requirements to ../../build/fw_mid_ctrl/fw_mid_ctrl.egg-info/requires.txt
+[0.801s] writing top-level names to ../../build/fw_mid_ctrl/fw_mid_ctrl.egg-info/top_level.txt
+[0.802s] reading manifest file '../../build/fw_mid_ctrl/fw_mid_ctrl.egg-info/SOURCES.txt'
+[0.802s] writing manifest file '../../build/fw_mid_ctrl/fw_mid_ctrl.egg-info/SOURCES.txt'
+[0.802s] running build
+[0.802s] running build_py
+[0.803s] running install
+[0.803s] running install_lib
+[0.803s] running install_data
+[0.803s] running install_egg_info
+[0.805s] removing '/home/zaq/code/Auto_Car/ws_livox/install/fw_mid_ctrl/lib/python3.10/site-packages/fw_mid_ctrl-0.0.0-py3.10.egg-info' (and everything under it)
+[0.805s] Copying ../../build/fw_mid_ctrl/fw_mid_ctrl.egg-info to /home/zaq/code/Auto_Car/ws_livox/install/fw_mid_ctrl/lib/python3.10/site-packages/fw_mid_ctrl-0.0.0-py3.10.egg-info
+[0.805s] running install_scripts
+[0.819s] Installing can_driver_node script to /home/zaq/code/Auto_Car/ws_livox/install/fw_mid_ctrl/lib/fw_mid_ctrl
+[0.819s] writing list of installed files to '/home/zaq/code/Auto_Car/ws_livox/build/fw_mid_ctrl/install.log'
+[0.844s] Invoked command in '/home/zaq/code/Auto_Car/ws_livox/src/fw_mid_ctrl' returned '0': PYTHONPATH=/home/zaq/code/Auto_Car/ws_livox/build/fw_mid_ctrl/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/zaq/code/Auto_Car/ws_livox/install/fw_mid_ctrl/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/fw_mid_ctrl build --build-base /home/zaq/code/Auto_Car/ws_livox/build/fw_mid_ctrl/build install --record /home/zaq/code/Auto_Car/ws_livox/build/fw_mid_ctrl/install.log --single-version-externally-managed install_data

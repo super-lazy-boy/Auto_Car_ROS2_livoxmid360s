@@ -3,7 +3,8 @@ import rclpy
 from rclpy.node import Node
 from nav_msgs.msg import OccupancyGrid, Path
 from nav_msgs.srv import GetPlan
-from geometry_msgs.msg import PoseStamped
+from geometry_msgs.msg import PoseStamped, Point
+from visualization_msgs.msg import Marker, MarkerArray
 import yaml
 import cv2
 import numpy as np
@@ -15,165 +16,166 @@ class AStarPlanner(Node):
     def __init__(self):
         super().__init__('astar_planner_node')
         
-        # ================= 声明参数：考虑小车体积 =================
+        # ================= 参数声明 =================
         self.declare_parameter('map_yaml_path', '')
-        # 小车的外接圆半径 (例如：长0.6m宽0.4m的车，外接圆半径约0.36m)
-        self.declare_parameter('robot_radius_m', 0.35) 
-        # 额外的安全贴边距离
-        self.declare_parameter('safety_margin_m', 0.10)
+        self.declare_parameter('robot_length_m', 0.68) # 车长 [cite: 90, 513]
+        self.declare_parameter('robot_width_m', 0.55)  # 车宽 [cite: 90, 513]
+        # 密集区域聚合像素半径 (控制黑点多近会被连成一块)
+        self.declare_parameter('cluster_radius_px', 15) 
         
-        map_yaml_path = self.get_parameter('map_yaml_path').get_parameter_value().string_value
-        if not os.path.exists(map_yaml_path):
-            self.get_logger().error(f"找不到地图文件: {map_yaml_path}")
-            return
-            
-        # ================= 代价地图构建 =================
-        self.load_and_process_map(map_yaml_path)
-        
-        # ================= ROS 2 接口定义 =================
+        map_yaml_path = self.get_parameter('map_yaml_path').value
+        self.robot_l = self.get_parameter('robot_length_m').value
+        self.robot_w = self.get_parameter('robot_width_m').value
+        self.cluster_px = self.get_parameter('cluster_radius_px').value
+
+        # ================= 接口定义 =================
+        # 发布地图、成本地图、路径、禁止区域
         self.map_pub = self.create_publisher(OccupancyGrid, '~/map', 1)
-        self.costmap_pub = self.create_publisher(OccupancyGrid, '~/costmap', 1)
+        self.costmap_pub = self.create_publisher(OccupancyGrid, '~/costmap', 10)
         self.path_pub = self.create_publisher(Path, '~/visual_plan', 1)
+        self.zone_pub = self.create_publisher(MarkerArray, '~/forbidden_zones', 1)
         
+        # 服务：输入起点终点，输出路径
         self.plan_srv = self.create_service(GetPlan, '~/get_plan', self.plan_cb)
         
-        self.create_timer(2.0, self.publish_maps)
-        self.get_logger().info("考虑小车体积的 A* 规划器服务已启动！等待请求...")
+        # ================= 地图处理 =================
+        self.forbidden_rects = [] # 存储(min_x, min_y, max_x, max_y)世界坐标
+        self.load_and_process_map(map_yaml_path)
+        
+        # 创建一个定时器，每 2.0 秒执行一次 publish_visuals 函数，持续刷新可视化画面
+        self.create_timer(2.0, self.publish_visuals)
+        self.get_logger().info("高级 A* 规划服务已启动，密集区已锁定。")
 
     def load_and_process_map(self, yaml_path):
+        # 打开并读取 YAML 描述文件（包含地图分辨率、起点坐标等信息）
         with open(yaml_path, 'r') as f:
             map_data = yaml.safe_load(f)
-            
-        self.resolution = map_data['resolution']
-        self.origin = map_data['origin']
-        image_name = map_data['image']
-        
-        map_dir = os.path.dirname(yaml_path)
-        image_path = os.path.join(map_dir, image_name)
-        
-        img = cv2.imread(image_path, cv2.IMREAD_GRAYSCALE)
-        img = cv2.flip(img, 0) 
-        
-        self.width = img.shape[1]
-        self.height = img.shape[0]
-        
-        self.grid_map = np.zeros((self.height, self.width), dtype=np.uint8)
+        self.resolution = map_data['resolution'] # 地图分辨率
+        self.origin = map_data['origin'] # 地图左下角在真实世界中的坐标
+        img = cv2.flip(cv2.imread(os.path.join(os.path.dirname(yaml_path), map_data['image']), 0), 0)
+        self.height, self.width = img.shape
+
+        # 1. 基础栅格化
+        self.grid_map = np.zeros_like(img, dtype=np.uint8)
         self.grid_map[img < 128] = 100
-        self.grid_map[img >= 128] = 0   
         
-        # ================= 核心修改：基于小车体积计算膨胀 =================
-        robot_radius = self.get_parameter('robot_radius_m').get_parameter_value().double_value
-        safety_margin = self.get_parameter('safety_margin_m').get_parameter_value().double_value
+        # 2. 识别密集区域：膨胀+闭运算
+        kernel = cv2.getStructuringElement(cv2.MORPH_RECT, (self.cluster_px, self.cluster_px))
+        dilated = cv2.dilate(self.grid_map, kernel)
+        contours, _ = cv2.findContours(dilated, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
         
-        # 总膨胀距离 = 小车半径 + 安全距离
-        total_inflation_m = robot_radius + safety_margin
-        # 将物理距离转换为地图上的栅格数
-        inflation_cells = int(math.ceil(total_inflation_m / self.resolution))
+        for cnt in contours:
+            if cv2.contourArea(cnt) < 50: continue # 过滤极小噪点
+            x, y, w, h = cv2.boundingRect(cnt)
+            # 转换为世界坐标范围
+            wx_min, wy_min = self.grid_to_world(x, y)
+            wx_max, wy_max = self.grid_to_world(x + w, y + h)
+            self.forbidden_rects.append((min(wx_min, wx_max), min(wy_min, wy_max), 
+                                        max(wx_min, wx_max), max(wy_min, wy_max)))
         
-        # 使用椭圆形态学核 (在宽高相等时表现为平滑的圆形核)
-        # 这比直接使用 MORPH_CIRCLE 边缘过渡更平滑
-        kernel_size = inflation_cells * 2 + 1
-        kernel = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (kernel_size, kernel_size))
-        
-        # 执行膨胀操作
-        self.costmap = cv2.dilate(self.grid_map, kernel)
-        
-        self.get_logger().info(f"地图加载完毕。小车半径: {robot_radius}m, 安全余量: {safety_margin}m")
-        self.get_logger().info(f"实际总膨胀半径: {total_inflation_m:.2f}m (折合 {inflation_cells} 个栅格)")
+        # 3. 构建用于 A* 的膨胀代价地图
+        robot_radius_px = int(math.ceil(math.hypot(self.robot_l/2, self.robot_w/2) / self.resolution))
+        k_size = robot_radius_px * 2 + 1
+        self.costmap = cv2.dilate(self.grid_map, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (k_size, k_size)))
+
+    def is_in_forbidden_zone(self, wx, wy):
+        """ 检查世界坐标点是否在红色大禁止区内 """
+        for (x1, y1, x2, y2) in self.forbidden_rects:
+            if x1 <= wx <= x2 and y1 <= wy <= y2: return True
+        return False
 
     def plan_cb(self, request, response):
-        self.get_logger().info("收到规划请求...")
+        self.get_logger().info(f"收到请求: 从({request.start.pose.position.x:.2f})到({request.goal.pose.position.x:.2f})")
+        start_g = self.world_to_grid(request.start.pose.position.x, request.start.pose.position.y)
+        goal_g = self.world_to_grid(request.goal.pose.position.x, request.goal.pose.position.y)
         
-        start_grid = self.world_to_grid(request.start.pose.position.x, request.start.pose.position.y)
-        goal_grid = self.world_to_grid(request.goal.pose.position.x, request.goal.pose.position.y)
-        
-        if not self.is_valid_grid(start_grid) or self.costmap[start_grid[1], start_grid[0]] > 50:
-            self.get_logger().warn("规划失败：起点在障碍物内或距障碍物太近（侵入小车安全体积）！")
-            return response
-            
-        if not self.is_valid_grid(goal_grid) or self.costmap[goal_grid[1], goal_grid[0]] > 50:
-            self.get_logger().warn("规划失败：终点在障碍物内或距障碍物太近（侵入小车安全体积）！")
-            return response
-            
-        path_grid = self.a_star(start_grid, goal_grid)
-        
+        path_grid = self.a_star(start_g, goal_g)
         if path_grid:
-            self.get_logger().info(f"规划成功！生成路点数: {len(path_grid)}")
-            path_msg = self.create_path_msg(path_grid)
+            path_msg = Path()
+            path_msg.header.frame_id = 'map'
+            path_msg.header.stamp = self.get_clock().now().to_msg()
+            
+            # ================== 修改这里：定义步长 ==================
+            # 假设你的地图分辨率是 0.05m，step_size = 4 意味着大约每 0.2m 采一个点
+            step_size = 4 
+            
+            # 使用 Python 切片语法进行下采样
+            sampled_path = path_grid[::step_size]
+            
+            # 确保绝对包含真正的终点，防止下采样把终点漏掉
+            if sampled_path[-1] != path_grid[-1]:
+                sampled_path.append(path_grid[-1])
+                
+            for p in sampled_path:
+                pose = PoseStamped()
+                pose.header = path_msg.header
+                wx, wy = self.grid_to_world(p[0], p[1])
+                pose.pose.position.x = wx
+                pose.pose.position.y = wy
+                # 如果你需要计算偏航角，也可以在这里加
+                path_msg.poses.append(pose)
+            # =======================================================
+
             response.plan = path_msg
             self.path_pub.publish(path_msg)
-        else:
-            self.get_logger().error("规划失败：无法找到安全的连通路径。")
-            
         return response
 
     def a_star(self, start, goal):
-        neighbors = [(0,1),(1,0),(0,-1),(-1,0), (1,1), (1,-1), (-1,1), (-1,-1)]
         open_set = []
-        heapq.heappush(open_set, (0, start[0], start[1]))
+        heapq.heappush(open_set, (0, start))
         came_from = {}
         g_score = {start: 0}
         
         while open_set:
-            _, current_x, current_y = heapq.heappop(open_set)
-            current = (current_x, current_y)
-            
-            if current == goal:
+            _, curr = heapq.heappop(open_set)
+            if curr == goal:
                 path = []
-                while current in came_from:
-                    path.append(current)
-                    current = came_from[current]
-                path.append(start)
+                while curr in came_from:
+                    path.append(curr); curr = came_from[curr]
                 return path[::-1]
-                
-            for dx, dy in neighbors:
-                neighbor = (current_x + dx, current_y + dy)
-                if not self.is_valid_grid(neighbor): continue
-                # 如果碰到代价地图上的膨胀区，视为碰撞
+            
+            for dx, dy in [(0,1),(1,0),(0,-1),(-1,0),(1,1),(1,-1),(-1,1),(-1,-1)]:
+                neighbor = (curr[0]+dx, curr[1]+dy)
+                if not (0<=neighbor[0]<self.width and 0<=neighbor[1]<self.height): continue
                 if self.costmap[neighbor[1], neighbor[0]] > 50: continue
-                    
-                cost = 1.414 if dx != 0 and dy != 0 else 1.0
-                tentative_g_score = g_score[current] + cost
                 
-                if neighbor not in g_score or tentative_g_score < g_score[neighbor]:
-                    came_from[neighbor] = current
-                    g_score[neighbor] = tentative_g_score
-                    h_score = math.hypot(goal[0] - neighbor[0], goal[1] - neighbor[1])
-                    f_score = tentative_g_score + h_score
-                    heapq.heappush(open_set, (f_score, neighbor[0], neighbor[1]))
+                # 额外逻辑：检查中心点是否进入了大禁止矩形
+                wx, wy = self.grid_to_world(neighbor[0], neighbor[1])
+                if self.is_in_forbidden_zone(wx, wy): continue
+                
+                new_g = g_score[curr] + math.hypot(dx, dy)
+                if neighbor not in g_score or new_g < g_score[neighbor]:
+                    came_from[neighbor] = curr
+                    g_score[neighbor] = new_g
+                    h = math.hypot(goal[0]-neighbor[0], goal[1]-neighbor[1])
+                    heapq.heappush(open_set, (new_g + h, neighbor))
         return None
 
-    def is_valid_grid(self, grid):
-        return 0 <= grid[0] < self.width and 0 <= grid[1] < self.height
-
-    def world_to_grid(self, wx, wy):
-        gx = int((wx - self.origin[0]) / self.resolution)
-        gy = int((wy - self.origin[1]) / self.resolution)
-        return (gx, gy)
-
     def grid_to_world(self, gx, gy):
-        wx = gx * self.resolution + self.origin[0]
-        wy = gy * self.resolution + self.origin[1]
-        return (wx, wy)
+        return (gx * self.resolution + self.origin[0], gy * self.resolution + self.origin[1])
+    def world_to_grid(self, wx, wy):
+        return (int((wx - self.origin[0])/self.resolution), int((wy - self.origin[1])/self.resolution))
 
-    def create_path_msg(self, path_grid):
-        msg = Path()
-        msg.header.frame_id = 'map'
-        msg.header.stamp = self.get_clock().now().to_msg()
-        for p in path_grid:
-            pose = PoseStamped()
-            pose.header = msg.header
-            wx, wy = self.grid_to_world(p[0], p[1])
-            pose.pose.position.x = wx
-            pose.pose.position.y = wy
-            pose.pose.orientation.w = 1.0
-            msg.poses.append(pose)
-        return msg
-
-    def publish_maps(self):
+    def publish_visuals(self):
+        # 发布禁止区 Marker
+        ma = MarkerArray()
+        for i, (x1, y1, x2, y2) in enumerate(self.forbidden_rects):
+            m = Marker()
+            m.header.frame_id = "map"
+            m.id = i
+            m.type = Marker.CUBE
+            m.action = Marker.ADD
+            m.pose.position.x = (x1 + x2) / 2
+            m.pose.position.y = (y1 + y2) / 2
+            m.scale.x = abs(x2 - x1)
+            m.scale.y = abs(y2 - y1)
+            m.scale.z = 0.1
+            m.color.r, m.color.a = 1.0, 0.4 # 大红色，透明度0.4
+            ma.markers.append(m)
+        self.zone_pub.publish(ma)
         def create_grid_msg(data_array):
             msg = OccupancyGrid()
-            msg.header.frame_id = 'map'
+            msg.header.frame_id = 'map'  # 關鍵：必須與 RViz 的 Fixed Frame 一致
             msg.header.stamp = self.get_clock().now().to_msg()
             msg.info.resolution = float(self.resolution)
             msg.info.width = self.width
@@ -181,21 +183,14 @@ class AStarPlanner(Node):
             msg.info.origin.position.x = self.origin[0]
             msg.info.origin.position.y = self.origin[1]
             msg.info.origin.orientation.w = 1.0
-            msg.data = data_array.flatten().tolist()
+            # 轉換為 int8 列表
+            msg.data = data_array.astype(np.int8).flatten().tolist()
             return msg
-        self.map_pub.publish(create_grid_msg(self.grid_map))
-        self.costmap_pub.publish(create_grid_msg(self.costmap))
+        if hasattr(self, 'grid_map'):
+            self.map_pub.publish(create_grid_msg(self.grid_map))
+        if hasattr(self, 'costmap'):
+            self.costmap_pub.publish(create_grid_msg(self.costmap))
 
-def main(args=None):
-    rclpy.init(args=args)
-    node = AStarPlanner()
-    try:
-        rclpy.spin(node)
-    except KeyboardInterrupt:
-        pass
-    finally:
-        node.destroy_node()
-        rclpy.shutdown()
-
-if __name__ == '__main__':
-    main()
+def main():
+    rclpy.init(); rclpy.spin(AStarPlanner()); rclpy.shutdown()
+if __name__ == '__main__': main()
